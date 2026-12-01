@@ -14,13 +14,14 @@ def main():
     cutoff=datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(days=7)
     for s in sources:
         if not s.get('approved') or not s.get('channel_id'): continue
-        result=api('search',part='snippet',channelId=s['channel_id'],type='video',order='date',publishedAfter=cutoff.isoformat().replace('+00:00','Z'),maxResults=25)
+        result=api('playlistItems',part='snippet',playlistId='UU'+s['channel_id'][2:],maxResults=50)
         for item in result.get('items',[]):
-            vid=item['id']['videoId']; n=item['snippet']; url='https://www.youtube.com/watch?v='+vid
+            n=item['snippet']; vid=n['resourceId']['videoId']; url='https://www.youtube.com/watch?v='+vid
+            if datetime.datetime.fromisoformat(n['publishedAt'].replace('Z','+00:00')) < cutoff: continue
             if vid in seen or vid in blocked or url in blocked: continue
             title=n['title']; desc=n.get('description','')
             suspect=bool(re.search(r'\b(ai generated|ai music|suno|udio|ai cover|artificial intelligence)\b',title+' '+desc,re.I))
-            t={'id':vid,'artist':n['channelTitle'],'title':title,'url':url,'published':n['publishedAt'],'categories':s.get('categories',[]),'source':s['channel_id'],'reason':'AI keyword' if suspect else 'Release and artist verification required'}
+            t={'id':vid,'artist':n.get('videoOwnerChannelTitle',s.get('name','')),'title':title,'url':url,'published':n['publishedAt'],'categories':s.get('categories',[]),'source':s['channel_id'],'reason':'AI keyword' if suspect else 'Release and artist verification required'}
             review.append(t); seen.add(vid)
     save('review.json',review)
 if __name__=='__main__': main()
