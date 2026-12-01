@@ -12,7 +12,10 @@ def main():
     tracks=load('tracks.json'); review=load('review.json'); blocked=set(load('blacklist.json'))
     seen={t.get('id') for t in tracks+review}
     cutoff=datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(days=7)
+    trusted={'UCtcmk_u_kqeibnHqxTSNitg','UCfDtYv8FeHwhhFz0rJl64qg','UC9y19X8K--txOUTlCVWHD2A'}
     resolved=set()
+    published=0
+    keys={(t.get('artist','').casefold(),t.get('title','').casefold()) for t in tracks}
     for s in sources:
         if not s.get('approved'): continue
         try:
@@ -41,6 +44,7 @@ def main():
             h,mi,sec=(int(x or 0) for x in m.groups())
             if h*3600+mi*60+sec<90: continue
             eligible.add(v['id'])
+        video_meta={v['id']:v for v in metadata}
         for item in items:
             n=item['snippet']; vid=n['resourceId']['videoId']; url='https://www.youtube.com/watch?v='+vid
             if datetime.datetime.fromisoformat(item.get('contentDetails',{}).get('videoPublishedAt',n['publishedAt']).replace('Z','+00:00')) < cutoff: continue
@@ -55,7 +59,17 @@ def main():
             if not artist.strip() or not song: continue
             suspect=bool(re.search(r'\b(ai[- ]generated|ai music|suno|udio|ai cover|artificial intelligence|synthetic vocals|ai vocals)\b',title+' '+desc,re.I))
             t={'id':vid,'artist':artist.strip(),'title':song,'original_title':title,'url':url,'published':item.get('contentDetails',{}).get('videoPublishedAt',n['publishedAt']),'categories':s.get('categories',[]),'source':ch['id'],'reason':'AI keyword' if suspect else 'Release and artist verification required'}
-            review.append(t); seen.add(vid)
+            key=(t['artist'].casefold(),t['title'].casefold())
+            official=bool(re.search(r'\b(official (music )?(video|audio)|videoklip|off vd|visualizer)\b',title,re.I))
+            status=video_meta[vid].get('status',{})
+            if ch['id'] in trusted and official and not suspect and not status.get('containsSyntheticMedia') and status.get('privacyStatus')=='public' and key not in keys:
+                t.pop('reason',None)
+                tracks.append(t); keys.add(key); published+=1
+            else:
+                review.append(t)
+            seen.add(vid)
+    save('tracks.json',tracks)
     save('review.json',review)
+    print('Automatically published:',published)
     print('Review queue:',len(review))
 if __name__=='__main__': main()
