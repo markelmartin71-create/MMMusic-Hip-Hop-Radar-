@@ -10,9 +10,10 @@ def main():
     if not sources: print('No approved sources configured'); return
     if not os.getenv('YOUTUBE_API_KEY'): raise SystemExit('Missing YOUTUBE_API_KEY')
     tracks=load('tracks.json'); review=load('review.json'); blocked=set(load('blacklist.json'))
-    seen={t.get('id') for t in tracks+review}
+    seen={t.get('id') for t in tracks}
+    pending={t.get('id'):t for t in review}
     cutoff=datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(days=7)
-    trusted={'UCtcmk_u_kqeibnHqxTSNitg','UCfDtYv8FeHwhhFz0rJl64qg','UC9y19X8K--txOUTlCVWHD2A'}
+    trusted={'UCtcmk_u_kqeibnHqxTSNitg','UCfDtYv8FeHwhhFz0rJl64qg','UC9y19X8K--txOUTlCVWHD2A','UCwxK6Ba2IzJXw8gW2ZPjHSw','UChl3h_bqcx_c15f7WOtSn-A','UCsdSVUYgClqB4zGU_yfQSAw','UCqTwKvjbTENZDGbz2si47ag'}
     resolved=set()
     published=0
     keys={(t.get('artist','').casefold(),t.get('title','').casefold()) for t in tracks}
@@ -60,15 +61,17 @@ def main():
             suspect=bool(re.search(r'\b(ai[- ]generated|ai music|suno|udio|ai cover|artificial intelligence|synthetic vocals|ai vocals)\b',title+' '+desc,re.I))
             t={'id':vid,'artist':artist.strip(),'title':song,'original_title':title,'url':url,'published':item.get('contentDetails',{}).get('videoPublishedAt',n['publishedAt']),'categories':s.get('categories',[]),'source':ch['id'],'reason':'AI keyword' if suspect else 'Release and artist verification required'}
             key=(t['artist'].casefold(),t['title'].casefold())
-            official=bool(re.search(r'\b(official (music )?(video|audio)|videoklip|off vd|visualizer)\b',title,re.I))
+            official=bool(re.search(r'\b(official (music )?(video|audio)|music video|videoklip|off vd|visualizer)\b',title,re.I))
             status=video_meta[vid].get('status',{})
             if ch['id'] in trusted and official and not suspect and not status.get('containsSyntheticMedia') and status.get('privacyStatus')=='public' and key not in keys:
                 t.pop('reason',None)
-                tracks.append(t); keys.add(key); published+=1
+                t['verification']='Trusted channel and metadata checks; AI origin not independently verified'
+                tracks.append(t); keys.add(key); published+=1; pending.pop(vid,None)
             else:
-                review.append(t)
+                pending[vid]=t
             seen.add(vid)
     save('tracks.json',tracks)
+    review=[t for vid,t in pending.items() if vid not in {x.get('id') for x in tracks}]
     save('review.json',review)
     print('Automatically published:',published)
     print('Review queue:',len(review))
