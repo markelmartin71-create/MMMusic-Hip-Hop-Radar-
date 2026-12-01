@@ -925,5 +925,59 @@
       "CZ / SK RAP"
     ],
     "verification": "official channel identified; release review required"
+  },
+  {
+    "name": "Blakkwood Records",
+    "handle": "@blakkwoodrecords",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "directory candidate; review only"
+  },
+  {
+    "name": "AzuritTV",
+    "handle": "@azurittv",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "directory candidate; review only"
+  },
+  {
+    "name": "Sergei Barracuda",
+    "handle": "@skerocuda",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "directory candidate; review only"
+  },
+  {
+    "name": "Cavalier",
+    "handle": "@cavaliertv",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "directory candidate; review only"
+  },
+  {
+    "name": "Reginald Music",
+    "handle": "@reginaldmlk",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "directory candidate; review only"
+  },
+  {
+    "name": "AJ Brix",
+    "handle": "@ajbrixofficial",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "directory candidate; review only"
   }
 ]
