@@ -65,32 +65,6 @@
     "reason": "Release and artist verification required"
   },
   {
-    "id": "jxCSVHYjx-0",
-    "artist": "Deputy Music",
-    "title": "Strings 26",
-    "original_title": "Deputy Music - Strings 26 [Music Video] | Link Up TV",
-    "url": "https://www.youtube.com/watch?v=jxCSVHYjx-0",
-    "published": "2026-11-27T16:00:05Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCz7h6Eshwht37ryP7up2NmQ",
-    "reason": "Release and artist verification required"
-  },
-  {
-    "id": "-v0Ebbr1ypU",
-    "artist": "MAVRIC",
-    "title": "Never Enough",
-    "original_title": "MAVRIC - Never Enough [Music Video] | Link Up TV",
-    "url": "https://www.youtube.com/watch?v=-v0Ebbr1ypU",
-    "published": "2026-11-26T16:00:08Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCz7h6Eshwht37ryP7up2NmQ",
-    "reason": "Release and artist verification required"
-  },
-  {
     "id": "9twxa_xuQzo",
     "artist": "#RM Muni X Slitta",
     "title": "SUN TZU",
@@ -114,19 +88,6 @@
       "UK RAP"
     ],
     "source": "UCwxK6Ba2IzJXw8gW2ZPjHSw",
-    "reason": "Release and artist verification required"
-  },
-  {
-    "id": "zG-9B_iGIw8",
-    "artist": "CAPITAL BRA x SAMRA",
-    "title": "FERRARI F8",
-    "original_title": "CAPITAL BRA x SAMRA - FERRARI F8 [Official Video]",
-    "url": "https://www.youtube.com/watch?v=zG-9B_iGIw8",
-    "published": "2026-11-26T23:00:07Z",
-    "categories": [
-      "GERMAN RAP"
-    ],
-    "source": "UCeJIbOka3ZF8TSWT_-kHmSA",
     "reason": "Release and artist verification required"
   },
   {
@@ -403,19 +364,6 @@
     "reason": "Release and artist verification required"
   },
   {
-    "id": "stNxylmrX5s",
-    "artist": "[EXCLU] ZZ Harlem",
-    "title": "Somnifère #PR+",
-    "original_title": "[EXCLU] ZZ Harlem - Somnifère #PR+",
-    "url": "https://www.youtube.com/watch?v=stNxylmrX5s",
-    "published": "2026-11-24T17:00:26Z",
-    "categories": [
-      "FRENCH RAP"
-    ],
-    "source": "UC5BYACI8gIm3wDlVnhKFG5A",
-    "reason": "Release and artist verification required"
-  },
-  {
     "id": "03CjF28xC10",
     "artist": "[EXCLU] Crapule",
     "title": "CODE 111 #PlanèteRap",
@@ -494,32 +442,6 @@
     "reason": "Release and artist verification required"
   },
   {
-    "id": "ejA1n3wOCSo",
-    "artist": "[EXCLU] Gambino la MG",
-    "title": "Nounou #PlanèteRap",
-    "original_title": "[EXCLU] Gambino la MG - Nounou #PlanèteRap",
-    "url": "https://www.youtube.com/watch?v=ejA1n3wOCSo",
-    "published": "2026-11-24T13:02:26Z",
-    "categories": [
-      "FRENCH RAP"
-    ],
-    "source": "UC6WGCFe8X00zt1e2Zv2Gxlw",
-    "reason": "Release and artist verification required"
-  },
-  {
-    "id": "Y5hYE4gKWhQ",
-    "artist": "[EXCLU] Saamou",
-    "title": "Crime #PlanèteRap",
-    "original_title": "[EXCLU] Saamou - Crime #PlanèteRap",
-    "url": "https://www.youtube.com/watch?v=Y5hYE4gKWhQ",
-    "published": "2026-11-24T11:15:52Z",
-    "categories": [
-      "FRENCH RAP"
-    ],
-    "source": "UC6WGCFe8X00zt1e2Zv2Gxlw",
-    "reason": "Release and artist verification required"
-  },
-  {
     "id": "_96MTUUVkeo",
     "artist": "[EXCLU] Tookie2Beriz",
     "title": "FULL UP #PlanèteRap",
@@ -556,6 +478,32 @@
       "FRENCH RAP"
     ],
     "source": "UC5BYACI8gIm3wDlVnhKFG5A",
+    "reason": "Release and artist verification required"
+  },
+  {
+    "id": "MbfTDiGfHxI",
+    "artist": "[EXCLU] Python Loco",
+    "title": "MOLOTOV #PR+",
+    "original_title": "[EXCLU] Python Loco - MOLOTOV #PR+",
+    "url": "https://www.youtube.com/watch?v=MbfTDiGfHxI",
+    "published": "2026-12-01T17:00:39Z",
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "source": "UC5BYACI8gIm3wDlVnhKFG5A",
+    "reason": "Release and artist verification required"
+  },
+  {
+    "id": "JF9b9xqZeuQ",
+    "artist": "Soprano",
+    "title": "On sera là (Clip officiel)",
+    "original_title": "Soprano - On sera là (Clip officiel)",
+    "url": "https://www.youtube.com/watch?v=JF9b9xqZeuQ",
+    "published": "2026-12-01T17:00:29Z",
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "source": "UCYne4N06sHVhRBXS0Lq5D8g",
     "reason": "Release and artist verification required"
   }
 ]
