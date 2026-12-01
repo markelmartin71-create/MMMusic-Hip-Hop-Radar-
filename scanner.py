@@ -30,6 +30,19 @@ def main():
             if datetime.datetime.fromisoformat(item.get('contentDetails',{}).get('videoPublishedAt',n['publishedAt']).replace('Z','+00:00')) < cutoff: continue
             if vid in seen or vid in blocked or url in blocked: continue
             title=n['title']; desc=n.get('description','')
+            if re.search(r'\b(holiday sale|merch|interview|podcast|trailer|teaser|behind the scenes|shorts|reaction|announcement)\b',title,re.I): continue
+            if ' - ' not in title and ' – ' not in title: continue
+            artist, song=re.split(r' [-–] ',title,maxsplit=1)
+            song=re.sub(r'\s*\|.*
+            suspect=bool(re.search(r'\b(ai generated|ai music|suno|udio|ai cover|artificial intelligence)\b',title+' '+desc,re.I))
+            t={'id':vid,'artist':artist.strip(),'title':song,'original_title':title,'url':url,'published':item.get('contentDetails',{}).get('videoPublishedAt',n['publishedAt']),'categories':s.get('categories',[]),'source':ch['id'],'reason':'AI keyword' if suspect else 'Release and artist verification required'}
+            review.append(t); seen.add(vid)
+    save('review.json',review)
+    print('Review queue:',len(review))
+if __name__=='__main__': main()
+,'',song)
+            song=re.sub(r'\s*\[(Music Video|Official Video|Official Audio)\]','',song,flags=re.I).strip()
+            if not artist.strip() or not song: continue
             suspect=bool(re.search(r'\b(ai generated|ai music|suno|udio|ai cover|artificial intelligence)\b',title+' '+desc,re.I))
             t={'id':vid,'artist':n.get('videoOwnerChannelTitle',s.get('name','')),'title':title,'url':url,'published':item.get('contentDetails',{}).get('videoPublishedAt',n['publishedAt']),'categories':s.get('categories',[]),'source':ch['id'],'reason':'AI keyword' if suspect else 'Release and artist verification required'}
             review.append(t); seen.add(vid)
