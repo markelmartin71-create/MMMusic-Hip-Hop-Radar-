@@ -1,0 +1,27 @@
+name: Hip Hop Scanner
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */3 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: hip-hop-scanner
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python scanner.py
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      - run: |
+          git config user.name "hip-hop-radar-bot"
+          git config user.email "hip-hop-radar-bot@users.noreply.github.com"
+          git add review.json
+          git diff --cached --quiet || git commit -m "Update release review queue"
+          git push
