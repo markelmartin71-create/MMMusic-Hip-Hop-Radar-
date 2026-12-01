@@ -41,7 +41,8 @@
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "candidate; manual review required"
+    "verification": "candidate; manual review required",
+    "channel_id": "UCfDtYv8FeHwhhFz0rJl64qg"
   },
   {
     "name": "BiggBoss",
@@ -730,11 +731,11 @@
   {
     "name": "Booba",
     "handle": "@Booba",
-    "approved": true,
+    "approved": false,
     "categories": [
       "FRENCH RAP"
     ],
-    "verification": "candidate; manual review required"
+    "verification": "wrong channel resolved; disabled pending official artist ID"
   },
   {
     "name": "SCH",
