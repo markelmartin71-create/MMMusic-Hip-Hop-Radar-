@@ -1,4 +1,4 @@
-import json, os, re, urllib.request, urllib.parse, datetime
+import json, os, re, urllib.request, urllib.parse, urllib.error, datetime
 from pathlib import Path
 def load(name): return json.loads(Path(name).read_text())
 def save(name,data): Path(name).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
@@ -13,15 +13,26 @@ def main():
     seen={t.get('id') for t in tracks+review}
     cutoff=datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(days=7)
     for s in sources:
-        if not s.get('approved') or not s.get('channel_id'): continue
-        result=api('playlistItems',part='snippet',playlistId='UU'+s['channel_id'][2:],maxResults=50)
+        if not s.get('approved'): continue
+        try:
+            params={'id':s['channel_id']} if s.get('channel_id') else {'forHandle':s['handle']}
+            channels=api('channels',part='snippet,contentDetails',**params).get('items',[])
+            if not channels: print('Unresolved source:',s['name']); continue
+            ch=channels[0]
+            print('Resolved:',s['name'],ch['snippet']['title'],ch['id'])
+            result=api('playlistItems',part='snippet,contentDetails',playlistId=ch['contentDetails']['relatedPlaylists']['uploads'],maxResults=50)
+        except urllib.error.HTTPError as e:
+            if e.code in (401,403,429): raise SystemExit('API access or quota error: '+str(e.code))
+            print('Source error:',s['name'],e.code); continue
+        print('Uploads fetched:',len(result.get('items',[])))
         for item in result.get('items',[]):
             n=item['snippet']; vid=n['resourceId']['videoId']; url='https://www.youtube.com/watch?v='+vid
-            if datetime.datetime.fromisoformat(n['publishedAt'].replace('Z','+00:00')) < cutoff: continue
+            if datetime.datetime.fromisoformat(item.get('contentDetails',{}).get('videoPublishedAt',n['publishedAt']).replace('Z','+00:00')) < cutoff: continue
             if vid in seen or vid in blocked or url in blocked: continue
             title=n['title']; desc=n.get('description','')
             suspect=bool(re.search(r'\b(ai generated|ai music|suno|udio|ai cover|artificial intelligence)\b',title+' '+desc,re.I))
-            t={'id':vid,'artist':n.get('videoOwnerChannelTitle',s.get('name','')),'title':title,'url':url,'published':n['publishedAt'],'categories':s.get('categories',[]),'source':s['channel_id'],'reason':'AI keyword' if suspect else 'Release and artist verification required'}
+            t={'id':vid,'artist':n.get('videoOwnerChannelTitle',s.get('name','')),'title':title,'url':url,'published':item.get('contentDetails',{}).get('videoPublishedAt',n['publishedAt']),'categories':s.get('categories',[]),'source':ch['id'],'reason':'AI keyword' if suspect else 'Release and artist verification required'}
             review.append(t); seen.add(vid)
     save('review.json',review)
+    print('Review queue:',len(review))
 if __name__=='__main__': main()
