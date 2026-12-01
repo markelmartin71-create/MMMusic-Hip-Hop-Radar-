@@ -12,6 +12,7 @@ def main():
     tracks=load('tracks.json'); review=load('review.json'); blocked=set(load('blacklist.json'))
     seen={t.get('id') for t in tracks+review}
     cutoff=datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(days=7)
+    resolved=set()
     for s in sources:
         if not s.get('approved'): continue
         try:
@@ -19,24 +20,40 @@ def main():
             channels=api('channels',part='snippet,contentDetails',**params).get('items',[])
             if not channels: print('Unresolved source:',s['name']); continue
             ch=channels[0]
+            if ch['id'] in resolved or ch['id']=='UCKS1HX4moHCcDBZnM9k4giw': continue
+            resolved.add(ch['id'])
+            if re.search(r'cartoon|nursery rhymes|for kids',ch['snippet'].get('title','')+' '+ch['snippet'].get('description',''),re.I): continue
             print('Resolved:',s['name'],ch['snippet']['title'],ch['id'])
             result=api('playlistItems',part='snippet,contentDetails',playlistId=ch['contentDetails']['relatedPlaylists']['uploads'],maxResults=50)
         except urllib.error.HTTPError as e:
             if e.code in (401,403,429): raise SystemExit('API access or quota error: '+str(e.code))
             print('Source error:',s['name'],e.code); continue
         print('Uploads fetched:',len(result.get('items',[])))
-        for item in result.get('items',[]):
+        items=result.get('items',[])
+        if not items: continue
+        metadata=api('videos',part='snippet,contentDetails,status',id=','.join(x['snippet']['resourceId']['videoId'] for x in items)).get('items',[])
+        eligible=set()
+        for v in metadata:
+            if v['snippet'].get('categoryId')!='10' or v.get('status',{}).get('madeForKids'): continue
+            duration=v['contentDetails']['duration']
+            m=re.fullmatch(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?',duration)
+            if not m: continue
+            h,mi,sec=(int(x or 0) for x in m.groups())
+            if h*3600+mi*60+sec<90: continue
+            eligible.add(v['id'])
+        for item in items:
             n=item['snippet']; vid=n['resourceId']['videoId']; url='https://www.youtube.com/watch?v='+vid
             if datetime.datetime.fromisoformat(item.get('contentDetails',{}).get('videoPublishedAt',n['publishedAt']).replace('Z','+00:00')) < cutoff: continue
+            if vid not in eligible: continue
             if vid in seen or vid in blocked or url in blocked: continue
             title=n['title']; desc=n.get('description','')
-            if re.search(r'\b(holiday sale|merch|interview|podcast|trailer|teaser|behind the scenes|shorts|reaction|announcement)\b',title,re.I): continue
+            if re.search(r'\b(holiday sale|site-wide sale|black friday|cartoon|for kids|episode|merch|interview|podcast|trailer|teaser|behind the scenes|shorts|reaction|announcement)\b',title,re.I): continue
             if ' - ' not in title and ' – ' not in title: continue
             artist, song=re.split(r' [-–] ',title,maxsplit=1)
             song=song.split('|',1)[0].strip()
             song=re.sub(r'\s*\[(Music Video|Official Video|Official Audio)\]','',song,flags=re.I).strip()
             if not artist.strip() or not song: continue
-            suspect=bool(re.search(r'\b(ai generated|ai music|suno|udio|ai cover|artificial intelligence)\b',title+' '+desc,re.I))
+            suspect=bool(re.search(r'\b(ai[- ]generated|ai music|suno|udio|ai cover|artificial intelligence|synthetic vocals|ai vocals)\b',title+' '+desc,re.I))
             t={'id':vid,'artist':artist.strip(),'title':song,'original_title':title,'url':url,'published':item.get('contentDetails',{}).get('videoPublishedAt',n['publishedAt']),'categories':s.get('categories',[]),'source':ch['id'],'reason':'AI keyword' if suspect else 'Release and artist verification required'}
             review.append(t); seen.add(vid)
     save('review.json',review)
