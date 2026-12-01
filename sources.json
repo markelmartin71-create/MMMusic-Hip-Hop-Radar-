@@ -6,5 +6,176 @@
     "categories": [
       "CZ / SK RAP"
     ]
+  },
+  {
+    "name": "MilionPlus",
+    "handle": "@MilionPlus",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "RukaHore",
+    "handle": "@RukaHore",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "FCKTHEM",
+    "handle": "@FCKTHEM",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "TyNikdy",
+    "handle": "@TyNikdy",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "BiggBoss",
+    "handle": "@BiggBoss",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "GRMDAILY",
+    "handle": "@GRMDAILY",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "MixtapeMadness",
+    "handle": "@MixtapeMadness",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "SBTV",
+    "handle": "@SBTV",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "DefJam",
+    "handle": "@DefJam",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "Dreamville",
+    "handle": "@Dreamville",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "ShadyRecords",
+    "handle": "@ShadyRecords",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "MassAppeal",
+    "handle": "@MassAppeal",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "Rhymesayers",
+    "handle": "@Rhymesayers",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "StonesThrow",
+    "handle": "@StonesThrow",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "LyricalLemonade",
+    "handle": "@LyricalLemonade",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "187Strassenbande",
+    "handle": "@187Strassenbande",
+    "approved": true,
+    "categories": [
+      "GERMAN RAP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "AggroTV",
+    "handle": "@AggroTV",
+    "approved": true,
+    "categories": [
+      "GERMAN RAP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "BooskaP",
+    "handle": "@BooskaP",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "92i",
+    "handle": "@92i",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "candidate; manual review required"
   }
 ]
