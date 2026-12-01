@@ -979,5 +979,104 @@
       "CZ / SK RAP"
     ],
     "verification": "directory candidate; review only"
+  },
+  {
+    "name": "Comebackgang",
+    "handle": "@comebackgang",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; review only until identity confirmed"
+  },
+  {
+    "name": "RAPUBLIC",
+    "handle": "@rapublic",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; review only until identity confirmed"
+  },
+  {
+    "name": "Special Beatz",
+    "handle": "@specialbeatz",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; review only until identity confirmed"
+  },
+  {
+    "name": "Dalyb",
+    "handle": "@dalyb",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; review only until identity confirmed"
+  },
+  {
+    "name": "NobodyListen",
+    "handle": "@nobodylisten",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; review only until identity confirmed"
+  },
+  {
+    "name": "Chop Down Records",
+    "handle": "@chopdownrecords",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; review only until identity confirmed"
+  },
+  {
+    "name": "Strange Music",
+    "handle": "@strangemusicinc",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; review only until identity confirmed"
+  },
+  {
+    "name": "Fool's Gold Records",
+    "handle": "@foolsgoldrecs",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; review only until identity confirmed"
+  },
+  {
+    "name": "All Def Music",
+    "handle": "@alldefmusic",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; review only until identity confirmed"
+  },
+  {
+    "name": "Worldstar Hip Hop",
+    "handle": "@worldstarhiphop",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; review only until identity confirmed"
+  },
+  {
+    "name": "On The Radar Radio",
+    "handle": "@ontheradarradio",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; review only until identity confirmed"
   }
 ]
