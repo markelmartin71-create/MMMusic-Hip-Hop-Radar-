@@ -52,19 +52,6 @@
     "reason": "Release and artist verification required"
   },
   {
-    "id": "eo_7K-aMWqk",
-    "artist": "@TheWeeknd",
-    "title": "Hong Kong ft. Faye Wong",
-    "original_title": "@TheWeeknd - Hong Kong ft. Faye Wong",
-    "url": "https://www.youtube.com/watch?v=eo_7K-aMWqk",
-    "published": "2026-11-25T16:00:14Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UCE4pdOAge35Ylr-DJgvllbQ",
-    "reason": "Release and artist verification required"
-  },
-  {
     "id": "9twxa_xuQzo",
     "artist": "#RM Muni X Slitta",
     "title": "SUN TZU",
@@ -312,19 +299,6 @@
     "reason": "Release and artist verification required"
   },
   {
-    "id": "E1H0F8tNk80",
-    "artist": "Kenzy Dona feat. Still Fresh",
-    "title": "Kiai #PR+",
-    "original_title": "Kenzy Dona feat. Still Fresh - Kiai #PR+",
-    "url": "https://www.youtube.com/watch?v=E1H0F8tNk80",
-    "published": "2026-11-25T17:00:27Z",
-    "categories": [
-      "FRENCH RAP"
-    ],
-    "source": "UC5BYACI8gIm3wDlVnhKFG5A",
-    "reason": "Release and artist verification required"
-  },
-  {
     "id": "03CjF28xC10",
     "artist": "[EXCLU] Crapule",
     "title": "CODE 111 #PlanèteRap",
@@ -487,6 +461,32 @@
     "original_title": "[EXCLU] E.T - La Smoke a noirci la pièce #PR+",
     "url": "https://www.youtube.com/watch?v=MCVjEhaJJwI",
     "published": "2026-12-02T13:35:45Z",
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "source": "UC5BYACI8gIm3wDlVnhKFG5A",
+    "reason": "Release and artist verification required"
+  },
+  {
+    "id": "QkDvhRCf2Gg",
+    "artist": "AMK",
+    "title": "Drama Queen (OFFICAL VIDEO)",
+    "original_title": "AMK - Drama Queen (OFFICAL VIDEO)",
+    "url": "https://www.youtube.com/watch?v=QkDvhRCf2Gg",
+    "published": "2026-12-02T17:00:34Z",
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "UCzgEz91tpTTL-JQFDAYkapw",
+    "reason": "Release and artist verification required"
+  },
+  {
+    "id": "GhEB-pC0fMw",
+    "artist": "Gotti Maras Feat. Free-B",
+    "title": "OG #PR+",
+    "original_title": "Gotti Maras Feat. Free-B - OG #PR+",
+    "url": "https://www.youtube.com/watch?v=GhEB-pC0fMw",
+    "published": "2026-12-02T17:00:34Z",
     "categories": [
       "FRENCH RAP"
     ],
