@@ -39,7 +39,10 @@ def main():
         eligible=set()
         for v in metadata:
             if v['snippet'].get('categoryId')!='10' or v.get('status',{}).get('madeForKids'): continue
-            duration=v['contentDetails']['duration']
+            duration=v.get('contentDetails',{}).get('duration')
+            if not isinstance(duration,str) or not duration:
+                print('Skipping video without duration:',v.get('id','unknown'))
+                continue
             m=re.fullmatch(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?',duration)
             if not m: continue
             h,mi,sec=(int(x or 0) for x in m.groups())
