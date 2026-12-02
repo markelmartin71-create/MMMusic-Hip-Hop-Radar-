@@ -440,5 +440,31 @@
       "CZ / SK RAP"
     ],
     "verification": "User-selected unofficial remix; approximate upload date; AI origin unverified"
+  },
+  {
+    "id": "JF9b9xqZeuQ",
+    "artist": "Soprano",
+    "title": "On sera là (Clip officiel)",
+    "original_title": "Soprano - On sera là (Clip officiel)",
+    "url": "https://www.youtube.com/watch?v=JF9b9xqZeuQ",
+    "published": "2026-12-01T17:00:29Z",
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "source": "UCYne4N06sHVhRBXS0Lq5D8g",
+    "verification": "Channel identity/metadata checks; AI origin not independently verified"
+  },
+  {
+    "id": "VHWxmDROeoY",
+    "artist": "Dyce Payso x Jim Jones",
+    "title": "F DAT (Official Music Video)",
+    "original_title": "Dyce Payso x Jim Jones - F DAT (Official Music Video)",
+    "url": "https://www.youtube.com/watch?v=VHWxmDROeoY",
+    "published": "2026-11-30T20:00:01Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UC-yXuc1__OzjwpsJPlxYUCQ",
+    "verification": "Channel identity/metadata checks; AI origin not independently verified"
   }
 ]
