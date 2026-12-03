@@ -23,13 +23,29 @@ def main():
         return (norm(artist),norm(song))
     resolved=set()
     published=0
+    unresolved_budget=1
+    fallback_slot=datetime.datetime.now(datetime.timezone.utc).hour % 13
+    unresolved_index=0
     keys={track_key(t.get('artist',''),t.get('title','')) for t in tracks}
     for s in sorted(sources,key=lambda s: 'CZ / SK RAP' not in s.get('categories',[])):
         if not s.get('approved'): continue
         try:
             params={'id':s['channel_id']} if s.get('channel_id') else {'forHandle':s['handle']}
-            channels=api('channels',part='snippet,contentDetails',**params).get('items',[])
-            if not channels: print('Unresolved source:',s['name']); continue
+            try:
+                channels=api('channels',part='snippet,contentDetails',**params).get('items',[])
+            except urllib.error.HTTPError as e:
+                if e.code != 404: raise
+                channels=[]
+            if not channels:
+                # Search only as a fallback; never automatically trust a search result.
+                if unresolved_budget and unresolved_index == fallback_slot:
+                    candidates=api('search',part='snippet',type='channel',q=s['name'],maxResults=5).get('items',[])
+                    print('Unresolved source:',s['name'],'candidate channels:',[(x['snippet']['title'],x['id']['channelId']) for x in candidates])
+                    unresolved_budget-=1
+                else:
+                    print('Unresolved source:',s['name'])
+                unresolved_index+=1
+                continue
             ch=channels[0]
             if ch['id'] in resolved or ch['id']=='UCKS1HX4moHCcDBZnM9k4giw': continue
             resolved.add(ch['id'])
