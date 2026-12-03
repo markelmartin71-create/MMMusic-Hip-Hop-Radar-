@@ -479,5 +479,31 @@
     "source": "Manual editorial selection",
     "release_date": "2022-12-02",
     "verification": "Video publication date based on user screenshot; original song released in 2022"
+  },
+  {
+    "id": "QkDvhRCf2Gg",
+    "artist": "AMK",
+    "title": "Drama Queen (OFFICAL VIDEO)",
+    "original_title": "AMK - Drama Queen (OFFICAL VIDEO)",
+    "url": "https://www.youtube.com/watch?v=QkDvhRCf2Gg",
+    "published": "2026-12-02T17:00:34Z",
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "UCzgEz91tpTTL-JQFDAYkapw",
+    "verification": "Channel identity/metadata checks; AI origin not independently verified"
+  },
+  {
+    "id": "aeD16tdjM0g",
+    "artist": "Sa-Roc",
+    "title": "Machine Messiah feat. Conway the Machine (Prod. Sol Messiah)",
+    "original_title": "Sa-Roc - Machine Messiah feat. Conway the Machine (Prod. Sol Messiah) [Official Video]",
+    "url": "https://www.youtube.com/watch?v=aeD16tdjM0g",
+    "published": "2026-12-02T15:00:19Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCHVbuwA78fcrsESJtKGz7dg",
+    "verification": "Channel identity/metadata checks; AI origin not independently verified"
   }
 ]
