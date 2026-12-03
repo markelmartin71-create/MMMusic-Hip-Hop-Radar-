@@ -1078,5 +1078,266 @@
       "US HIP HOP"
     ],
     "verification": "Candidate handle; review only until identity confirmed"
+  },
+  {
+    "name": "Wati B",
+    "handle": "@watib",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Because Music",
+    "handle": "@becausemusic",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Bendo Music",
+    "handle": "@bendomusic",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Don Dada Records",
+    "handle": "@dondadarecords",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Dee Nasty",
+    "handle": "@deenasty",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Chimperator",
+    "handle": "@chimperator",
+    "approved": true,
+    "categories": [
+      "GERMAN RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Ersguterjunge",
+    "handle": "@ersguterjunge",
+    "approved": true,
+    "categories": [
+      "GERMAN RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Selfmade Records",
+    "handle": "@selfmaderecords",
+    "approved": true,
+    "categories": [
+      "GERMAN RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Alles oder Nix Records",
+    "handle": "@allesodernixrecords",
+    "approved": true,
+    "categories": [
+      "GERMAN RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "High Focus Records",
+    "handle": "@highfocusrecords",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Yogocop Records",
+    "handle": "@yogocoprecords",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Potent Funk",
+    "handle": "@potentfunk",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Daupe",
+    "handle": "@daupe",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Coalmine Records",
+    "handle": "@coalminerecords",
+    "approved": true,
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Soul Assassins",
+    "handle": "@soulassassins",
+    "approved": true,
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Brick Records",
+    "handle": "@brickrecords",
+    "approved": true,
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Ill Adrenaline Records",
+    "handle": "@illadrenalinerecords",
+    "approved": true,
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Below System Records",
+    "handle": "@belowsystemrecords",
+    "approved": true,
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Backwoodz Studioz",
+    "handle": "@backwoodzstudioz",
+    "approved": true,
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Rhythm Roulette",
+    "handle": "@rhythmroulette",
+    "approved": true,
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Ruff Ryders",
+    "handle": "@ruffryders",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Dream Chasers Records",
+    "handle": "@dreamchasersrecords",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "CMG",
+    "handle": "@cmgthelabel",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Paper Route Empire",
+    "handle": "@paperrouteempire",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "TDE",
+    "handle": "@tde",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Dvojlitr Boyzz",
+    "handle": "@dvojlitrboyzz",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Haha Crew",
+    "handle": "@hahacrew",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "Gramo Rokkaz",
+    "handle": "@gramorokkaz",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "RICO",
+    "handle": "@rico",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Unverified handle candidate; review only until identity confirmed"
   }
 ]
