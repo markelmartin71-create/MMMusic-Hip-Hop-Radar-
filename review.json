@@ -286,19 +286,6 @@
     "reason": "Release and artist verification required"
   },
   {
-    "id": "0go6jjgNzx0",
-    "artist": "[EXCLU] Favé",
-    "title": "No Skip #PlanèteRap",
-    "original_title": "[EXCLU] Favé - No Skip #PlanèteRap",
-    "url": "https://www.youtube.com/watch?v=0go6jjgNzx0",
-    "published": "2026-11-26T11:00:00Z",
-    "categories": [
-      "FRENCH RAP"
-    ],
-    "source": "UC5BYACI8gIm3wDlVnhKFG5A",
-    "reason": "Release and artist verification required"
-  },
-  {
     "id": "03CjF28xC10",
     "artist": "[EXCLU] Crapule",
     "title": "CODE 111 #PlanèteRap",
@@ -465,6 +452,19 @@
       "FRENCH RAP"
     ],
     "source": "UC5BYACI8gIm3wDlVnhKFG5A",
+    "reason": "Release and artist verification required"
+  },
+  {
+    "id": "BJu5p86LBcA",
+    "artist": "Ramson Badbonez x Illinformed",
+    "title": "Code",
+    "original_title": "Ramson Badbonez x Illinformed - Code",
+    "url": "https://www.youtube.com/watch?v=BJu5p86LBcA",
+    "published": "2026-12-03T11:01:09Z",
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "source": "UCsdSVUYgClqB4zGU_yfQSAw",
     "reason": "Release and artist verification required"
   }
 ]
