@@ -1,10 +1,18 @@
-import json, os, re, urllib.request, urllib.parse, urllib.error, datetime
+import json, os, re, urllib.request, urllib.parse, urllib.error, datetime, time
 from pathlib import Path
 def load(name): return json.loads(Path(name).read_text())
 def save(name,data): Path(name).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 def api(resource, **params):
     params['key']=os.environ['YOUTUBE_API_KEY']
-    with urllib.request.urlopen('https://www.googleapis.com/youtube/v3/'+resource+'?'+urllib.parse.urlencode(params),timeout=30) as f: return json.load(f)
+    for attempt in range(3):
+        try:
+            time.sleep(0.25)
+            with urllib.request.urlopen('https://www.googleapis.com/youtube/v3/'+resource+'?'+urllib.parse.urlencode(params),timeout=30) as f:
+                return json.load(f)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == 2:
+                raise
+            time.sleep(max(15 * (2 ** attempt), int(e.headers.get('Retry-After','0')) if e.headers.get('Retry-After','0').isdigit() else 0))
 def main():
     sources=load('sources.json')
     if not sources: print('No approved sources configured'); return
@@ -48,6 +56,9 @@ def main():
                 continue
             ch=channels[0]
             if ch['id'] in resolved or ch['id']=='UCKS1HX4moHCcDBZnM9k4giw': continue
+            if ch['id'] not in trusted and norm(ch['snippet']['title']) != norm(s['name']):
+                print('Channel identity requires verification:',s['name'],ch['snippet']['title'],ch['id'])
+                continue
             resolved.add(ch['id'])
             if re.search(r'cartoon|nursery rhymes|for kids',ch['snippet'].get('title','')+' '+ch['snippet'].get('description',''),re.I): continue
             print('Resolved:',s['name'],ch['snippet']['title'],ch['id'])
@@ -57,6 +68,7 @@ def main():
             print('Source error:',s['name'],e.code); continue
         print('Uploads fetched:',len(result.get('items',[])))
         items=result.get('items',[])
+        items=[x for x in items if datetime.datetime.fromisoformat(x.get('contentDetails',{}).get('videoPublishedAt',x['snippet']['publishedAt']).replace('Z','+00:00')) >= cutoff and x['snippet']['resourceId']['videoId'] not in seen]
         if not items: continue
         metadata=api('videos',part='snippet,contentDetails,status',id=','.join(x['snippet']['resourceId']['videoId'] for x in items)).get('items',[])
         eligible=set()
@@ -105,7 +117,7 @@ def main():
             rap_artist_sources={'djwich','rest','pauliegarand','viktorsheen','yzomandias','niktendo','kontrafakt','rytmus','ektor','separ','gleb','dms','h16','pilc','samey','fobiakid','psh','pragounion','smackone','eminemmusic','nas','kendricklamar','jcole','pushat','bustarhymes','thealchemist','stormzy','skepta','jme','ghetts','kano','ajtracey','headieone','diggad','centralcee','koolsavas','sido','bushido','capitalbra','apache207','luciano','samydeluxe','sch','ninho','jul','kaaris','iam','rocmarciano'}
             artist_match=norm(t['artist']) in {norm(s['name']),norm(ch['snippet']['title'])}
             candidate_ok=(channel_match or handle_match) and ((norm(s['name']) in narrow_labels and official) or (norm(s['name']) in rap_artist_sources and artist_match and official))
-            if (ch['id'] in trusted or candidate_ok) and official and not suspect and not status.get('containsSyntheticMedia') and status.get('privacyStatus')=='public' and key not in keys:
+            if ch['id'] in trusted and official and not suspect and not status.get('containsSyntheticMedia') and status.get('privacyStatus')=='public' and key not in keys:
                 t.pop('reason',None)
                 t['verification']='Channel identity/metadata checks; AI origin not independently verified'
                 tracks.append(t); keys.add(key); published+=1; pending.pop(vid,None)
