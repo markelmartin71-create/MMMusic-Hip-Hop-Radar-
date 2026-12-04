@@ -505,5 +505,33 @@
     ],
     "source": "UCHVbuwA78fcrsESJtKGz7dg",
     "verification": "Channel identity/metadata checks; AI origin not independently verified"
+  },
+  {
+    "id": "UPEJNcxSXu0",
+    "artist": "LUCIANO X LA MANO 1.9",
+    "title": "ARRIVE",
+    "original_title": "LUCIANO X LA MANO 1.9 - ARRIVE [Official Video]",
+    "url": "https://www.youtube.com/watch?v=UPEJNcxSXu0",
+    "published": "2026-12-03T23:00:06Z",
+    "categories": [
+      "GERMAN RAP",
+      "FRENCH RAP"
+    ],
+    "source": "UCVWm9bTQLmMwHI0To5zQFGA",
+    "verification": "Editorial: release corroborated by Apple Music and Rap2France; AI origin not independently verified",
+    "release_date": "2026-12-03"
+  },
+  {
+    "id": "4Y4hZ1s1atA",
+    "artist": "RM",
+    "title": "INVITE ONLY [FREESTYLE]",
+    "original_title": "RM - INVITE ONLY [FREESTYLE]",
+    "url": "https://www.youtube.com/watch?v=4Y4hZ1s1atA",
+    "published": "2026-12-03T17:00:10Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCqTwKvjbTENZDGbz2si47ag",
+    "verification": "Editorial: GRM Daily announcement corroborates new freestyle; AI origin not independently verified"
   }
 ]
