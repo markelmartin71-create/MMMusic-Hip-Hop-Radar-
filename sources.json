@@ -1341,5 +1341,635 @@
       "CZ / SK RAP"
     ],
     "verification": "Unverified handle candidate; review only until identity confirmed"
+  },
+  {
+    "name": "K-Trap",
+    "handle": "@KTrap",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Unknown T",
+    "handle": "@UnknownT",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Loski",
+    "handle": "@Loski",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "67",
+    "handle": "@67",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "CB",
+    "handle": "@CB",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "M24",
+    "handle": "@M24",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "DigDat",
+    "handle": "@DigDat",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Kwengface",
+    "handle": "@Kwengface",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "AM",
+    "handle": "@AM",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Skengdo",
+    "handle": "@Skengdo",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Russ Millions",
+    "handle": "@RussMillions",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Tion Wayne",
+    "handle": "@TionWayne",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Fredo",
+    "handle": "@Fredo",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Clavish",
+    "handle": "@Clavish",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "J Hus",
+    "handle": "@JHus",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Abra Cadabra",
+    "handle": "@AbraCadabra",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "OFB",
+    "handle": "@OFB",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Bandokay",
+    "handle": "@Bandokay",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Double Lz",
+    "handle": "@DoubleLz",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "MizOrMac",
+    "handle": "@MizOrMac",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Harlem Spartans",
+    "handle": "@HarlemSpartans",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Fumez The Engineer",
+    "handle": "@FumezTheEngineer",
+    "approved": true,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Katana",
+    "handle": "@Katana",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Dance Zone",
+    "handle": "@DanceZone",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Hasan",
+    "handle": "@Hasan",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "PTK",
+    "handle": "@PTK",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Calin",
+    "handle": "@Calin",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Rohony",
+    "handle": "@Rohony",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Marpo",
+    "handle": "@Marpo",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Robin Zoot",
+    "handle": "@RobinZoot",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Hard Rico",
+    "handle": "@HardRico",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Luca Brassi10x",
+    "handle": "@LucaBrassi10x",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Ego",
+    "handle": "@Ego",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Hugo Toxxx",
+    "handle": "@HugoToxxx",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "James Cole",
+    "handle": "@JamesCole",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Refew",
+    "handle": "@Refew",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Dollar Prync",
+    "handle": "@DollarPrync",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Shimmi",
+    "handle": "@Shimmi",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Saul",
+    "handle": "@Saul",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Sima",
+    "handle": "@Sima",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Karlo",
+    "handle": "@Karlo",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Tisci",
+    "handle": "@Tisci",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "AstralKid22",
+    "handle": "@AstralKid22",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Momo",
+    "handle": "@Momo",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Chief Keef",
+    "handle": "@ChiefKeef",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Lil Durk",
+    "handle": "@LilDurk",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "G Herbo",
+    "handle": "@GHerbo",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Fivio Foreign",
+    "handle": "@FivioForeign",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Sheff G",
+    "handle": "@SheffG",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Sleepy Hallow",
+    "handle": "@SleepyHallow",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Polo G",
+    "handle": "@PoloG",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Denzel Curry",
+    "handle": "@DenzelCurry",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "JID",
+    "handle": "@JID",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Freddie Gibbs",
+    "handle": "@FreddieGibbs",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Vince Staples",
+    "handle": "@VinceStaples",
+    "approved": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Gazo",
+    "handle": "@Gazo",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Freeze Corleone",
+    "handle": "@FreezeCorleone",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Niska",
+    "handle": "@Niska",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Ziak",
+    "handle": "@Ziak",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Hamza",
+    "handle": "@Hamza",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "SDM",
+    "handle": "@SDM",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Tiakola",
+    "handle": "@Tiakola",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Dinos",
+    "handle": "@Dinos",
+    "approved": true,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Ufo361",
+    "handle": "@Ufo361",
+    "approved": true,
+    "categories": [
+      "GERMAN RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Haftbefehl",
+    "handle": "@Haftbefehl",
+    "approved": true,
+    "categories": [
+      "GERMAN RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Bonez MC",
+    "handle": "@BonezMC",
+    "approved": true,
+    "categories": [
+      "GERMAN RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Gzuz",
+    "handle": "@Gzuz",
+    "approved": true,
+    "categories": [
+      "GERMAN RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Pashanim",
+    "handle": "@Pashanim",
+    "approved": true,
+    "categories": [
+      "GERMAN RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "Ski Aggu",
+    "handle": "@SkiAggu",
+    "approved": true,
+    "categories": [
+      "GERMAN RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "OG Keemo",
+    "handle": "@OGKeemo",
+    "approved": true,
+    "categories": [
+      "GERMAN RAP"
+    ],
+    "verification": "Candidate handle; official identity requires verification before publication"
   }
 ]
