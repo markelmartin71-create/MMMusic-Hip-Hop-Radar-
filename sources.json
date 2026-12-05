@@ -274,20 +274,20 @@
   {
     "name": "Gleb",
     "handle": "@Gleb",
-    "approved": true,
+    "approved": false,
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "candidate; manual review required"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "DMS",
     "handle": "@DMS",
-    "approved": true,
+    "approved": false,
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "candidate; manual review required"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "H16",
@@ -310,11 +310,11 @@
   {
     "name": "Samey",
     "handle": "@Samey",
-    "approved": true,
+    "approved": false,
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "candidate; manual review required"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "FobiaKid",
@@ -571,11 +571,11 @@
   {
     "name": "JME",
     "handle": "@JME",
-    "approved": true,
+    "approved": false,
     "categories": [
       "UK RAP"
     ],
-    "verification": "candidate; manual review required"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "Ghetts",
@@ -994,11 +994,11 @@
   {
     "name": "RAPUBLIC",
     "handle": "@rapublic",
-    "approved": true,
+    "approved": false,
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "Candidate handle; review only until identity confirmed"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "Special Beatz",
@@ -1021,11 +1021,11 @@
   {
     "name": "NobodyListen",
     "handle": "@nobodylisten",
-    "approved": true,
+    "approved": false,
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "Candidate handle; review only until identity confirmed"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "Chop Down Records",
@@ -1291,20 +1291,20 @@
   {
     "name": "Paper Route Empire",
     "handle": "@paperrouteempire",
-    "approved": true,
+    "approved": false,
     "categories": [
       "US HIP HOP"
     ],
-    "verification": "Unverified handle candidate; review only until identity confirmed"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "TDE",
     "handle": "@tde",
-    "approved": true,
+    "approved": false,
     "categories": [
       "US HIP HOP"
     ],
-    "verification": "Unverified handle candidate; review only until identity confirmed"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "Dvojlitr Boyzz",
@@ -1318,11 +1318,11 @@
   {
     "name": "Haha Crew",
     "handle": "@hahacrew",
-    "approved": true,
+    "approved": false,
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "Unverified handle candidate; review only until identity confirmed"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "Gramo Rokkaz",
@@ -1336,11 +1336,11 @@
   {
     "name": "RICO",
     "handle": "@rico",
-    "approved": true,
+    "approved": false,
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "Unverified handle candidate; review only until identity confirmed"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "K-Trap",
@@ -1534,47 +1534,47 @@
   {
     "name": "Fumez The Engineer",
     "handle": "@FumezTheEngineer",
-    "approved": true,
+    "approved": false,
     "categories": [
       "UK RAP"
     ],
-    "verification": "Candidate handle; official identity requires verification before publication"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "Katana",
     "handle": "@Katana",
-    "approved": true,
+    "approved": false,
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "Candidate handle; official identity requires verification before publication"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "Dance Zone",
     "handle": "@DanceZone",
-    "approved": true,
+    "approved": false,
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "Candidate handle; official identity requires verification before publication"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "Hasan",
     "handle": "@Hasan",
-    "approved": true,
+    "approved": false,
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "Candidate handle; official identity requires verification before publication"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "PTK",
     "handle": "@PTK",
-    "approved": true,
+    "approved": false,
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "Candidate handle; official identity requires verification before publication"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "Calin",
@@ -1660,11 +1660,11 @@
   {
     "name": "Refew",
     "handle": "@Refew",
-    "approved": true,
+    "approved": false,
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "Candidate handle; official identity requires verification before publication"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "Dollar Prync",
@@ -1732,11 +1732,11 @@
   {
     "name": "Momo",
     "handle": "@Momo",
-    "approved": true,
+    "approved": false,
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "Candidate handle; official identity requires verification before publication"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "Chief Keef",
@@ -1813,11 +1813,11 @@
   {
     "name": "JID",
     "handle": "@JID",
-    "approved": true,
+    "approved": false,
     "categories": [
       "US HIP HOP"
     ],
-    "verification": "Candidate handle; official identity requires verification before publication"
+    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
     "name": "Freddie Gibbs",
