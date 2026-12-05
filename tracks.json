@@ -572,5 +572,31 @@
     ],
     "source": "UC-yXuc1__OzjwpsJPlxYUCQ",
     "verification": "Channel identity/metadata checks; AI origin not independently verified"
+  },
+  {
+    "id": "7N8pRNH2f8Y",
+    "artist": "(Malistrip) JV #SJ",
+    "title": "Bad boy",
+    "original_title": "(Malistrip) JV #SJ - Bad boy | Pressplay",
+    "url": "https://www.youtube.com/watch?v=7N8pRNH2f8Y",
+    "published": "2026-12-03T18:00:05Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCwxK6Ba2IzJXw8gW2ZPjHSw",
+    "verification": "Pressplay Media upload independently corroborated; AI origin not independently verified"
+  },
+  {
+    "id": "EVGK7N44IwI",
+    "artist": "(GGL) Wuni x May Squeeze x Tango x Lummie",
+    "title": "Lightwork Freestyle",
+    "original_title": "(GGL) Wuni x May Squeeze x Tango x Lummie - Lightwork Freestyle | Pressplay",
+    "url": "https://www.youtube.com/watch?v=EVGK7N44IwI",
+    "published": "2026-12-03T19:00:07Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCwxK6Ba2IzJXw8gW2ZPjHSw",
+    "verification": "Pressplay Media upload independently corroborated; AI origin not independently verified"
   }
 ]
