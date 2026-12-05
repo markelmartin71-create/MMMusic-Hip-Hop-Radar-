@@ -56,7 +56,7 @@ def main():
                 continue
             ch=channels[0]
             if ch['id'] in resolved or ch['id']=='UCKS1HX4moHCcDBZnM9k4giw': continue
-            if ch['id'] not in trusted and norm(ch['snippet']['title']) != norm(s['name']):
+            if ch['id'] not in trusted and norm(ch['snippet']['title']) != norm(s['name']) and not (s.get('channel_id') == ch['id'] and s.get('verification') == 'Verified official YouTube channel; individual release and genre review required'):
                 print('Channel identity requires verification:',s['name'],ch['snippet']['title'],ch['id'])
                 continue
             resolved.add(ch['id'])
@@ -117,7 +117,10 @@ def main():
             rap_artist_sources={'djwich','rest','pauliegarand','viktorsheen','yzomandias','niktendo','kontrafakt','rytmus','ektor','separ','gleb','dms','h16','pilc','samey','fobiakid','psh','pragounion','smackone','eminemmusic','nas','kendricklamar','jcole','pushat','bustarhymes','thealchemist','stormzy','skepta','jme','ghetts','kano','ajtracey','headieone','diggad','centralcee','koolsavas','sido','bushido','capitalbra','apache207','luciano','samydeluxe','sch','ninho','jul','kaaris','iam','rocmarciano'}
             artist_match=norm(t['artist']) in {norm(s['name']),norm(ch['snippet']['title'])}
             candidate_ok=(channel_match or handle_match) and ((norm(s['name']) in narrow_labels and official) or (norm(s['name']) in rap_artist_sources and artist_match and official))
-            if ch['id'] in trusted and official and not suspect and not status.get('containsSyntheticMedia') and status.get('privacyStatus')=='public' and key not in keys:
+            if status.get('containsSyntheticMedia') or suspect:
+                t['reason'] = 'AI indicator; manual review required'
+            t['thumbnail'] = video_meta[vid]['snippet'].get('thumbnails', {}).get('high', {}).get('url', '')
+            if (ch['id'] in trusted) and official and not suspect and not status.get('containsSyntheticMedia') and status.get('privacyStatus')=='public' and status.get('embeddable') is True and key not in keys:
                 t.pop('reason',None)
                 t['verification']='Channel identity/metadata checks; AI origin not independently verified'
                 tracks.append(t); keys.add(key); published+=1; pending.pop(vid,None)
