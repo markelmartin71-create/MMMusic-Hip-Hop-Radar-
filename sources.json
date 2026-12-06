@@ -1541,15 +1541,6 @@
     "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
   },
   {
-    "name": "Katana",
-    "handle": "@Katana",
-    "approved": false,
-    "categories": [
-      "CZ / SK RAP"
-    ],
-    "verification": "Quarantined: channel identity not independently verified; incorrect or ambiguous handle in scan 2026-12-05."
-  },
-  {
     "name": "Dance Zone",
     "handle": "@DanceZone",
     "approved": false,
