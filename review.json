@@ -119,19 +119,6 @@
     "thumbnail": "https://i.ytimg.com/vi/Ym5DQb7lzN8/maxresdefault.jpg"
   },
   {
-    "id": "Qlox9W_dRr4",
-    "artist": "Gotti Maras",
-    "title": "Congolais Mauvais #PR+",
-    "original_title": "Gotti Maras - Congolais Mauvais #PR+",
-    "url": "https://www.youtube.com/watch?v=Qlox9W_dRr4",
-    "published": "2026-11-29T15:00:37Z",
-    "categories": [
-      "FRENCH RAP"
-    ],
-    "source": "UC5BYACI8gIm3wDlVnhKFG5A",
-    "reason": "Release and artist verification required"
-  },
-  {
     "id": "03CjF28xC10",
     "artist": "[EXCLU] Crapule",
     "title": "CODE 111 #PlanèteRap",
@@ -361,5 +348,19 @@
     "source": "UC5BYACI8gIm3wDlVnhKFG5A",
     "reason": "Release and artist verification required",
     "thumbnail": "https://i.ytimg.com/vi/mYC8bQnFovY/maxresdefault.jpg"
+  },
+  {
+    "id": "cnfwrBzE4hs",
+    "artist": "[EXCLU] SABD",
+    "title": "PAPA EST DE RETOUR #PR+",
+    "original_title": "[EXCLU] SABD - PAPA EST DE RETOUR #PR+",
+    "url": "https://www.youtube.com/watch?v=cnfwrBzE4hs",
+    "published": "2026-12-06T14:00:30Z",
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "source": "UC5BYACI8gIm3wDlVnhKFG5A",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/cnfwrBzE4hs/maxresdefault.jpg"
   }
 ]
