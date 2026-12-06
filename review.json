@@ -105,20 +105,6 @@
     "reason": "Release and artist verification required"
   },
   {
-    "id": "Ym5DQb7lzN8",
-    "artist": "[EXCLU] LA7OUMA",
-    "title": "SHOOT #PR+",
-    "original_title": "[EXCLU] LA7OUMA - SHOOT #PR+",
-    "url": "https://www.youtube.com/watch?v=Ym5DQb7lzN8",
-    "published": "2026-11-29T18:00:02Z",
-    "categories": [
-      "FRENCH RAP"
-    ],
-    "source": "UC5BYACI8gIm3wDlVnhKFG5A",
-    "reason": "Release and artist verification required",
-    "thumbnail": "https://i.ytimg.com/vi/Ym5DQb7lzN8/maxresdefault.jpg"
-  },
-  {
     "id": "03CjF28xC10",
     "artist": "[EXCLU] Crapule",
     "title": "CODE 111 #PlanèteRap",
@@ -376,5 +362,33 @@
     "source": "UC5BYACI8gIm3wDlVnhKFG5A",
     "reason": "Release and artist verification required",
     "thumbnail": "https://i.ytimg.com/vi/y-Z9Yu1YHWI/maxresdefault.jpg"
+  },
+  {
+    "id": "wWNrYT2NzvA",
+    "artist": "BriX x Soul Sidhu",
+    "title": "ZIGANA [Music]",
+    "original_title": "BriX x Soul Sidhu - ZIGANA [Music] | GRM Daily",
+    "url": "https://www.youtube.com/watch?v=wWNrYT2NzvA",
+    "published": "2026-12-06T18:00:27Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCqTwKvjbTENZDGbz2si47ag",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/wWNrYT2NzvA/maxresdefault.jpg"
+  },
+  {
+    "id": "1XUbNmhRtcA",
+    "artist": "Stayhustling",
+    "title": "Lightwork Freestyle",
+    "original_title": "Stayhustling - Lightwork Freestyle | Pressplay",
+    "url": "https://www.youtube.com/watch?v=1XUbNmhRtcA",
+    "published": "2026-12-06T19:00:12Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCwxK6Ba2IzJXw8gW2ZPjHSw",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/1XUbNmhRtcA/maxresdefault.jpg"
   }
 ]
