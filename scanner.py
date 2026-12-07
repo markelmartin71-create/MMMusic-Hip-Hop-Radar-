@@ -190,6 +190,33 @@ def main():
         except (OSError,ValueError,KeyError) as e:
             print('Independent release lookup unavailable:',type(e).__name__, 'HTTP status:',getattr(e,'code',None), 'reason:',getattr(e,'reason',str(e)))
     print('Independent release verification:',checked)
+    # Independent Apple catalog fallback, with exact identity and release date.
+    apple_checked=0
+    for vid,t in list(pending.items()):
+        if apple_checked>=20: break
+        if vid in blocked or t.get('url') in blocked or 'AI' in t.get('reason','') or track_key(t.get('artist',''),t.get('title','')) in keys: continue
+        if re.search(r'planète.?rap|freestyle|podcast|soundtrack|grand theft auto|interview|teaser',t.get('original_title',''),re.I): continue
+        artist=t.get('artist',''); song=clean_title(t.get('title',''))
+        if not artist or not song: continue
+        apple_checked+=1
+        try:
+            country={'CZ / SK RAP':'cz','UK RAP':'gb','FR RAP':'fr','DE RAP':'de'}.get(next(iter(t.get('categories',[])),''),'us')
+            params={'term':artist+' '+song,'entity':'song','country':country,'limit':15}
+            time.sleep(3)
+            with urllib.request.urlopen('https://itunes.apple.com/search?'+urllib.parse.urlencode(params),timeout=15) as f: results=json.load(f).get('results',[])
+            for m in results:
+                if identity(m.get('trackName',''))!=identity(song) or identity(m.get('artistName',''))!=identity(artist): continue
+                if not re.search(r'hip.hop|rap',m.get('primaryGenreName',''),re.I): continue
+                date=datetime.datetime.fromisoformat(m['releaseDate'].replace('Z','+00:00'))
+                if not cutoff<=date<=datetime.datetime.now(datetime.timezone.utc): continue
+                t['independent_release_date']=date.date().isoformat()
+                t['apple_track_id']=m['trackId']
+                t['reason']='Apple catalog identity/date/genre matched; official channel and AI review required'
+                break
+        except (OSError,ValueError,KeyError) as e:
+            print('Apple catalog lookup unavailable:',getattr(e,'code',None),type(e).__name__)
+    print('Apple catalog verification:',apple_checked)
+
     save('tracks.json',tracks)
     review=[t for vid,t in pending.items() if vid not in {x.get('id') for x in tracks} and vid not in blocked and t.get('url') not in blocked and datetime.datetime.fromisoformat(t['published'].replace('Z','+00:00')).replace(tzinfo=datetime.timezone.utc) >= cutoff]
     save('review.json',review)
