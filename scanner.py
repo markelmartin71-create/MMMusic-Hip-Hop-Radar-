@@ -135,30 +135,30 @@ def main():
             seen.add(vid)
     # Bounded discovery beyond configured channels; candidates never auto-publish.
     queries=[('CZ / SK RAP','český rap official video'),('UK RAP','UK drill official music video'),('CZ / SK RAP','slovenský rap videoklip'),('US HIP HOP','hip hop official music video'),('DE RAP','deutschrap offizielles musikvideo'),('FR RAP','rap français clip officiel'),('CZ / SK RAP','český slovenský rap official audio'),('UK RAP','UK rap official audio'),('UNDERGROUND','boom bap official video'),('US HIP HOP','underground rap official audio')]
-    slot=(datetime.datetime.now(datetime.timezone.utc).hour//2 + datetime.datetime.now(datetime.timezone.utc).toordinal()) % len(queries)
-    category, query=queries[slot]
-    try:
-        found=api('search',part='snippet',type='video',videoCategoryId='10',q=query,publishedAfter=cutoff.isoformat().replace('+00:00','Z'),order='date',maxResults=50).get('items',[])
-        ids=[x['id']['videoId'] for x in found if x['id']['videoId'] not in seen and x['id']['videoId'] not in blocked and x['id']['videoId'] not in pending]
-        if ids:
-            for v in api('videos',part='snippet,contentDetails,status',id=','.join(ids)).get('items',[]):
-                n=v['snippet']; vid=v['id']; status=v.get('status',{}); url='https://www.youtube.com/watch?v='+vid
-                if url in blocked or status.get('privacyStatus')!='public' or status.get('embeddable') is not True or status.get('madeForKids'): continue
-                m=re.fullmatch(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?',v.get('contentDetails',{}).get('duration',''))
-                if not m: continue
-                h,mi,sec=(int(x or 0) for x in m.groups())
-                if not 90<=h*3600+mi*60+sec<=720: continue
-                title=n['title']
-                if re.search(r'\b(podcast|interview|reaction|shorts|trailer|teaser|reels|behind the scenes|type beat|instrumental|fan made|unofficial)\b',title,re.I): continue
-                if not re.search(r'\s+[-–—]\s+',title): continue
-                artist,song=re.split(r'\s+[-–—]\s+',title,maxsplit=1)
-                if track_key(artist,song) in keys: continue
-                suspect=status.get('containsSyntheticMedia') or re.search(r'\b(ai[- ]generated|ai music|suno|udio|ai cover|synthetic vocals)\b',title+' '+n.get('description',''),re.I)
-                thumbs=n.get('thumbnails',{})
-                pending[vid]={'id':vid,'artist':artist.strip(),'title':song.strip(),'original_title':title,'url':url,'published':n['publishedAt'],'categories':[category],'source':n['channelId'],'thumbnail':next((thumbs[k]['url'] for k in ('high','medium','default') if thumbs.get(k,{}).get('url')),''),'reason':'AI indicator; manual review required' if suspect else 'Discovery search; verify release date, genre and artist identity'}
-        print('Discovery search:',query,'results:',len(found))
-    except urllib.error.HTTPError as e:
-        print('Discovery search unavailable:',e.code)
+    # Scan all priority regions each run; bounded to ten search requests.
+    for category, query in queries:
+        try:
+            found=api('search',part='snippet',type='video',videoCategoryId='10',q=query,publishedAfter=cutoff.isoformat().replace('+00:00','Z'),order='date',maxResults=50).get('items',[])
+            ids=[x['id']['videoId'] for x in found if x['id']['videoId'] not in seen and x['id']['videoId'] not in blocked and x['id']['videoId'] not in pending]
+            if ids:
+                for v in api('videos',part='snippet,contentDetails,status',id=','.join(ids)).get('items',[]):
+                    n=v['snippet']; vid=v['id']; status=v.get('status',{}); url='https://www.youtube.com/watch?v='+vid
+                    if url in blocked or status.get('privacyStatus')!='public' or status.get('embeddable') is not True or status.get('madeForKids'): continue
+                    m=re.fullmatch(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?',v.get('contentDetails',{}).get('duration',''))
+                    if not m: continue
+                    h,mi,sec=(int(x or 0) for x in m.groups())
+                    if not 90<=h*3600+mi*60+sec<=720: continue
+                    title=n['title']
+                    if re.search(r'\b(podcast|interview|reaction|shorts|trailer|teaser|reels|behind the scenes|type beat|instrumental|fan made|unofficial)\b',title,re.I): continue
+                    if not re.search(r'\s+[-–—]\s+',title): continue
+                    artist,song=re.split(r'\s+[-–—]\s+',title,maxsplit=1)
+                    if track_key(artist,song) in keys: continue
+                    suspect=status.get('containsSyntheticMedia') or re.search(r'\b(ai[- ]generated|ai music|suno|udio|ai cover|synthetic vocals)\b',title+' '+n.get('description',''),re.I)
+                    thumbs=n.get('thumbnails',{})
+                    pending[vid]={'id':vid,'artist':artist.strip(),'title':song.strip(),'original_title':title,'url':url,'published':n['publishedAt'],'categories':[category],'source':n['channelId'],'thumbnail':next((thumbs[k]['url'] for k in ('high','medium','default') if thumbs.get(k,{}).get('url')),''),'reason':'AI indicator; manual review required' if suspect else 'Discovery search; verify release date, genre and artist identity'}
+            print('Discovery search:',query,'results:',len(found))
+        except urllib.error.HTTPError as e:
+            print('Discovery search unavailable:',e.code)
     # Recheck pending candidates against independent MusicBrainz release metadata.
     import unicodedata
     def identity(value):
