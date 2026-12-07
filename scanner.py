@@ -134,7 +134,7 @@ def main():
                 pending.pop(vid, None)
             seen.add(vid)
     # Bounded discovery beyond configured channels; candidates never auto-publish.
-    queries=[('CZ / SK RAP','český slovenský rap official video'),('UK RAP','UK drill official music video'),('US HIP HOP','hip hop official music video'),('UNDERGROUND','boom bap official video'),('FR RAP','rap français clip officiel'),('DE RAP','deutschrap offizielles musikvideo'),('UNDERGROUND','polski rap teledysk'),('UNDERGROUND','rap italiano video ufficiale')]
+    queries=[('CZ / SK RAP','český rap official video'),('UK RAP','UK drill official music video'),('CZ / SK RAP','slovenský rap videoklip'),('US HIP HOP','hip hop official music video'),('DE RAP','deutschrap offizielles musikvideo'),('FR RAP','rap français clip officiel'),('CZ / SK RAP','český slovenský rap official audio'),('UK RAP','UK rap official audio'),('UNDERGROUND','boom bap official video'),('US HIP HOP','underground rap official audio')]
     slot=(datetime.datetime.now(datetime.timezone.utc).hour//2 + datetime.datetime.now(datetime.timezone.utc).toordinal()) % len(queries)
     category, query=queries[slot]
     try:
