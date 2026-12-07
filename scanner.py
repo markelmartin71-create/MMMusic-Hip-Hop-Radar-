@@ -124,7 +124,7 @@ def main():
                 t['reason'] = 'AI indicator; manual review required'
             thumbs = video_meta[vid]['snippet'].get('thumbnails', {})
             t['thumbnail'] = next((thumbs[k]['url'] for k in ('maxres','standard','high','medium','default') if thumbs.get(k, {}).get('url')), '')
-            if (ch['id'] in trusted or (candidate_ok and artist_match and norm(s['name']) in rap_artist_sources)) and official and not suspect and not status.get('containsSyntheticMedia') and status.get('privacyStatus')=='public' and status.get('embeddable') is True and key not in keys:
+            if (ch['id'] in trusted or (candidate_ok and artist_match and norm(s['name']) in rap_artist_sources) or (s.get('channel_id') == ch['id'] and s.get('verification') == 'Verified official YouTube channel; individual release and genre review required' and norm(s['name']) in narrow_labels and distributed and re.search(r'\b(?:hip[ -]?hop|rap|drill|boom bap)\b', desc_full, re.I))) and official and not suspect and not status.get('containsSyntheticMedia') and status.get('privacyStatus')=='public' and status.get('embeddable') is True and key not in keys:
                 t.pop('reason',None)
                 t['verification']='Channel identity/metadata checks; AI origin not independently verified'
                 tracks.append(t); keys.add(key); published+=1; pending.pop(vid,None)
