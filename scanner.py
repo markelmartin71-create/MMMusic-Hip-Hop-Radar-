@@ -159,91 +159,28 @@ def main():
             print('Discovery search:',query,'results:',len(found))
         except urllib.error.HTTPError as e:
             print('Discovery search unavailable:',e.code)
-    # Recheck pending candidates against independent MusicBrainz release metadata.
-    import unicodedata
-    def identity(value):
-        return ''.join(c for c in unicodedata.normalize('NFKD',value.casefold()) if c.isalnum())
-    def clean_title(value):
-        return re.sub(r'\s*[\[(](?:official (?:music )?(?:video|audio)|music video|visualizer|clip officiel|teledysk)[\])]\s*','',value,flags=re.I).strip()
-    checked=0
-    mb_unavailable=0
-    for vid,t in list(pending.items()):
-        if checked>=20 or mb_unavailable>=2: break
-        if vid in blocked or t.get('url') in blocked or 'AI' in t.get('reason','') or track_key(t.get('artist',''),t.get('title','')) in keys: continue
-        if datetime.datetime.fromisoformat(t['published'].replace('Z','+00:00'))<cutoff: continue
-        if re.search(r'planète.?rap|#PR\+|freestyle|podcast|soundtrack|grand theft auto',t.get('original_title',''),re.I): continue
-        artist=t.get('artist',''); song=clean_title(t.get('title',''))
-        if not artist or not song: continue
-        checked+=1
-        try:
-            query='recording:"'+song.replace('"','')+'" AND artist:"'+artist.replace('"','')+'"'
-            req=urllib.request.Request('https://musicbrainz.org/ws/2/recording/?'+urllib.parse.urlencode({'query':query,'fmt':'json','limit':5}),headers={'User-Agent':'MMMusicRadar/1.0 (https://github.com/markelmartin71-create/MMMusic-Hip-Hop-Radar-)'})
-            time.sleep(1.1)
-            with urllib.request.urlopen(req,timeout=12) as f: matches=json.load(f).get('recordings',[])
-            for m in matches:
-                if identity(m.get('title',''))!=identity(song) or not any(identity(a.get('name',''))==identity(artist) for a in m.get('artist-credit',[])): continue
-                date=m.get('first-release-date','')
-                if not re.fullmatch(r'\d{4}-\d{2}-\d{2}',date) or not cutoff.date()<=datetime.date.fromisoformat(date)<=datetime.datetime.now(datetime.timezone.utc).date(): continue
-                t['independent_release_date']=date
-                t['musicbrainz_id']=m['id']
-                t['reason']='Release identity/date independently matched; verify official channel, rap genre and AI origin'
-                break
-        except (OSError,ValueError,KeyError) as e:
-            if getattr(e,'code',None) in (429,503): mb_unavailable+=1
-            print('Independent release lookup unavailable:',type(e).__name__, 'HTTP status:',getattr(e,'code',None), 'reason:',getattr(e,'reason',str(e)))
-    print('Independent release verification:',checked)
-    # Independent Apple catalog fallback, with exact identity and release date.
-    apple_checked=0
-    approved_ids=trusted | {x['channel_id'] for x in sources if x.get('approved') and x.get('channel_id') and x.get('verification')=='Verified official YouTube channel; individual release and genre review required'}
-    # Prioritize publishable official sources, then least recently checked.
-    ordered=sorted(pending.items(),key=lambda item:(bool(item[1].get('apple_last_checked')),item[1].get('source') not in approved_ids,item[1].get('apple_last_checked','')))
-    for vid,t in ordered:
-        if apple_checked>=40: break
-        if vid in blocked or t.get('url') in blocked or 'AI' in t.get('reason','') or track_key(t.get('artist',''),t.get('title','')) in keys: continue
-        if re.search(r'planète.?rap|freestyle|podcast|soundtrack|grand theft auto|interview|teaser',t.get('original_title',''),re.I): continue
-        artist=t.get('artist',''); song=clean_title(t.get('title',''))
-        if not artist or not song: continue
-        if re.search(r'\b(ai|suno|udio|type beat|fan made|unofficial|instrumental)\b',artist+' '+song,re.I): continue
-        apple_checked+=1
-        t['apple_last_checked']=datetime.datetime.now(datetime.timezone.utc).isoformat()
-        try:
-            country={'CZ / SK RAP':'cz','UK RAP':'gb','FR RAP':'fr','DE RAP':'de'}.get(next(iter(t.get('categories',[])),''),'us')
-            params={'term':artist+' '+song,'entity':'song','country':country,'limit':15}
-            time.sleep(3)
-            with urllib.request.urlopen('https://itunes.apple.com/search?'+urllib.parse.urlencode(params),timeout=15) as f: results=json.load(f).get('results',[])
-            for m in results:
-                if identity(m.get('trackName',''))!=identity(song) or identity(m.get('artistName',''))!=identity(artist): continue
-                if not re.search(r'hip.hop|rap',m.get('primaryGenreName',''),re.I): continue
-                date=datetime.datetime.fromisoformat(m['releaseDate'].replace('Z','+00:00'))
-                if not cutoff<=date<=datetime.datetime.now(datetime.timezone.utc): continue
-                t['independent_release_date']=date.date().isoformat()
-                t['apple_track_id']=m['trackId']
-                t['reason']='Apple catalog identity/date/genre matched; official channel and AI review required'
-                # Publish only with independently matched release and configured official channel.
-                approved_ids=trusted | {x['channel_id'] for x in sources if x.get('approved') and x.get('channel_id') and x.get('verification')=='Verified official YouTube channel; individual release and genre review required'}
-                videos=api('videos',part='snippet,status,contentDetails',id=vid).get('items',[])
-                if not videos: break
-                v=videos[0]; n=v['snippet']; st=v.get('status',{})
-                if n.get('channelId')!=t.get('source') or n.get('categoryId')!='10' or st.get('privacyStatus')!='public' or st.get('embeddable') is not True or st.get('containsSyntheticMedia') or st.get('madeForKids'): break
-                evidence=n.get('title','')+' '+n.get('description','')
-                if re.search(r'\b(ai|suno|udio|synthetic vocals|type beat|fan made|unofficial|remix|reaction|podcast|teaser)\b',evidence,re.I): break
-                if not t.get('thumbnail') or track_key(artist,song) in keys: break
-                if re.search(r'\b(sample pack|loop kit|beat pack|preview|snippet|trailer|interview|podcast|type beat)\b',n.get('title',''),re.I): break
-                if t.get('source') not in approved_ids:
-                    if not (re.search(r'Provided to YouTube by .+',n.get('description',''),re.I) and re.search(r'Auto-generated by YouTube',n.get('description',''),re.I)): break
-                elif not re.search(r'official|oficiální|oficiálny|teledysk|clip officiel|provided to youtube by',evidence,re.I): break
-                t['title']=song
-                t['published']=date.isoformat()
-                t['verification']='Official configured channel or distributor metadata and Apple catalog exact artist/title/date/rap genre; AI indicators screened'
-                t.pop('reason',None)
-                tracks.append(t); keys.add(track_key(artist,song)); seen.add(vid); pending.pop(vid,None); published+=1
-                print('Published independently matched release:',artist,song)
-
-                break
-        except (OSError,ValueError,KeyError) as e:
-            print('Apple catalog lookup unavailable:',getattr(e,'code',None),type(e).__name__)
-    print('Apple catalog verification:',apple_checked,'eligible official queue:',sum(t.get('source') in approved_ids for t in pending.values()))
-
+    # Automatic publication: no mandatory independent catalog approval.
+    excluded=r'\b(ai[- ]generated|ai music|suno|udio|ai cover|synthetic vocals|ai vocals|artificial intelligence|sample pack|loop kit|beat pack|type beat|podcast|interview|reaction|shorts|trailer|teaser|preview|snippet|behind the scenes|fan made|unofficial)\b'
+    ids=list(pending)
+    for offset in range(0,len(ids),50):
+        batch=ids[offset:offset+50]
+        for v in api('videos',part='snippet,contentDetails,status',id=','.join(batch)).get('items',[]):
+            vid=v['id']; t=pending[vid]; n=v['snippet']; st=v.get('status',{})
+            if vid in blocked or t.get('url') in blocked or n.get('channelId') in blocked: continue
+            if st.get('privacyStatus')!='public' or st.get('embeddable') is not True or st.get('madeForKids') or st.get('containsSyntheticMedia'): continue
+            if n.get('categoryId')!='10' or re.search(excluded,n.get('title','')+' '+n.get('description',''),re.I): continue
+            if 'AI' in t.get('reason',''): continue
+            if datetime.datetime.fromisoformat(n['publishedAt'].replace('Z','+00:00'))<cutoff: continue
+            m=re.fullmatch(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?',v.get('contentDetails',{}).get('duration',''))
+            if not m: continue
+            h,mi,sec=(int(x or 0) for x in m.groups())
+            if not 90<=h*3600+mi*60+sec<=720: continue
+            key=track_key(t.get('artist',''),t.get('title',''))
+            if not all(key) or key in keys or vid in {x.get('id') for x in tracks}: continue
+            t.pop('reason',None)
+            t['verification']='Automatic content screening; YouTube upload date, AI origin not guaranteed'
+            tracks.append(t); keys.add(key); published+=1
+    pending.clear()
     save('tracks.json',tracks)
     review=[t for vid,t in pending.items() if vid not in {x.get('id') for x in tracks} and vid not in blocked and t.get('url') not in blocked and datetime.datetime.fromisoformat(t['published'].replace('Z','+00:00')).replace(tzinfo=datetime.timezone.utc) >= cutoff]
     save('review.json',review)
