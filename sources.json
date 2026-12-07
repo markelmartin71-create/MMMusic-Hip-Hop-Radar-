@@ -1962,5 +1962,32 @@
       "GERMAN RAP"
     ],
     "verification": "Candidate handle; official identity requires verification before publication"
+  },
+  {
+    "name": "CrhymeTV",
+    "handle": "@crhymetv",
+    "approved": true,
+    "categories": [
+      "DE RAP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "KMNGANG",
+    "handle": "@kmngang",
+    "approved": true,
+    "categories": [
+      "DE RAP"
+    ],
+    "verification": "candidate; manual review required"
+  },
+  {
+    "name": "MERO",
+    "handle": "@merooffiziell",
+    "approved": true,
+    "categories": [
+      "DE RAP"
+    ],
+    "verification": "candidate; manual review required"
   }
 ]
