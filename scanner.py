@@ -166,8 +166,9 @@ def main():
     def clean_title(value):
         return re.sub(r'\s*[\[(](?:official (?:music )?(?:video|audio)|music video|visualizer|clip officiel|teledysk)[\])]\s*','',value,flags=re.I).strip()
     checked=0
+    mb_unavailable=0
     for vid,t in list(pending.items()):
-        if checked>=20: break
+        if checked>=20 or mb_unavailable>=2: break
         if vid in blocked or t.get('url') in blocked or 'AI' in t.get('reason','') or track_key(t.get('artist',''),t.get('title','')) in keys: continue
         if datetime.datetime.fromisoformat(t['published'].replace('Z','+00:00'))<cutoff: continue
         if re.search(r'planète.?rap|#PR\+|freestyle|podcast|soundtrack|grand theft auto',t.get('original_title',''),re.I): continue
@@ -188,17 +189,24 @@ def main():
                 t['reason']='Release identity/date independently matched; verify official channel, rap genre and AI origin'
                 break
         except (OSError,ValueError,KeyError) as e:
+            if getattr(e,'code',None) in (429,503): mb_unavailable+=1
             print('Independent release lookup unavailable:',type(e).__name__, 'HTTP status:',getattr(e,'code',None), 'reason:',getattr(e,'reason',str(e)))
     print('Independent release verification:',checked)
     # Independent Apple catalog fallback, with exact identity and release date.
     apple_checked=0
-    for vid,t in list(pending.items()):
+    approved_ids=trusted | {x['channel_id'] for x in sources if x.get('approved') and x.get('channel_id') and x.get('verification')=='Verified official YouTube channel; individual release and genre review required'}
+    # Prioritize publishable official sources, then least recently checked.
+    ordered=sorted(pending.items(),key=lambda item:(item[1].get('source') not in approved_ids,item[1].get('apple_last_checked','')))
+    for vid,t in ordered:
         if apple_checked>=20: break
         if vid in blocked or t.get('url') in blocked or 'AI' in t.get('reason','') or track_key(t.get('artist',''),t.get('title','')) in keys: continue
         if re.search(r'planète.?rap|freestyle|podcast|soundtrack|grand theft auto|interview|teaser',t.get('original_title',''),re.I): continue
         artist=t.get('artist',''); song=clean_title(t.get('title',''))
         if not artist or not song: continue
+        if t.get('source') not in approved_ids: continue
+        if re.search(r'\b(ai|suno|udio|type beat|fan made|unofficial|instrumental)\b',artist+' '+song,re.I): continue
         apple_checked+=1
+        t['apple_last_checked']=datetime.datetime.now(datetime.timezone.utc).isoformat()
         try:
             country={'CZ / SK RAP':'cz','UK RAP':'gb','FR RAP':'fr','DE RAP':'de'}.get(next(iter(t.get('categories',[])),''),'us')
             params={'term':artist+' '+song,'entity':'song','country':country,'limit':15}
@@ -233,7 +241,7 @@ def main():
                 break
         except (OSError,ValueError,KeyError) as e:
             print('Apple catalog lookup unavailable:',getattr(e,'code',None),type(e).__name__)
-    print('Apple catalog verification:',apple_checked)
+    print('Apple catalog verification:',apple_checked,'eligible official queue:',sum(t.get('source') in approved_ids for t in pending.values()))
 
     save('tracks.json',tracks)
     review=[t for vid,t in pending.items() if vid not in {x.get('id') for x in tracks} and vid not in blocked and t.get('url') not in blocked and datetime.datetime.fromisoformat(t['published'].replace('Z','+00:00')).replace(tzinfo=datetime.timezone.utc) >= cutoff]
