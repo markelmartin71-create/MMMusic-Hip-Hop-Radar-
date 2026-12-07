@@ -188,7 +188,7 @@ def main():
                 t['reason']='Release identity/date independently matched; verify official channel, rap genre and AI origin'
                 break
         except (OSError,ValueError,KeyError) as e:
-            print('Independent release lookup unavailable:',type(e).__name__)
+            print('Independent release lookup unavailable:',type(e).__name__, 'HTTP status:',getattr(e,'code',None), 'reason:',getattr(e,'reason',str(e)))
     print('Independent release verification:',checked)
     save('tracks.json',tracks)
     review=[t for vid,t in pending.items() if vid not in {x.get('id') for x in tracks} and vid not in blocked and t.get('url') not in blocked and datetime.datetime.fromisoformat(t['published'].replace('Z','+00:00')).replace(tzinfo=datetime.timezone.utc) >= cutoff]
