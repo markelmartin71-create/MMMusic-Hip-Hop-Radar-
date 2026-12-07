@@ -135,7 +135,7 @@ def main():
             seen.add(vid)
     # Bounded discovery beyond configured channels; candidates never auto-publish.
     queries=[('CZ / SK RAP','český slovenský rap official video'),('UK RAP','UK drill official music video'),('US HIP HOP','hip hop official music video'),('UNDERGROUND','boom bap official video'),('FR RAP','rap français clip officiel'),('DE RAP','deutschrap offizielles musikvideo'),('UNDERGROUND','polski rap teledysk'),('UNDERGROUND','rap italiano video ufficiale')]
-    slot=datetime.datetime.now(datetime.timezone.utc).hour % len(queries)
+    slot=(datetime.datetime.now(datetime.timezone.utc).hour//2 + datetime.datetime.now(datetime.timezone.utc).toordinal()) % len(queries)
     category, query=queries[slot]
     try:
         found=api('search',part='snippet',type='video',videoCategoryId='10',q=query,publishedAfter=cutoff.isoformat().replace('+00:00','Z'),order='date',maxResults=50).get('items',[])
@@ -149,7 +149,7 @@ def main():
                 h,mi,sec=(int(x or 0) for x in m.groups())
                 if not 90<=h*3600+mi*60+sec<=720: continue
                 title=n['title']
-                if re.search(r'\b(podcast|interview|reaction|shorts|trailer|teaser|reels|behind the scenes)\b',title,re.I): continue
+                if re.search(r'\b(podcast|interview|reaction|shorts|trailer|teaser|reels|behind the scenes|type beat|instrumental|fan made|unofficial)\b',title,re.I): continue
                 if not re.search(r'\s+[-–—]\s+',title): continue
                 artist,song=re.split(r'\s+[-–—]\s+',title,maxsplit=1)
                 if track_key(artist,song) in keys: continue
@@ -212,6 +212,24 @@ def main():
                 t['independent_release_date']=date.date().isoformat()
                 t['apple_track_id']=m['trackId']
                 t['reason']='Apple catalog identity/date/genre matched; official channel and AI review required'
+                # Publish only with independently matched release and configured official channel.
+                approved_ids=trusted | {x['channel_id'] for x in sources if x.get('approved') and x.get('channel_id') and x.get('verification')=='Verified official YouTube channel; individual release and genre review required'}
+                if t.get('source') not in approved_ids: break
+                videos=api('videos',part='snippet,status,contentDetails',id=vid).get('items',[])
+                if not videos: break
+                v=videos[0]; n=v['snippet']; st=v.get('status',{})
+                if n.get('channelId')!=t.get('source') or n.get('categoryId')!='10' or st.get('privacyStatus')!='public' or st.get('embeddable') is not True or st.get('containsSyntheticMedia') or st.get('madeForKids'): break
+                evidence=n.get('title','')+' '+n.get('description','')
+                if re.search(r'\b(ai|suno|udio|synthetic vocals|type beat|fan made|unofficial|remix|reaction|podcast|teaser)\b',evidence,re.I): break
+                if not t.get('thumbnail') or track_key(artist,song) in keys: break
+                if not re.search(r'official|oficiální|oficiálny|teledysk|clip officiel|provided to youtube by',evidence,re.I): break
+                t['title']=song
+                t['published']=date.isoformat()
+                t['verification']='Official configured channel and Apple catalog exact artist/title/date/rap genre; AI indicators screened'
+                t.pop('reason',None)
+                tracks.append(t); keys.add(track_key(artist,song)); seen.add(vid); pending.pop(vid,None); published+=1
+                print('Published independently matched release:',artist,song)
+
                 break
         except (OSError,ValueError,KeyError) as e:
             print('Apple catalog lookup unavailable:',getattr(e,'code',None),type(e).__name__)
