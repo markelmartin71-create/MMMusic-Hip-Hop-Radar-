@@ -1,6 +1,10 @@
 name: Hip Hop Scanner
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'scanner.py'
+      - '.github/workflows/scanner.yml'
   schedule:
     - cron: '25 */2 * * *'
 permissions:
