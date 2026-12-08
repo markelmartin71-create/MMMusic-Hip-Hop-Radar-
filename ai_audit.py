@@ -29,8 +29,10 @@ for x in rows:
         continue
     if vid in blocked or channel in blocked or any(x.get(k) in blocked for k in ('channelId','source') if isinstance(x.get(k),str)) or x.get('containsSyntheticMedia') is True or v.get('status',{}).get('containsSyntheticMedia') is True or pattern.search(' '.join(map(str,fields))):
         if vid: blocked.add(vid)
-    elif re.search(r'\b(?:dj\s*set|live\s*set|mega\s*mix|megamix|continuous mix|nonstop mix|dj mix|full set)\b', str(s.get('title',x.get('title',''))), re.I):
+    elif re.search(r'\b(?:dj\s*set|live\s*set|mega\s*mix|megamix|continuous mix|non[- ]?stop mix|dj mix|full set|live mix|festival set|deep house|tech house|house remix|techno remix|edm remix|podcast|sample pack|type beat)\b', str(s.get('title',x.get('title',''))), re.I):
         if vid: blocked.add(vid)
+    elif not v or v.get('status',{}).get('privacyStatus') != 'public':
+        continue
     else:
         keep.append(x)
 if isinstance(raw,dict):
