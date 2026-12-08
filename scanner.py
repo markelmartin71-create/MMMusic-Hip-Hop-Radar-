@@ -18,6 +18,9 @@ def main():
     if not sources: print('No approved sources configured'); return
     if not os.getenv('YOUTUBE_API_KEY'): raise SystemExit('Missing YOUTUBE_API_KEY')
     tracks=load('tracks.json'); review=load('review.json'); blocked=set(load('blacklist.json'))
+    def is_blocked(t): return any(t.get(k) in blocked for k in ('id','url','source'))
+    tracks=[t for t in tracks if not is_blocked(t)]
+    review=[t for t in review if not is_blocked(t)]
     seen={t.get('id') for t in tracks}
     pending={t.get('id'):t for t in review}
     cutoff=datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(days=7)
@@ -56,6 +59,7 @@ def main():
                 continue
             ch=channels[0]
             if ch['id'] in resolved or ch['id']=='UCKS1HX4moHCcDBZnM9k4giw': continue
+            if ch['id'] in blocked: continue
             if ch['id'] not in trusted and norm(ch['snippet']['title']) != norm(s['name']) and not (s.get('channel_id') == ch['id'] and s.get('verification') == 'Verified official YouTube channel; individual release and genre review required'):
                 print('Channel identity requires verification:',s['name'],ch['snippet']['title'],ch['id'])
                 continue
@@ -143,7 +147,7 @@ def main():
             if ids:
                 for v in api('videos',part='snippet,contentDetails,status',id=','.join(ids)).get('items',[]):
                     n=v['snippet']; vid=v['id']; status=v.get('status',{}); url='https://www.youtube.com/watch?v='+vid
-                    if url in blocked or status.get('privacyStatus')!='public' or status.get('embeddable') is not True or status.get('madeForKids'): continue
+                    if n.get('channelId') in blocked or url in blocked or status.get('privacyStatus')!='public' or status.get('embeddable') is not True or status.get('madeForKids'): continue
                     m=re.fullmatch(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?',v.get('contentDetails',{}).get('duration',''))
                     if not m: continue
                     h,mi,sec=(int(x or 0) for x in m.groups())
@@ -182,7 +186,7 @@ def main():
             tracks.append(t); keys.add(key); published+=1
     pending.clear()
     save('tracks.json',tracks)
-    review=[t for vid,t in pending.items() if vid not in {x.get('id') for x in tracks} and vid not in blocked and t.get('url') not in blocked and datetime.datetime.fromisoformat(t['published'].replace('Z','+00:00')).replace(tzinfo=datetime.timezone.utc) >= cutoff]
+    review=[t for vid,t in pending.items() if vid not in {x.get('id') for x in tracks} and vid not in blocked and not is_blocked(t) and datetime.datetime.fromisoformat(t['published'].replace('Z','+00:00')).replace(tzinfo=datetime.timezone.utc) >= cutoff]
     save('review.json',review)
     print('Automatically published:',published)
     print('Review queue:',len(review))
