@@ -16,6 +16,9 @@ for i in range(0,len(ids),50):
     url='https://www.googleapis.com/youtube/v3/videos?'+urllib.parse.urlencode({'part':'snippet,status','id':','.join(ids[i:i+50])})
     with urllib.request.urlopen(urllib.request.Request(url,headers={'X-Goog-Api-Key':key}),timeout=30) as response:
         meta.update({v['id']:v for v in json.load(response)['items']})
+blocked_names = {'afrosouls01', 'alexosbp', 'noiraofficialmk', 'afrosouls', 'noiraofficial'}
+def normalized_name(value):
+    return re.sub(r'[^a-z0-9]', '', str(value).lower())
 keep=[]
 for x in rows:
     vid=x.get('id')
@@ -27,7 +30,7 @@ for x in rows:
     if not v and ('spotify' in str(x.get('url','')).lower() or str(x.get('platform','')).lower() == 'spotify'):
         keep.append(x)
         continue
-    if vid in blocked or channel in blocked or any(x.get(k) in blocked for k in ('channelId','source') if isinstance(x.get(k),str)) or x.get('containsSyntheticMedia') is True or v.get('status',{}).get('containsSyntheticMedia') is True or pattern.search(' '.join(map(str,fields))):
+    if any(normalized_name(value) in blocked_names for value in (s.get('channelTitle'), x.get('channel'), x.get('channelTitle'), x.get('source'), x.get('channelHandle'), x.get('artist'), x.get('uploader'))) or vid in blocked or channel in blocked or any(x.get(k) in blocked for k in ('channelId','source') if isinstance(x.get(k),str)) or x.get('containsSyntheticMedia') is True or v.get('status',{}).get('containsSyntheticMedia') is True or pattern.search(' '.join(map(str,fields))):
         if vid: blocked.add(vid)
     elif re.search(r'\b(?:dj\s*set|live\s*set|mega\s*mix|megamix|continuous mix|non[- ]?stop mix|dj mix|full set|live mix|festival set|deep house|tech house|house remix|techno remix|edm remix|podcast|sample pack|type beat)\b', str(s.get('title',x.get('title',''))), re.I):
         if vid: blocked.add(vid)
