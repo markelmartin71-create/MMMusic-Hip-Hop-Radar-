@@ -18,7 +18,7 @@ def main():
     if not sources: print('No approved sources configured'); return
     if not os.getenv('YOUTUBE_API_KEY'): raise SystemExit('Missing YOUTUBE_API_KEY')
     tracks=load('tracks.json'); review=load('review.json'); blocked=set(load('blacklist.json'))
-    def is_blocked(t): return any(t.get(k) in blocked for k in ('id','url','source'))
+    def is_blocked(t): return any(t.get(k) in blocked for k in ('id','url','source')) or bool(re.search(r'naikwoo', ' '.join(str(t.get(k,'')) for k in ('artist','source','original_title')),re.I))
     tracks=[t for t in tracks if not is_blocked(t)]
     review=[t for t in review if not is_blocked(t)]
     seen={t.get('id') for t in tracks}
@@ -39,7 +39,7 @@ def main():
     unresolved_index=0
     keys={track_key(t.get('artist',''),t.get('title','')) for t in tracks}
     for s in sorted(sources,key=lambda s: 'CZ / SK RAP' not in s.get('categories',[])):
-        if not s.get('approved'): continue
+        if not s.get('approved') or 'naikwoo' in str(s).casefold(): continue
         try:
             params={'id':s['channel_id']} if s.get('channel_id') else {'forHandle':s['handle']}
             try:
@@ -68,13 +68,19 @@ def main():
             print('Resolved:',s['name'],ch['snippet']['title'],ch['id'])
             result=api('playlistItems',part='snippet,contentDetails',playlistId=ch['contentDetails']['relatedPlaylists']['uploads'],maxResults=50)
         except urllib.error.HTTPError as e:
-            if e.code in (401,403,429): raise SystemExit('API access or quota error: '+str(e.code))
+            if e.code in (401,403,429):
+                print('API access or quota error:',e.code); break
             print('Source error:',s['name'],e.code); continue
         print('Uploads fetched:',len(result.get('items',[])))
         items=result.get('items',[])
         items=[x for x in items if datetime.datetime.fromisoformat(x.get('contentDetails',{}).get('videoPublishedAt',x['snippet']['publishedAt']).replace('Z','+00:00')) >= cutoff and x['snippet']['resourceId']['videoId'] not in seen]
         if not items: continue
-        metadata=api('videos',part='snippet,contentDetails,status',id=','.join(x['snippet']['resourceId']['videoId'] for x in items)).get('items',[])
+        try:
+            metadata=api('videos',part='snippet,contentDetails,status',id=','.join(x['snippet']['resourceId']['videoId'] for x in items)).get('items',[])
+        except urllib.error.HTTPError as e:
+            print('Metadata unavailable:',e.code)
+            if e.code in (401,403,429): break
+            continue
         eligible=set()
         for v in metadata:
             if v['snippet'].get('categoryId')!='10' or v.get('status',{}).get('madeForKids'): continue
@@ -94,6 +100,7 @@ def main():
             if vid not in eligible: continue
             if vid in seen or vid in blocked or url in blocked: continue
             title=n['title']; desc=n.get('description','')
+            if re.search(r'\b(?:deep house|tech house|techno|edm|dj set|megamix|sample pack|type beat)\b',title,re.I): continue
             if re.search(r'\b(holiday sale|site-wide sale|grand theft auto|planète rap|planèterap|black friday|cartoon|for kids|episode|merch|interview|podcast|trailer|teaser|behind the scenes|shorts|reaction|announcement)\b',title,re.I): continue
             if not re.search(r'\s+[-–—]\s+',title):
                 full=video_meta[vid]['snippet'].get('description','')
@@ -140,7 +147,9 @@ def main():
     # Bounded discovery beyond configured channels; candidates never auto-publish.
     queries=[('CZ / SK RAP','český rap official video'),('UK RAP','UK drill official music video'),('CZ / SK RAP','slovenský rap videoklip'),('US HIP HOP','hip hop official music video'),('DE RAP','deutschrap offizielles musikvideo'),('FR RAP','rap français clip officiel'),('CZ / SK RAP','český slovenský rap official audio'),('UK RAP','UK rap official audio'),('UNDERGROUND','boom bap official video'),('US HIP HOP','underground rap official audio')]
     # Scan all priority regions each run; bounded to ten search requests.
-    for category, query in queries:
+    save('tracks.json',tracks)
+    save('review.json',list(pending.values()))
+    for category, query in [queries[datetime.datetime.now(datetime.timezone.utc).hour % len(queries)]]:
         try:
             found=api('search',part='snippet',type='video',videoCategoryId='10',q=query,publishedAfter=cutoff.isoformat().replace('+00:00','Z'),order='date',maxResults=50).get('items',[])
             ids=[x['id']['videoId'] for x in found if x['id']['videoId'] not in seen and x['id']['videoId'] not in blocked and x['id']['videoId'] not in pending]
@@ -168,12 +177,18 @@ def main():
     ids=list(pending)
     for offset in range(0,len(ids),50):
         batch=ids[offset:offset+50]
-        for v in api('videos',part='snippet,contentDetails,status',id=','.join(batch)).get('items',[]):
+        try:
+            batch_meta=api('videos',part='snippet,contentDetails,status',id=','.join(batch)).get('items',[])
+        except urllib.error.HTTPError as e:
+            print('Review metadata unavailable:',e.code); break
+        for v in batch_meta:
             vid=v['id']; t=pending[vid]; n=v['snippet']; st=v.get('status',{})
             if vid in blocked or t.get('url') in blocked or n.get('channelId') in blocked: continue
             if st.get('privacyStatus')!='public' or st.get('embeddable') is not True or st.get('madeForKids') or st.get('containsSyntheticMedia'): continue
             if n.get('categoryId')!='10' or re.search(excluded,n.get('title','')+' '+n.get('description',''),re.I): continue
             if 'AI' in t.get('reason',''): continue
+            if re.search(r'\b(?:deep house|tech house|techno|edm|dj set|megamix|sample pack|type beat)\b',n.get('title',''),re.I): continue
+            if not re.search(r'\b(?:hip[ -]?hop|rap|drill|boom bap|trap)\b',n.get('title','')+' '+n.get('description',''),re.I): continue
             if datetime.datetime.fromisoformat(n['publishedAt'].replace('Z','+00:00'))<cutoff: continue
             m=re.fullmatch(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?',v.get('contentDetails',{}).get('duration',''))
             if not m: continue
@@ -184,7 +199,7 @@ def main():
             t.pop('reason',None)
             t['verification']='Automatic content screening; YouTube upload date, AI origin not guaranteed'
             tracks.append(t); keys.add(key); published+=1
-    pending.clear()
+    # Preserve unresolved candidates; published IDs are removed below.
     save('tracks.json',tracks)
     review=[t for vid,t in pending.items() if vid not in {x.get('id') for x in tracks} and vid not in blocked and not is_blocked(t) and datetime.datetime.fromisoformat(t['published'].replace('Z','+00:00')).replace(tzinfo=datetime.timezone.utc) >= cutoff]
     save('review.json',review)
