@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'scanner.py'
+      - 'ai_audit.py'
       - '.github/workflows/scanner.yml'
   schedule:
     - cron: '25 */2 * * *'
