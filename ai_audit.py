@@ -7,7 +7,8 @@ bp=Path('blacklist.json')
 blocked=set(json.loads(bp.read_text()) if bp.exists() else [])
 blocked.update(["EbNM7m3BFtc","PYWw77yHOCA","8h6RGUt12Wk","UCV1GTOyI1cKtPVbmDKFJCYw","SkcU4GGxCNw","UC92krST3pnNcllloV-ztDqA","LNVjFVliX5I","UC4CwkWV-OOiO0zxaeR5cvRw","FS6qERjG1K8","UCyIMPFuovh4iLqBYzbIksMw","MNymWTOiLUY","VvQu3gfikn8","UCy-UUN1zLpsWI7bbcEPlykg","7tlYZFgkYzY","UCzbAii29VCEddNveHklcuTA"])
 blocked.update(['3gnfT8X1siU','5tx1Q21aPzg','C52q6_w4mSQ','_jf-HpEAlWA'])
-pattern=re.compile(r'\b(?:ai|a[.]i[.]?|artificial intelligence|ai[- ]generated|ai music|ai cover|ai remix|ai vocals|synthetic vocals|generated (?:with|by) (?:ai|suno|udio)|suno ai|udio ai)\b',re.I)
+blocked.update(['UCfM0aXgamOwA8_Zye022etw','UCr6__9qdZFA2DSZEkZVzvTQ','Sb7M2FvnXps','gGGmgPvbDGQ','Q5X1o9ox3-w','iA2sCbp_mNM'])
+pattern=re.compile(r'\b(?:ai|a[.]i[.]?|artificial intelligence|künstlich(?:e|er|en|es) intelligenz|KI[- ]Unterstützung|KI[- ]generiert|umělá inteligence|umělé inteligence|umelá inteligencia|intelligence artificielle|généré par IA|штучн(?:ий|ого) інтелект|ai[- ]generated|ai music|ai cover|ai remix|ai vocals|synthetic vocals|generated (?:with|by) (?:ai|suno|udio)|suno ai|udio ai)\b',re.I)
 key=os.environ['YOUTUBE_API_KEY']
 meta={}
 ids=list(dict.fromkeys(x['id'] for x in rows if re.fullmatch(r'[A-Za-z0-9_-]{11}',str(x.get('id','')))))
@@ -26,7 +27,7 @@ for x in rows:
     if not v and ('spotify' in str(x.get('url','')).lower() or str(x.get('platform','')).lower() == 'spotify'):
         keep.append(x)
         continue
-    if vid in blocked or channel in blocked or x.get('containsSyntheticMedia') is True or v.get('status',{}).get('containsSyntheticMedia') is True or pattern.search(' '.join(map(str,fields))):
+    if vid in blocked or channel in blocked or any(x.get(k) in blocked for k in ('channelId','source') if isinstance(x.get(k),str)) or x.get('containsSyntheticMedia') is True or v.get('status',{}).get('containsSyntheticMedia') is True or pattern.search(' '.join(map(str,fields))):
         if vid: blocked.add(vid)
     elif re.search(r'\b(?:dj\s*set|live\s*set|mega\s*mix|megamix|continuous mix|nonstop mix|dj mix|full set)\b', str(s.get('title',x.get('title',''))), re.I):
         if vid: blocked.add(vid)
