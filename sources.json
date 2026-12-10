@@ -188,7 +188,8 @@
     "categories": [
       "CZ / SK RAP"
     ],
-    "verification": "candidate; manual review required"
+    "verification": "candidate; manual review required",
+    "seed_video_url": "https://www.youtube.com/watch?v=6YtTd2r10P0"
   },
   {
     "name": "Rest",
@@ -566,7 +567,8 @@
     "categories": [
       "UK RAP"
     ],
-    "verification": "candidate; manual review required"
+    "verification": "candidate; manual review required",
+    "seed_video_url": "https://www.youtube.com/watch?v=dXkbBFwo05U"
   },
   {
     "name": "JME",
@@ -1989,5 +1991,115 @@
       "DE RAP"
     ],
     "verification": "candidate; manual review required"
+  },
+  {
+    "name": "UKDrill Nation",
+    "approved": false,
+    "categories": [
+      "UK RAP",
+      "DRILL"
+    ],
+    "verification": "Resolve exact channel ID from seed video and verify identity and AI policy before enabling",
+    "seed_video_url": "https://www.youtube.com/watch?v=oDxkl-Y-sxI"
+  },
+  {
+    "name": "Shuuds",
+    "approved": false,
+    "categories": [
+      "UK RAP",
+      "DRILL"
+    ],
+    "verification": "Resolve exact channel ID from seed video and verify identity and AI policy before enabling",
+    "seed_video_url": "https://www.youtube.com/watch?v=VutL4kLijHM"
+  },
+  {
+    "name": "JEEZY",
+    "approved": false,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Resolve exact channel ID from seed video and verify identity and AI policy before enabling",
+    "seed_video_url": "https://www.youtube.com/watch?v=MWtHkMolcTM"
+  },
+  {
+    "name": "Irko",
+    "approved": false,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Resolve exact channel ID from seed video and verify identity and AI policy before enabling",
+    "seed_video_url": "https://www.youtube.com/watch?v=p9nfjf4e1FY"
+  },
+  {
+    "name": "Ziak C.C",
+    "approved": false,
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "verification": "Resolve exact channel ID from seed video and verify identity and AI policy before enabling",
+    "seed_video_url": "https://www.youtube.com/watch?v=FCJe9lHVQM0"
+  },
+  {
+    "name": "mgk",
+    "approved": false,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Resolve exact channel ID from seed video and verify identity and AI policy before enabling",
+    "seed_video_url": "https://www.youtube.com/watch?v=mkUF-ZHpb-0"
+  },
+  {
+    "name": "CPDFilms",
+    "approved": false,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Resolve exact channel ID from seed video and verify identity and AI policy before enabling",
+    "seed_video_url": "https://www.youtube.com/watch?v=7OrwD-E9m8E"
+  },
+  {
+    "name": "M Huncho TV",
+    "approved": false,
+    "categories": [
+      "UK RAP"
+    ],
+    "verification": "Resolve exact channel ID from seed video and verify identity and AI policy before enabling",
+    "seed_video_url": "https://www.youtube.com/watch?v=fHzGOXzIlGs"
+  },
+  {
+    "name": "SLOVAKIA NIGHTMARE",
+    "approved": false,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Resolve exact channel ID from seed video and verify identity and AI policy before enabling",
+    "seed_video_url": "https://www.youtube.com/watch?v=ULhetcgZg-E"
+  },
+  {
+    "name": "MIKE ROFT Records",
+    "approved": false,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Resolve exact channel ID from seed video and verify identity and AI policy before enabling",
+    "seed_video_url": "https://www.youtube.com/watch?v=s6hLSmZjZZ8"
+  },
+  {
+    "name": "Ach Ano",
+    "approved": false,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Resolve exact channel ID from seed video and verify identity and AI policy before enabling",
+    "seed_video_url": "https://www.youtube.com/watch?v=aG8pPWVHwhk"
+  },
+  {
+    "name": "BRITNEY",
+    "approved": false,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "verification": "Unofficial remix source; do not enable until origin and AI policy verified",
+    "seed_video_url": "https://www.youtube.com/watch?v=GLGNekRpf3o"
   }
 ]
