@@ -908,5 +908,47 @@
     "source": "UCZcynlAL9-t84tYhGcdZHGA",
     "thumbnail": "https://i.ytimg.com/vi/rqsxDicY8MU/hqdefault.jpg",
     "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "u7qgl4wGNAY",
+    "artist": "REN",
+    "title": "INVITE ONLY [FREESTYLE]",
+    "original_title": "REN - INVITE ONLY [FREESTYLE]",
+    "url": "https://www.youtube.com/watch?v=u7qgl4wGNAY",
+    "published": "2026-12-10T17:00:07Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCqTwKvjbTENZDGbz2si47ag",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/u7qgl4wGNAY/maxresdefault.jpg"
+  },
+  {
+    "id": "NaQz6Mzk-vE",
+    "artist": "SCH",
+    "title": "Romanée-Conti",
+    "original_title": "SCH - Romanée-Conti",
+    "url": "https://www.youtube.com/watch?v=NaQz6Mzk-vE",
+    "published": "2026-12-10T17:00:39Z",
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "source": "UCeBu6AFsaPVElhFzlj5hetg",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/NaQz6Mzk-vE/maxresdefault.jpg"
+  },
+  {
+    "id": "IM7SijIL7S4",
+    "artist": "VARGELD",
+    "title": "North Sea Hustle (Official Music Video) | Epic Viking Boom-Bap Song",
+    "original_title": "VARGELD – North Sea Hustle (Official Music Video) | Epic Viking Boom-Bap Song",
+    "url": "https://www.youtube.com/watch?v=IM7SijIL7S4",
+    "published": "2026-12-10T15:00:07Z",
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "source": "UCLjL8YkWafkaKnrSFG7SQMQ",
+    "thumbnail": "https://i.ytimg.com/vi/IM7SijIL7S4/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
