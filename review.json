@@ -1496,5 +1496,33 @@
     "source": "UCCWKLP04ZkaVpxb6l5BKZOw",
     "reason": "Release and artist verification required",
     "thumbnail": "https://i.ytimg.com/vi/0gAt5g0bSjI/maxresdefault.jpg"
+  },
+  {
+    "id": "qOA65DrKYaQ",
+    "artist": "NAMES ON THE WALL",
+    "title": "Hush Motel | Storytelling Boom Bap (Music Video)",
+    "original_title": "NAMES ON THE WALL — Hush Motel | Storytelling Boom Bap (Music Video)",
+    "url": "https://www.youtube.com/watch?v=qOA65DrKYaQ",
+    "published": "2026-12-10T21:45:11Z",
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "source": "UCVzztJWgYG2LtALlbzMo4fA",
+    "thumbnail": "https://i.ytimg.com/vi/qOA65DrKYaQ/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "k3bGIzPku88",
+    "artist": "[FREE] \"MAD SCIENCE\"",
+    "title": "Fast Rap Beat | Funky & Dark Boom Bap Type 90s Beat",
+    "original_title": "[FREE] \"MAD SCIENCE\" - Fast Rap Beat | Funky & Dark Boom Bap Type 90s Beat",
+    "url": "https://www.youtube.com/watch?v=k3bGIzPku88",
+    "published": "2026-12-10T17:00:27Z",
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "source": "UCCCnRGmFAYxHRiE-5kanCfQ",
+    "thumbnail": "https://i.ytimg.com/vi/k3bGIzPku88/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
