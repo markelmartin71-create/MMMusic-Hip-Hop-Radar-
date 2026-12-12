@@ -2546,5 +2546,33 @@
     "source": "UCh5C8N5rpGtOnBgm5DWvBaA",
     "thumbnail": "https://i.ytimg.com/vi/DDgAjC8Ty4Q/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "l9PyEuYLp9A",
+    "artist": "Tommy Hale",
+    "title": "Business or Pleasure",
+    "original_title": "Tommy Hale - Business or Pleasure",
+    "url": "https://www.youtube.com/watch?v=l9PyEuYLp9A",
+    "published": "2026-12-11T11:00:38Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCQQ_FMwKThBZ3KBNvvtFjWQ",
+    "thumbnail": "https://i.ytimg.com/vi/l9PyEuYLp9A/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "vGko-rFKLLY",
+    "artist": "Strays",
+    "title": "My Brain Music (Dark UK Rap · AI Music)",
+    "original_title": "Strays – My Brain Music (Dark UK Rap · AI Music)",
+    "url": "https://www.youtube.com/watch?v=vGko-rFKLLY",
+    "published": "2026-12-07T03:38:25Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCiLMnD8iYUmHmWLuwvLNSVQ",
+    "thumbnail": "https://i.ytimg.com/vi/vGko-rFKLLY/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
   }
 ]
