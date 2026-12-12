@@ -1568,20 +1568,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "pMSm7TDNovA",
-    "artist": "DigC",
-    "title": "und Freud lacht (Offizielles Musikvideo)",
-    "original_title": "DigC – und Freud lacht (Offizielles Musikvideo)",
-    "url": "https://www.youtube.com/watch?v=pMSm7TDNovA",
-    "published": "2026-12-05T09:00:28Z",
-    "categories": [
-      "DE RAP"
-    ],
-    "source": "UCWwKwoCSB8X-msDY3Z1u_HA",
-    "thumbnail": "https://i.ytimg.com/vi/pMSm7TDNovA/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "6XUIgD4G8Ck",
     "artist": "Gazo",
     "title": "Froid dans le dos (Clip officiel)",
@@ -2153,6 +2139,104 @@
     ],
     "source": "UCPyhPbVew8-1xUnVXk9OI0w",
     "thumbnail": "https://i.ytimg.com/vi/CRZvd3C6fjU/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "Pz-WVw7SLXo",
+    "artist": "NONAME",
+    "title": "LOBBY GESCHLOSSEN (EloTRiX Diss) [Official Audio]",
+    "original_title": "NONAME – LOBBY GESCHLOSSEN (EloTRiX Diss) [Official Audio]",
+    "url": "https://www.youtube.com/watch?v=Pz-WVw7SLXo",
+    "published": "2026-12-12T00:35:16Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UC6Af6TvjREDuEV8Hilmc8UA",
+    "thumbnail": "https://i.ytimg.com/vi/Pz-WVw7SLXo/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "RJoiQ8MZHgY",
+    "artist": "Otee",
+    "title": "NIK DT (Official Audio)",
+    "original_title": "Otee - NIK DT (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=RJoiQ8MZHgY",
+    "published": "2026-12-11T22:12:08Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCWbAiVmYQBFK6oB3L-Q9Tlw",
+    "thumbnail": "https://i.ytimg.com/vi/RJoiQ8MZHgY/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "zR73q_qsOb8",
+    "artist": "Otee",
+    "title": "POP OUT (Official Audio)",
+    "original_title": "Otee - POP OUT (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=zR73q_qsOb8",
+    "published": "2026-12-11T22:12:08Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCWbAiVmYQBFK6oB3L-Q9Tlw",
+    "thumbnail": "https://i.ytimg.com/vi/zR73q_qsOb8/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "jrkMjZ4tngA",
+    "artist": "Otee",
+    "title": "PIRATE (Official Audio)",
+    "original_title": "Otee - PIRATE (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=jrkMjZ4tngA",
+    "published": "2026-12-11T22:12:08Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCWbAiVmYQBFK6oB3L-Q9Tlw",
+    "thumbnail": "https://i.ytimg.com/vi/jrkMjZ4tngA/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "lZSQW3mD0BI",
+    "artist": "Otee",
+    "title": "HEY NOW (Official Audio)",
+    "original_title": "Otee - HEY NOW (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=lZSQW3mD0BI",
+    "published": "2026-12-11T22:12:08Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCWbAiVmYQBFK6oB3L-Q9Tlw",
+    "thumbnail": "https://i.ytimg.com/vi/lZSQW3mD0BI/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "m8Wu5YmVCkY",
+    "artist": "Otee",
+    "title": "MY NAME IS (Official Audio)",
+    "original_title": "Otee - MY NAME IS (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=m8Wu5YmVCkY",
+    "published": "2026-12-11T21:47:20Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCWbAiVmYQBFK6oB3L-Q9Tlw",
+    "thumbnail": "https://i.ytimg.com/vi/m8Wu5YmVCkY/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "rJdW5CbQ5aY",
+    "artist": "$UICIDEBOY$",
+    "title": "COLD BLOODED 🥶🖤 | Dark Underground Trap | Official Audio",
+    "original_title": "$UICIDEBOY$ – COLD BLOODED 🥶🖤 | Dark Underground Trap | Official Audio",
+    "url": "https://www.youtube.com/watch?v=rJdW5CbQ5aY",
+    "published": "2026-12-11T15:32:23Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UC-PapkOPK16DVByMxGSwVTg",
+    "thumbnail": "https://i.ytimg.com/vi/rJdW5CbQ5aY/hqdefault.jpg",
     "reason": "AI indicator; manual review required"
   }
 ]
