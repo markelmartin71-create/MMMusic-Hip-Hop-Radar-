@@ -2126,5 +2126,33 @@
     "source": "UCIFmJQUvBzKuD6x-Lpgyemw",
     "thumbnail": "https://i.ytimg.com/vi/M34hhDb5LT0/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "X39nd_b3i8s",
+    "artist": "GAGRI",
+    "title": "Plastic Crown | Political Hip-Hop, Boom Bap & Dark Funk",
+    "original_title": "GAGRI – Plastic Crown | Political Hip-Hop, Boom Bap & Dark Funk",
+    "url": "https://www.youtube.com/watch?v=X39nd_b3i8s",
+    "published": "2026-12-12T00:00:31Z",
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "source": "UCPyhPbVew8-1xUnVXk9OI0w",
+    "thumbnail": "https://i.ytimg.com/vi/X39nd_b3i8s/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "CRZvd3C6fjU",
+    "artist": "GAGRI",
+    "title": "Reyes sin corona | Boom Bap Underground, Rap Español Old School",
+    "original_title": "GAGRI – Reyes sin corona | Boom Bap Underground, Rap Español Old School",
+    "url": "https://www.youtube.com/watch?v=CRZvd3C6fjU",
+    "published": "2026-12-11T18:00:26Z",
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "source": "UCPyhPbVew8-1xUnVXk9OI0w",
+    "thumbnail": "https://i.ytimg.com/vi/CRZvd3C6fjU/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
   }
 ]
