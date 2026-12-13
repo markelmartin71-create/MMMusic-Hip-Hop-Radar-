@@ -966,34 +966,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "wWNrYT2NzvA",
-    "artist": "BriX x Soul Sidhu",
-    "title": "ZIGANA [Music]",
-    "original_title": "BriX x Soul Sidhu - ZIGANA [Music] | GRM Daily",
-    "url": "https://www.youtube.com/watch?v=wWNrYT2NzvA",
-    "published": "2026-12-06T18:00:27Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCqTwKvjbTENZDGbz2si47ag",
-    "reason": "Release and artist verification required",
-    "thumbnail": "https://i.ytimg.com/vi/wWNrYT2NzvA/maxresdefault.jpg"
-  },
-  {
-    "id": "1XUbNmhRtcA",
-    "artist": "Stayhustling",
-    "title": "Lightwork Freestyle",
-    "original_title": "Stayhustling - Lightwork Freestyle | Pressplay",
-    "url": "https://www.youtube.com/watch?v=1XUbNmhRtcA",
-    "published": "2026-12-06T19:00:12Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCwxK6Ba2IzJXw8gW2ZPjHSw",
-    "reason": "Release and artist verification required",
-    "thumbnail": "https://i.ytimg.com/vi/1XUbNmhRtcA/maxresdefault.jpg"
-  },
-  {
     "id": "ZyQyrVOF6-0",
     "artist": "LEEKO",
     "title": "White Boy Wasted | UK Bassline & Garage (Official Audio)",
@@ -1120,17 +1092,101 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "SGMfPruE7GE",
-    "artist": "Wiz Khalifa x Central Cee",
-    "title": "Paid in Blood (Official Lyrics Video)",
-    "original_title": "Wiz Khalifa x Central Cee - Paid in Blood (Official Lyrics Video)",
-    "url": "https://www.youtube.com/watch?v=SGMfPruE7GE",
-    "published": "2026-12-06T18:10:39Z",
+    "id": "SJGgWMRHJO4",
+    "artist": "Jaroslav Oláh",
+    "title": "Holubí dům (COVER VERSION)",
+    "original_title": "Jaroslav Oláh - Holubí dům (COVER VERSION)",
+    "url": "https://www.youtube.com/watch?v=SJGgWMRHJO4",
+    "published": "2026-12-13T18:00:10Z",
     "categories": [
-      "UK RAP"
+      "CZ / SK RAP"
     ],
-    "source": "UC0j-y6y_B-elULKyMm4-OIA",
-    "thumbnail": "https://i.ytimg.com/vi/SGMfPruE7GE/hqdefault.jpg",
+    "source": "UCzgEz91tpTTL-JQFDAYkapw",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/SJGgWMRHJO4/maxresdefault.jpg"
+  },
+  {
+    "id": "WtG_XqxMF8o",
+    "artist": "MY FAULT",
+    "title": "VEXN (Official Audio)",
+    "original_title": "MY FAULT - VEXN (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=WtG_XqxMF8o",
+    "published": "2026-12-13T18:15:05Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCLXu-OsvlI_t7rvciTfHeYg",
+    "thumbnail": "https://i.ytimg.com/vi/WtG_XqxMF8o/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "FwXWotlSmDo",
+    "artist": "Laash Reh Gai",
+    "title": "Official Audio Rockstar | Deep Loss & Motivation",
+    "original_title": "Laash Reh Gai - Official Audio Rockstar | Deep Loss & Motivation",
+    "url": "https://www.youtube.com/watch?v=FwXWotlSmDo",
+    "published": "2026-12-13T14:27:33Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UC1ETGb533XffAK9kDnJWhhg",
+    "thumbnail": "https://i.ytimg.com/vi/FwXWotlSmDo/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "bljjYqeiAdY",
+    "artist": "$UICIDEBOY$",
+    "title": "GOT MY MIND (Official Audio) 🖤🥀",
+    "original_title": "$UICIDEBOY$ - GOT MY MIND (Official Audio) 🖤🥀",
+    "url": "https://www.youtube.com/watch?v=bljjYqeiAdY",
+    "published": "2026-12-13T14:05:52Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCOJBK0LefnsX9j6dE8lsAFw",
+    "thumbnail": "https://i.ytimg.com/vi/bljjYqeiAdY/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "MemS_d-X6lQ",
+    "artist": "$UICIDEBOY$",
+    "title": "DIFFERENT MIND SET 🖤💀 (Official Audio)",
+    "original_title": "$UICIDEBOY$ - DIFFERENT MIND SET 🖤💀 (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=MemS_d-X6lQ",
+    "published": "2026-12-13T13:13:29Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCjJvWaqYeVXMXBfgt0gywAA",
+    "thumbnail": "https://i.ytimg.com/vi/MemS_d-X6lQ/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "TWY7427Oc5M",
+    "artist": "𝐙𝐢𝐧𝐝𝐚 𝐇𝐮𝐧 𝐌𝐞𝐢𝐧 (Official Audio)",
+    "title": "HADI - THE ARTIST | Underground Rap",
+    "original_title": "𝐙𝐢𝐧𝐝𝐚 𝐇𝐮𝐧 𝐌𝐞𝐢𝐧 (Official Audio) - HADI - THE ARTIST | Underground Rap",
+    "url": "https://www.youtube.com/watch?v=TWY7427Oc5M",
+    "published": "2026-12-10T21:48:42Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCvL6UJbKCsRf7rLvvNzCmqg",
+    "thumbnail": "https://i.ytimg.com/vi/TWY7427Oc5M/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "4kNR1t0107k",
+    "artist": "Lapopo ink",
+    "title": "Underground (Audio)",
+    "original_title": "Lapopo ink - Underground (Audio)",
+    "url": "https://www.youtube.com/watch?v=4kNR1t0107k",
+    "published": "2026-12-12T14:46:20Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCUd62b89cLCkF-t2bs90A4w",
+    "thumbnail": "https://i.ytimg.com/vi/4kNR1t0107k/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
