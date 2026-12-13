@@ -42,20 +42,6 @@
     "reason": "AI indicator; manual review required"
   },
   {
-    "id": "Pz-WVw7SLXo",
-    "artist": "NONAME",
-    "title": "LOBBY GESCHLOSSEN (EloTRiX Diss) [Official Audio]",
-    "original_title": "NONAME – LOBBY GESCHLOSSEN (EloTRiX Diss) [Official Audio]",
-    "url": "https://www.youtube.com/watch?v=Pz-WVw7SLXo",
-    "published": "2026-12-12T00:35:16Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UC6Af6TvjREDuEV8Hilmc8UA",
-    "thumbnail": "https://i.ytimg.com/vi/Pz-WVw7SLXo/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "_jjoRzQ-JBM",
     "artist": "BIIBIIKING",
     "title": "GO GERMAN (Official Music Video)",
@@ -1188,5 +1174,19 @@
     "source": "UCUd62b89cLCkF-t2bs90A4w",
     "thumbnail": "https://i.ytimg.com/vi/4kNR1t0107k/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "AZ649GxbkhM",
+    "artist": "Central Cee",
+    "title": "In My Head (Short Video)",
+    "original_title": "Central Cee - In My Head (Short Video)",
+    "url": "https://www.youtube.com/watch?v=AZ649GxbkhM",
+    "published": "2026-12-13T12:24:01Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCbVCSJSQiqTyLLo_qkCJFtA",
+    "thumbnail": "https://i.ytimg.com/vi/AZ649GxbkhM/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
   }
 ]
