@@ -1064,20 +1064,6 @@
     "reason": "AI indicator; manual review required"
   },
   {
-    "id": "B7BBuzD9JIw",
-    "artist": "STEDORANKY",
-    "title": "ROADMAN TINGS 🔥 | UK Dancehall / Street Anthem | Official Audio",
-    "original_title": "STEDORANKY – ROADMAN TINGS 🔥 | UK Dancehall / Street Anthem | Official Audio",
-    "url": "https://www.youtube.com/watch?v=B7BBuzD9JIw",
-    "published": "2026-12-06T22:12:02Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCBkHGkuwEUgT9izrTGznL1Q",
-    "thumbnail": "https://i.ytimg.com/vi/B7BBuzD9JIw/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "SJGgWMRHJO4",
     "artist": "Jaroslav Oláh",
     "title": "Holubí dům (COVER VERSION)",
@@ -1187,6 +1173,62 @@
     ],
     "source": "UCbVCSJSQiqTyLLo_qkCJFtA",
     "thumbnail": "https://i.ytimg.com/vi/AZ649GxbkhM/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "Evb3z-WRNnk",
+    "artist": "Yeat",
+    "title": "Off the planë (Music Video)",
+    "original_title": "Yeat - Off the planë (Music Video)",
+    "url": "https://www.youtube.com/watch?v=Evb3z-WRNnk",
+    "published": "2026-12-13T20:19:50Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCKwlZQctX6FcqcSFv3AyQ4g",
+    "thumbnail": "https://i.ytimg.com/vi/Evb3z-WRNnk/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "hvSxip0t1Qc",
+    "artist": "#AWC Skizzy Trapp",
+    "title": "Facts 2.0 (Official Music Video) | Grind4Dayz",
+    "original_title": "#AWC Skizzy Trapp - Facts 2.0 (Official Music Video) | Grind4Dayz",
+    "url": "https://www.youtube.com/watch?v=hvSxip0t1Qc",
+    "published": "2026-12-13T19:00:07Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCGj4rbVbjEGtdtL4Aw5Fs3A",
+    "thumbnail": "https://i.ytimg.com/vi/hvSxip0t1Qc/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "NsFNVSySukE",
+    "artist": "DaBaby ft. Saweetie",
+    "title": "Keep The Change (New Official Audio) | New Hip-Hop & Rap 2026",
+    "original_title": "DaBaby ft. Saweetie – Keep The Change (New Official Audio) | New Hip-Hop & Rap 2026",
+    "url": "https://www.youtube.com/watch?v=NsFNVSySukE",
+    "published": "2026-12-13T17:57:39Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCoDOz913QlvH4EkuLNAqcjg",
+    "thumbnail": "https://i.ytimg.com/vi/NsFNVSySukE/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "J1b9YNS1NXE",
+    "artist": "Saweetie",
+    "title": "HELLA PRIVATE  | Official Audio | New R&B / Hip-Hop 2026",
+    "original_title": "Saweetie – HELLA PRIVATE  | Official Audio | New R&B / Hip-Hop 2026",
+    "url": "https://www.youtube.com/watch?v=J1b9YNS1NXE",
+    "published": "2026-12-13T16:10:32Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCoDOz913QlvH4EkuLNAqcjg",
+    "thumbnail": "https://i.ytimg.com/vi/J1b9YNS1NXE/hqdefault.jpg",
     "reason": "AI indicator; manual review required"
   }
 ]
