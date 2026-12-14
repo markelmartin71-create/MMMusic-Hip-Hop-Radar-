@@ -1050,20 +1050,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "vGko-rFKLLY",
-    "artist": "Strays",
-    "title": "My Brain Music (Dark UK Rap · AI Music)",
-    "original_title": "Strays – My Brain Music (Dark UK Rap · AI Music)",
-    "url": "https://www.youtube.com/watch?v=vGko-rFKLLY",
-    "published": "2026-12-07T03:38:25Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCiLMnD8iYUmHmWLuwvLNSVQ",
-    "thumbnail": "https://i.ytimg.com/vi/vGko-rFKLLY/hqdefault.jpg",
-    "reason": "AI indicator; manual review required"
-  },
-  {
     "id": "SJGgWMRHJO4",
     "artist": "Jaroslav Oláh",
     "title": "Holubí dům (COVER VERSION)",
@@ -1230,5 +1216,47 @@
     "source": "UCoDOz913QlvH4EkuLNAqcjg",
     "thumbnail": "https://i.ytimg.com/vi/J1b9YNS1NXE/hqdefault.jpg",
     "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "L8MsvF5-R-M",
+    "artist": "BETONCHOR",
+    "title": "Dreimal unser Licht (Offizielles Musikvideo)",
+    "original_title": "BETONCHOR – Dreimal unser Licht (Offizielles Musikvideo)",
+    "url": "https://www.youtube.com/watch?v=L8MsvF5-R-M",
+    "published": "2026-12-13T19:26:32Z",
+    "categories": [
+      "DE RAP"
+    ],
+    "source": "UCZmO0kcpbfHzS-NQIpBmxog",
+    "thumbnail": "https://i.ytimg.com/vi/L8MsvF5-R-M/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "jP429X80hZQ",
+    "artist": "Nur ein Klingelschild",
+    "title": "zwölf Namen, und du kennst keinen? | RISS (Offizielles Musikvideo)",
+    "original_title": "Nur ein Klingelschild – zwölf Namen, und du kennst keinen? | RISS (Offizielles Musikvideo)",
+    "url": "https://www.youtube.com/watch?v=jP429X80hZQ",
+    "published": "2026-12-13T13:20:06Z",
+    "categories": [
+      "DE RAP"
+    ],
+    "source": "UC0sT12bN-uNILlC30mu5dow",
+    "thumbnail": "https://i.ytimg.com/vi/jP429X80hZQ/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "6TntehBGuYc",
+    "artist": "ECHOHERZ",
+    "title": "Brief an mein altes ich ❤️ Offizielles Musikvideo",
+    "original_title": "ECHOHERZ – Brief an mein altes ich ❤️ Offizielles Musikvideo",
+    "url": "https://www.youtube.com/watch?v=6TntehBGuYc",
+    "published": "2026-12-09T18:29:52Z",
+    "categories": [
+      "DE RAP"
+    ],
+    "source": "UCDrSSlCCLz0pY7PgdMqeK1Q",
+    "thumbnail": "https://i.ytimg.com/vi/6TntehBGuYc/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
