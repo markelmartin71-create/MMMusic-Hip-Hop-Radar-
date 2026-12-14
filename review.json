@@ -1036,20 +1036,6 @@
     "reason": "AI indicator; manual review required"
   },
   {
-    "id": "4sK0gpTlSdc",
-    "artist": "Lefou & Timiola",
-    "title": "Skilibeng II (OFFICIAL AUDIO)",
-    "original_title": "Lefou & Timiola - Skilibeng II (OFFICIAL AUDIO)",
-    "url": "https://www.youtube.com/watch?v=4sK0gpTlSdc",
-    "published": "2026-12-07T13:22:27Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCmOe5Xt6iIYYovL8jm-yAIA",
-    "thumbnail": "https://i.ytimg.com/vi/4sK0gpTlSdc/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "SJGgWMRHJO4",
     "artist": "Jaroslav Oláh",
     "title": "Holubí dům (COVER VERSION)",
@@ -1257,6 +1243,20 @@
     ],
     "source": "UCDrSSlCCLz0pY7PgdMqeK1Q",
     "thumbnail": "https://i.ytimg.com/vi/6TntehBGuYc/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "QCMsTRf0XcY",
+    "artist": "Lennard Winter",
+    "title": "Ein Kalender voller Vielleicht („Vielleicht, vielleicht!“) | Offizielles Musikvideo",
+    "original_title": "Lennard Winter – Ein Kalender voller Vielleicht („Vielleicht, vielleicht!“) | Offizielles Musikvideo",
+    "url": "https://www.youtube.com/watch?v=QCMsTRf0XcY",
+    "published": "2026-12-10T11:00:06Z",
+    "categories": [
+      "DE RAP"
+    ],
+    "source": "UCRdjP9Nsx59XNmONJ1GadHQ",
+    "thumbnail": "https://i.ytimg.com/vi/QCMsTRf0XcY/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
