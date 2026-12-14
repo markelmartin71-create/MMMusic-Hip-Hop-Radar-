@@ -67,7 +67,8 @@ for x in rows:
     elif re.search(r'\b(?:dj\s*set|live\s*set|mega\s*mix|megamix|continuous mix|non[- ]?stop mix|dj mix|full set|live mix|festival set|deep house|tech house|house remix|techno remix|edm remix|podcast|sample pack|type beat)\b', str(s.get('title',x.get('title',''))), re.I):
         continue
     elif vid in labels and (not v or labels[vid] != 'clear'):
-        continue
+        # Unknown is not evidence of AI; retain existing catalog entries.
+        keep.append(x)
     elif not v:
         keep.append(x)
     elif v.get('status',{}).get('privacyStatus') != 'public':
