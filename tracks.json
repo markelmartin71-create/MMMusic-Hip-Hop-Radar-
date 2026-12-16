@@ -36,7 +36,8 @@
     ],
     "source": "Spotify",
     "manual": true,
-    "verification": "Manual editorial selection; Spotify track identity verified; release date not verified"
+    "verification": "Manual editorial selection; Spotify track identity verified; release date not verified",
+    "thumbnail": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027ae5412a207057030fe01654"
   },
   {
     "id": "cHWKZq9WAls",
