@@ -182,20 +182,6 @@
     "reason": "AI indicator; manual review required"
   },
   {
-    "id": "u7qgl4wGNAY",
-    "artist": "REN",
-    "title": "INVITE ONLY [FREESTYLE]",
-    "original_title": "REN - INVITE ONLY [FREESTYLE]",
-    "url": "https://www.youtube.com/watch?v=u7qgl4wGNAY",
-    "published": "2026-12-10T17:00:07Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCqTwKvjbTENZDGbz2si47ag",
-    "reason": "Release and artist verification required",
-    "thumbnail": "https://i.ytimg.com/vi/u7qgl4wGNAY/maxresdefault.jpg"
-  },
-  {
     "id": "27yY585MITo",
     "artist": "Busta Rhymes, J Dilla",
     "title": "Back Pain, Chest Pain, Head Pain (Instrumental) (Official Audio)",
@@ -490,20 +476,6 @@
     "thumbnail": "https://i.ytimg.com/vi/0gAt5g0bSjI/maxresdefault.jpg"
   },
   {
-    "id": "NaQz6Mzk-vE",
-    "artist": "SCH",
-    "title": "Romanée-Conti",
-    "original_title": "SCH - Romanée-Conti",
-    "url": "https://www.youtube.com/watch?v=NaQz6Mzk-vE",
-    "published": "2026-12-10T17:00:39Z",
-    "categories": [
-      "FRENCH RAP"
-    ],
-    "source": "UCeBu6AFsaPVElhFzlj5hetg",
-    "reason": "Release and artist verification required",
-    "thumbnail": "https://i.ytimg.com/vi/NaQz6Mzk-vE/maxresdefault.jpg"
-  },
-  {
     "id": "13G8qepji0s",
     "artist": "Sleazy F Baby & Diminutive Arthur",
     "title": "Eddie Guerrero ft Black Josh",
@@ -627,20 +599,6 @@
     ],
     "source": "UCNrsmzbWqe-PGHyHOdSzKQg",
     "thumbnail": "https://i.ytimg.com/vi/J-rtTaXMz7U/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "S7qTawNzpr0",
-    "artist": "BRABOSS",
-    "title": "MEDUSA (Official Music Video)",
-    "original_title": "BRABOSS - MEDUSA (Official Music Video)",
-    "url": "https://www.youtube.com/watch?v=S7qTawNzpr0",
-    "published": "2026-12-10T16:00:17Z",
-    "categories": [
-      "DE RAP"
-    ],
-    "source": "UCPLQjqpDrQRRsGpbc-81mxQ",
-    "thumbnail": "https://i.ytimg.com/vi/S7qTawNzpr0/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
@@ -2629,6 +2587,132 @@
     ],
     "source": "UCciGLdHBooN8w-_8SVURZaA",
     "thumbnail": "https://i.ytimg.com/vi/Lt9c6HbQ4iE/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "p5L33mm3tV8",
+    "artist": "Koukr",
+    "title": "Mámy mají strach (OFFICIAL VIDEO)",
+    "original_title": "Koukr - Mámy mají strach (OFFICIAL VIDEO)",
+    "url": "https://www.youtube.com/watch?v=p5L33mm3tV8",
+    "published": "2026-12-17T17:00:08Z",
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "UCzgEz91tpTTL-JQFDAYkapw",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/p5L33mm3tV8/maxresdefault.jpg"
+  },
+  {
+    "id": "F860s-xOFgc",
+    "artist": "MASICKA",
+    "title": "INVITE ONLY [FREESTYLE]",
+    "original_title": "MASICKA - INVITE ONLY [FREESTYLE]",
+    "url": "https://www.youtube.com/watch?v=F860s-xOFgc",
+    "published": "2026-12-17T17:00:07Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCqTwKvjbTENZDGbz2si47ag",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/F860s-xOFgc/maxresdefault.jpg"
+  },
+  {
+    "id": "nWL4fdv29lA",
+    "artist": "Black Josh & Lee Scott",
+    "title": "LAA",
+    "original_title": "Black Josh & Lee Scott - LAA",
+    "url": "https://www.youtube.com/watch?v=nWL4fdv29lA",
+    "published": "2026-12-17T17:00:07Z",
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "source": "UClBsDBGwEYnt1GWWq4mMiOg",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/nWL4fdv29lA/maxresdefault.jpg"
+  },
+  {
+    "id": "4NUOyADKeuk",
+    "artist": "LEEKO",
+    "title": "Council Estate Royalty (Official Audio)",
+    "original_title": "LEEKO – Council Estate Royalty (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=4NUOyADKeuk",
+    "published": "2026-12-13T22:47:50Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCAsWJlP6clO-zb36xIh2qvg",
+    "thumbnail": "https://i.ytimg.com/vi/4NUOyADKeuk/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "Ci0pc2ctNhE",
+    "artist": "Kairo Gold",
+    "title": "When We Were Kids (Official Audio)",
+    "original_title": "Kairo Gold - When We Were Kids (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=Ci0pc2ctNhE",
+    "published": "2026-12-13T20:24:44Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCQQqWdrAzOv0bl-Xhyce4CA",
+    "thumbnail": "https://i.ytimg.com/vi/Ci0pc2ctNhE/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "VXbfygqVC1U",
+    "artist": "Flood me with your presence",
+    "title": "(Official Audio ) Gospel Dancehall",
+    "original_title": "Flood me with your presence -  (Official Audio ) Gospel Dancehall",
+    "url": "https://www.youtube.com/watch?v=VXbfygqVC1U",
+    "published": "2026-12-13T17:34:32Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UC5uB34293YjH2FFxgyFBU5w",
+    "thumbnail": "https://i.ytimg.com/vi/VXbfygqVC1U/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "x2-yn-xqxko",
+    "artist": "Central Cee & Ice Spice",
+    "title": "Cold Nights, Hot City (Official Audio) 🇬🇧🗽✨ | UK Garage x Sexy Drill 2026",
+    "original_title": "Central Cee & Ice Spice – Cold Nights, Hot City (Official Audio) 🇬🇧🗽✨ | UK Garage x Sexy Drill 2026",
+    "url": "https://www.youtube.com/watch?v=x2-yn-xqxko",
+    "published": "2026-12-13T13:40:21Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCsfsRfU3spqDREbawvhNcfw",
+    "thumbnail": "https://i.ytimg.com/vi/x2-yn-xqxko/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "mN15UGnZ59E",
+    "artist": "Central Cee & Ice Spice",
+    "title": "London to the Bronx (Official Audio) 🇬🇧🇺🇸🔥 | UK Drill x Jersey Club 2026",
+    "original_title": "Central Cee & Ice Spice – London to the Bronx (Official Audio) 🇬🇧🇺🇸🔥 | UK Drill x Jersey Club 2026",
+    "url": "https://www.youtube.com/watch?v=mN15UGnZ59E",
+    "published": "2026-12-12T12:20:21Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCsfsRfU3spqDREbawvhNcfw",
+    "thumbnail": "https://i.ytimg.com/vi/mN15UGnZ59E/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "zpIeLA9hV7w",
+    "artist": "LEEKO",
+    "title": "Worldwide Squelch | West Coast G-Funk (Official Audio)",
+    "original_title": "LEEKO – Worldwide Squelch | West Coast G-Funk (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=zpIeLA9hV7w",
+    "published": "2026-12-12T01:18:03Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCAsWJlP6clO-zb36xIh2qvg",
+    "thumbnail": "https://i.ytimg.com/vi/zpIeLA9hV7w/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
