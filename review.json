@@ -854,20 +854,6 @@
     "reason": "AI indicator; manual review required"
   },
   {
-    "id": "fm-NTevUHIE",
-    "artist": "ZAYVEN ft. Rihanna",
-    "title": "YOUR LIE (Official Audio) | UK Rap & Emotional R&B Duet",
-    "original_title": "ZAYVEN ft. Rihanna – YOUR LIE (Official Audio) | UK Rap & Emotional R&B Duet",
-    "url": "https://www.youtube.com/watch?v=fm-NTevUHIE",
-    "published": "2026-12-10T18:32:29Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCE2bNSF9lcD_ApxAxxStJvg",
-    "thumbnail": "https://i.ytimg.com/vi/fm-NTevUHIE/hqdefault.jpg",
-    "reason": "AI indicator; manual review required"
-  },
-  {
     "id": "SJGgWMRHJO4",
     "artist": "Jaroslav Oláh",
     "title": "Holubí dům (COVER VERSION)",
@@ -2713,6 +2699,146 @@
     ],
     "source": "UCAsWJlP6clO-zb36xIh2qvg",
     "thumbnail": "https://i.ytimg.com/vi/zpIeLA9hV7w/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "SAmAQxeXvgE",
+    "artist": "Yzomandias",
+    "title": "strach je malá smrt (official eup video)",
+    "original_title": "Yzomandias - strach je malá smrt (official eup video)",
+    "url": "https://www.youtube.com/watch?v=SAmAQxeXvgE",
+    "published": "2026-12-17T18:03:37Z",
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "UCtcmk_u_kqeibnHqxTSNitg",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/SAmAQxeXvgE/maxresdefault.jpg"
+  },
+  {
+    "id": "nw92TOC0D4Y",
+    "artist": "Black Josh & Lee Scott",
+    "title": "SMH",
+    "original_title": "Black Josh & Lee Scott - SMH",
+    "url": "https://www.youtube.com/watch?v=nw92TOC0D4Y",
+    "published": "2026-12-17T17:30:10Z",
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "source": "UClBsDBGwEYnt1GWWq4mMiOg",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/nw92TOC0D4Y/maxresdefault.jpg"
+  },
+  {
+    "id": "cHGizNTDYMY",
+    "artist": "Black Josh & Lee Scott",
+    "title": "SOZ",
+    "original_title": "Black Josh & Lee Scott - SOZ",
+    "url": "https://www.youtube.com/watch?v=cHGizNTDYMY",
+    "published": "2026-12-17T17:15:10Z",
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "source": "UClBsDBGwEYnt1GWWq4mMiOg",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/cHGizNTDYMY/maxresdefault.jpg"
+  },
+  {
+    "id": "sUxjewOBB5s",
+    "artist": "NO APOLOGIES",
+    "title": "VEXN (Official Audio)",
+    "original_title": "NO APOLOGIES - VEXN (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=sUxjewOBB5s",
+    "published": "2026-12-17T18:15:06Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCLXu-OsvlI_t7rvciTfHeYg",
+    "thumbnail": "https://i.ytimg.com/vi/sUxjewOBB5s/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "IL5lrqCRYr0",
+    "artist": "$UICIDEBOY$",
+    "title": "FALL IN LOVE 🖤🥀 | OFFICIAL AUDIO",
+    "original_title": "$UICIDEBOY$ - FALL IN LOVE 🖤🥀 | OFFICIAL AUDIO",
+    "url": "https://www.youtube.com/watch?v=IL5lrqCRYr0",
+    "published": "2026-12-17T13:42:31Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCnTyd94kv6x0qiP4BtYkUhw",
+    "thumbnail": "https://i.ytimg.com/vi/IL5lrqCRYr0/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "Yv73RmyK5Wg",
+    "artist": "$UICIDEBOY$",
+    "title": "FALL IN LOVE 🖤🥀 | OFFICIAL AUDIO",
+    "original_title": "$UICIDEBOY$ - FALL IN LOVE 🖤🥀 | OFFICIAL AUDIO",
+    "url": "https://www.youtube.com/watch?v=Yv73RmyK5Wg",
+    "published": "2026-12-17T13:44:26Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCOJBK0LefnsX9j6dE8lsAFw",
+    "thumbnail": "https://i.ytimg.com/vi/Yv73RmyK5Wg/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "flFoOTwoL7k",
+    "artist": "Αίμα στην Άσφαλτο",
+    "title": "Hardcore Underground Street Rap (80 BPM) | Official Audio",
+    "original_title": "Αίμα στην Άσφαλτο - Hardcore Underground Street Rap (80 BPM) | Official Audio",
+    "url": "https://www.youtube.com/watch?v=flFoOTwoL7k",
+    "published": "2026-12-17T13:30:28Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UC_F8Xj9m_DosOmVmGTqNhHQ",
+    "thumbnail": "https://i.ytimg.com/vi/flFoOTwoL7k/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "vPZzJqSj-7I",
+    "artist": "$UICIDEBOY$",
+    "title": "I KILLED ’EM ALL FOR YOU 🩸🖤 | OFFICIAL AUDIO",
+    "original_title": "$UICIDEBOY$ - I KILLED ’EM ALL FOR YOU 🩸🖤 | OFFICIAL AUDIO",
+    "url": "https://www.youtube.com/watch?v=vPZzJqSj-7I",
+    "published": "2026-12-17T12:58:49Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCjJvWaqYeVXMXBfgt0gywAA",
+    "thumbnail": "https://i.ytimg.com/vi/vPZzJqSj-7I/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "30vnsIF4DN0",
+    "artist": "ГРАНИТ",
+    "title": "ЧЁРНЫЙ КАРДИНАЛ | Русский гангстерский рэп | Russian Rap (Official Audio) CreaBraveMusic",
+    "original_title": "ГРАНИТ — ЧЁРНЫЙ КАРДИНАЛ | Русский гангстерский рэп | Russian Rap (Official Audio) CreaBraveMusic",
+    "url": "https://www.youtube.com/watch?v=30vnsIF4DN0",
+    "published": "2026-12-17T12:11:06Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCF197vQNEZB86os8Knascqw",
+    "thumbnail": "https://i.ytimg.com/vi/30vnsIF4DN0/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "XK1_atOrXxc",
+    "artist": "$UICIDEBOY$",
+    "title": "VELVETSCAR 🥀🖤 (Official Audio)",
+    "original_title": "$UICIDEBOY$ - VELVETSCAR 🥀🖤 (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=XK1_atOrXxc",
+    "published": "2026-12-16T13:10:01Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCjJvWaqYeVXMXBfgt0gywAA",
+    "thumbnail": "https://i.ytimg.com/vi/XK1_atOrXxc/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
