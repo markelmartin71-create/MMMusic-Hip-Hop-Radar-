@@ -910,20 +910,6 @@
     "reason": "AI indicator; manual review required"
   },
   {
-    "id": "f-roAb5VG9I",
-    "artist": "Young OY",
-    "title": "Man Talk Tuff (Official Audio)",
-    "original_title": "Young OY - Man Talk Tuff (Official Audio)",
-    "url": "https://www.youtube.com/watch?v=f-roAb5VG9I",
-    "published": "2026-12-10T00:00:17Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UC6bfes_VUJjAXIUUhyweN2Q",
-    "thumbnail": "https://i.ytimg.com/vi/f-roAb5VG9I/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "SJGgWMRHJO4",
     "artist": "Jaroslav Oláh",
     "title": "Holubí dům (COVER VERSION)",
@@ -1736,20 +1722,6 @@
     "reason": "AI indicator; manual review required"
   },
   {
-    "id": "lUArCNGEMmg",
-    "artist": "KCrazeWV",
-    "title": "OUT OF REACH 💔 (Official Audio) | Some Goodbyes Hurt More Than Others",
-    "original_title": "KCrazeWV – OUT OF REACH 💔 (Official Audio) | Some Goodbyes Hurt More Than Others",
-    "url": "https://www.youtube.com/watch?v=lUArCNGEMmg",
-    "published": "2026-12-10T00:25:54Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCiKeGlbYyySVCj50k6sQuAw",
-    "thumbnail": "https://i.ytimg.com/vi/lUArCNGEMmg/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "WkVMPdIG3pw",
     "artist": "FAVORITE VILLAIN",
     "title": "VEXN (Official Audio)",
@@ -2448,5 +2420,19 @@
     "source": "UCzrc-AJdMZm7l5XtV8gyqFA",
     "thumbnail": "https://i.ytimg.com/vi/3uUoGXIfOuI/hqdefault.jpg",
     "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "uZwB9sv1Wd0",
+    "artist": "Dippa",
+    "title": "First Day Out (Official Music Video) #EBK",
+    "original_title": "Dippa - First Day Out (Official Music Video) #EBK",
+    "url": "https://www.youtube.com/watch?v=uZwB9sv1Wd0",
+    "published": "2026-12-17T01:14:57Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCyaBm-ksi8iG5gik6wyz1jA",
+    "thumbnail": "https://i.ytimg.com/vi/uZwB9sv1Wd0/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
