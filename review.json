@@ -1106,20 +1106,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "QCMsTRf0XcY",
-    "artist": "Lennard Winter",
-    "title": "Ein Kalender voller Vielleicht („Vielleicht, vielleicht!“) | Offizielles Musikvideo",
-    "original_title": "Lennard Winter – Ein Kalender voller Vielleicht („Vielleicht, vielleicht!“) | Offizielles Musikvideo",
-    "url": "https://www.youtube.com/watch?v=QCMsTRf0XcY",
-    "published": "2026-12-10T11:00:06Z",
-    "categories": [
-      "DE RAP"
-    ],
-    "source": "UCRdjP9Nsx59XNmONJ1GadHQ",
-    "thumbnail": "https://i.ytimg.com/vi/QCMsTRf0XcY/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "pkY0yG5Espw",
     "artist": "LEEKO",
     "title": "Hard Graft (Official Audio)",
@@ -2532,5 +2518,19 @@
     "source": "UCUUtTiPk48UtfDHaq7rtq0Q",
     "thumbnail": "https://i.ytimg.com/vi/0fg4liwxJz0/hqdefault.jpg",
     "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "3uUgLxXAi3U",
+    "artist": "Central_Cee ft_ Black_Sherif",
+    "title": "City Boys (official video)",
+    "original_title": "Central_Cee ft_ Black_Sherif - City Boys (official video)",
+    "url": "https://www.youtube.com/watch?v=3uUgLxXAi3U",
+    "published": "2026-12-17T11:00:23Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCOrs0dJJu-hGRe-fCriAhnw",
+    "thumbnail": "https://i.ytimg.com/vi/3uUgLxXAi3U/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
