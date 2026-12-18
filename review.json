@@ -182,20 +182,6 @@
     "reason": "AI indicator; manual review required"
   },
   {
-    "id": "13G8qepji0s",
-    "artist": "Sleazy F Baby & Diminutive Arthur",
-    "title": "Eddie Guerrero ft Black Josh",
-    "original_title": "Sleazy F Baby & Diminutive Arthur - Eddie Guerrero ft Black Josh",
-    "url": "https://www.youtube.com/watch?v=13G8qepji0s",
-    "published": "2026-12-11T16:00:06Z",
-    "categories": [
-      "UNDERGROUND"
-    ],
-    "source": "UClBsDBGwEYnt1GWWq4mMiOg",
-    "reason": "Release and artist verification required",
-    "thumbnail": "https://i.ytimg.com/vi/13G8qepji0s/maxresdefault.jpg"
-  },
-  {
     "id": "9cQyzMIOTaE",
     "artist": "Glorilla",
     "title": "\"No Sympathy\" ft. Real Boston Richey [Music Video]",
@@ -2965,6 +2951,20 @@
     ],
     "source": "UCciGLdHBooN8w-_8SVURZaA",
     "thumbnail": "https://i.ytimg.com/vi/b3VwnnLZw5c/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "TEF_Q5Yb9e8",
+    "artist": "OVERDRIVE",
+    "title": "Official Audio | 2026",
+    "original_title": "OVERDRIVE – Official Audio | 2026",
+    "url": "https://www.youtube.com/watch?v=TEF_Q5Yb9e8",
+    "published": "2026-12-17T13:04:38Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCcBdweO2mhaTA70xZP1QdnQ",
+    "thumbnail": "https://i.ytimg.com/vi/TEF_Q5Yb9e8/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
