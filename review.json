@@ -224,20 +224,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "c180UIcUKls",
-    "artist": "DONVELARO",
-    "title": "Sonnenuntergang an der Riviera (Official Music Video) | AURA RECORDS",
-    "original_title": "DONVELARO – Sonnenuntergang an der Riviera (Official Music Video) | AURA RECORDS",
-    "url": "https://www.youtube.com/watch?v=c180UIcUKls",
-    "published": "2026-12-11T20:20:06Z",
-    "categories": [
-      "DE RAP"
-    ],
-    "source": "UClBryGODLG4v1edJLBkpLDg",
-    "thumbnail": "https://i.ytimg.com/vi/c180UIcUKls/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "mftDG6Kams8",
     "artist": "Immortal Technique",
     "title": "Harlem Streets (UkDrill Remix) #harlemstreets #immortaltechnique #remix",
@@ -3091,6 +3077,62 @@
     ],
     "source": "UCwOtGfYpRL-5bXvkRa-NHqA",
     "thumbnail": "https://i.ytimg.com/vi/sEW-FCow9as/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "ooN069H986Y",
+    "artist": "Central Cee ft. Ice Spice",
+    "title": "PRETTY & DANGEROUS (Official Music Video) | AI Collaboration",
+    "original_title": "Central Cee ft. Ice Spice – PRETTY & DANGEROUS (Official Music Video) | AI Collaboration",
+    "url": "https://www.youtube.com/watch?v=ooN069H986Y",
+    "published": "2026-12-18T21:00:20Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCbVCSJSQiqTyLLo_qkCJFtA",
+    "thumbnail": "https://i.ytimg.com/vi/ooN069H986Y/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "CxsAdn5tcO4",
+    "artist": "Central Cee & Ariana Grande",
+    "title": "Too Late (ft. Dave, Lil Baby, Tems) | (Official Lyrics Video) 2026",
+    "original_title": "Central Cee & Ariana Grande - Too Late (ft. Dave, Lil Baby, Tems) | (Official Lyrics Video) 2026",
+    "url": "https://www.youtube.com/watch?v=CxsAdn5tcO4",
+    "published": "2026-12-18T16:00:00Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCs9FfR_kfdocUKz_wuF_4QQ",
+    "thumbnail": "https://i.ytimg.com/vi/CxsAdn5tcO4/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "bDbBi9sPiq8",
+    "artist": "Central Cee & Ariana Grande",
+    "title": "Bandit (ft. Dave, Lil Baby, Tems) | (Official Lyrics Video) 2026",
+    "original_title": "Central Cee & Ariana Grande - Bandit (ft. Dave, Lil Baby, Tems) | (Official Lyrics Video) 2026",
+    "url": "https://www.youtube.com/watch?v=bDbBi9sPiq8",
+    "published": "2026-12-18T16:00:17Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCs9FfR_kfdocUKz_wuF_4QQ",
+    "thumbnail": "https://i.ytimg.com/vi/bDbBi9sPiq8/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "RkklX9K1d50",
+    "artist": "TR",
+    "title": "Trench Freestyle (Music Video) | Mixtape Madness",
+    "original_title": "TR - Trench Freestyle (Music Video) | Mixtape Madness",
+    "url": "https://www.youtube.com/watch?v=RkklX9K1d50",
+    "published": "2026-12-17T19:00:02Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCMlHf6251NKQM-qkS2pgYQg",
+    "thumbnail": "https://i.ytimg.com/vi/RkklX9K1d50/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
