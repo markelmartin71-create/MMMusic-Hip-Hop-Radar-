@@ -1652,20 +1652,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "7NvXhzBQXRA",
-    "artist": "Ninho",
-    "title": "boulevard à 13H (clip officiel)",
-    "original_title": "Ninho - boulevard à 13H (clip officiel) ",
-    "url": "https://www.youtube.com/watch?v=7NvXhzBQXRA",
-    "published": "2026-12-14T17:25:05Z",
-    "categories": [
-      "FR RAP"
-    ],
-    "source": "UCnCvDNaw00Bb-pbAmoHlmgQ",
-    "thumbnail": "https://i.ytimg.com/vi/7NvXhzBQXRA/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "OWaa3ne8sp4",
     "artist": "Leswey",
     "title": "Le nouvel an (Clip officiel)",
@@ -2713,6 +2699,34 @@
     ],
     "source": "UCouFuX4JnzkveAuuJubsyMA",
     "thumbnail": "https://i.ytimg.com/vi/uNNPtrj-ENM/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "JlgVHqBo8VQ",
+    "artist": "Jam Axter",
+    "title": "JetSharks Collective | Trip-Hop, Jungle, UK Rap",
+    "original_title": "Jam Axter – JetSharks Collective | Trip-Hop, Jungle, UK Rap",
+    "url": "https://www.youtube.com/watch?v=JlgVHqBo8VQ",
+    "published": "2026-12-17T18:25:53Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCpQ0coQOFx5Ash4ISk8bmFQ",
+    "thumbnail": "https://i.ytimg.com/vi/JlgVHqBo8VQ/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "wDrR9suX6Oo",
+    "artist": "LEEKO",
+    "title": "No Visitors (Official Audio)",
+    "original_title": "LEEKO – No Visitors (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=wDrR9suX6Oo",
+    "published": "2026-12-13T22:46:55Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCAsWJlP6clO-zb36xIh2qvg",
+    "thumbnail": "https://i.ytimg.com/vi/wDrR9suX6Oo/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
