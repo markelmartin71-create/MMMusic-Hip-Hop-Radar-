@@ -504,20 +504,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "l9PyEuYLp9A",
-    "artist": "Tommy Hale",
-    "title": "Business or Pleasure",
-    "original_title": "Tommy Hale - Business or Pleasure",
-    "url": "https://www.youtube.com/watch?v=l9PyEuYLp9A",
-    "published": "2026-12-11T11:00:38Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCQQ_FMwKThBZ3KBNvvtFjWQ",
-    "thumbnail": "https://i.ytimg.com/vi/l9PyEuYLp9A/hqdefault.jpg",
-    "reason": "AI indicator; manual review required"
-  },
-  {
     "id": "SJGgWMRHJO4",
     "artist": "Jaroslav Oláh",
     "title": "Holubí dům (COVER VERSION)",
@@ -2797,6 +2783,20 @@
     ],
     "source": "UChMHqq5RmjRYWUHDn1damQA",
     "thumbnail": "https://i.ytimg.com/vi/ualsKiEIlmc/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "9liWrtvRKwE",
+    "artist": "Central Cee x JBee x Ziak",
+    "title": "Love Yorself _-_ (Music Video)",
+    "original_title": "Central Cee x JBee x Ziak - Love Yorself _-_ (Music Video)",
+    "url": "https://www.youtube.com/watch?v=9liWrtvRKwE",
+    "published": "2026-12-17T18:00:26Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCMVJ4d59SfcG5H3qCu72VOA",
+    "thumbnail": "https://i.ytimg.com/vi/9liWrtvRKwE/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
