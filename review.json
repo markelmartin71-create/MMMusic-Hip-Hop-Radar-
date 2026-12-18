@@ -490,20 +490,6 @@
     "thumbnail": "https://i.ytimg.com/vi/13G8qepji0s/maxresdefault.jpg"
   },
   {
-    "id": "GczOgmeL5Pc",
-    "artist": "Talón",
-    "title": "Werk It  (ABRA X)",
-    "original_title": "Talón - Werk It  (ABRA X)",
-    "url": "https://www.youtube.com/watch?v=GczOgmeL5Pc",
-    "published": "2026-12-11T00:15:28Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCwZeukKdCf9lH6NEAqZUcFQ",
-    "reason": "Release and artist verification required",
-    "thumbnail": "https://i.ytimg.com/vi/GczOgmeL5Pc/maxresdefault.jpg"
-  },
-  {
     "id": "9cQyzMIOTaE",
     "artist": "Glorilla",
     "title": "\"No Sympathy\" ft. Real Boston Richey [Music Video]",
@@ -571,34 +557,6 @@
     ],
     "source": "UC_ilHVs1fmuu5URmH9fbWvQ",
     "thumbnail": "https://i.ytimg.com/vi/GOOFwd5Ento/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "uY_xdfQ-mAM",
-    "artist": "Läwin",
-    "title": "Dieses Funkeln (Offizielles Musikvideo)",
-    "original_title": "Läwin - Dieses Funkeln (Offizielles Musikvideo)",
-    "url": "https://www.youtube.com/watch?v=uY_xdfQ-mAM",
-    "published": "2026-12-10T23:00:07Z",
-    "categories": [
-      "DE RAP"
-    ],
-    "source": "UCvx20BVFtCXxrKQgQjnABhg",
-    "thumbnail": "https://i.ytimg.com/vi/uY_xdfQ-mAM/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "J-rtTaXMz7U",
-    "artist": "SHERO",
-    "title": "BRASILIEN TRIKOT (OFFIZIELLES MUSIKVIDEO)",
-    "original_title": "SHERO - BRASILIEN TRIKOT (OFFIZIELLES MUSIKVIDEO)",
-    "url": "https://www.youtube.com/watch?v=J-rtTaXMz7U",
-    "published": "2026-12-10T22:59:07Z",
-    "categories": [
-      "DE RAP"
-    ],
-    "source": "UCNrsmzbWqe-PGHyHOdSzKQg",
-    "thumbnail": "https://i.ytimg.com/vi/J-rtTaXMz7U/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
@@ -2254,20 +2212,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "DD8SkfVbZvc",
-    "artist": "ONLY AJVALENTINO",
-    "title": "DANGEROUS (Official Audio)",
-    "original_title": "ONLY AJVALENTINO – DANGEROUS (Official Audio)",
-    "url": "https://www.youtube.com/watch?v=DD8SkfVbZvc",
-    "published": "2026-12-11T00:00:36Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCOw0QNi84oLS2YkQDiXaZCg",
-    "thumbnail": "https://i.ytimg.com/vi/DD8SkfVbZvc/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "SRug49VcU5c",
     "artist": "Cold to the Bone",
     "title": "VEXN (Official Audio)",
@@ -2909,6 +2853,20 @@
     ],
     "source": "UCBdssLEbUwfPRwdZRVDrs8w",
     "thumbnail": "https://i.ytimg.com/vi/TPPy1Vps69Q/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "REh1CKx5694",
+    "artist": "Central cee",
+    "title": "If I Die Last Night [Music Video ] X K1 Uk Drill Music",
+    "original_title": "Central cee - If I Die Last Night [Music Video ] X K1 Uk Drill Music ",
+    "url": "https://www.youtube.com/watch?v=REh1CKx5694",
+    "published": "2026-12-17T23:00:08Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCHG-IDGxL7q9_jOTl9ShNqQ",
+    "thumbnail": "https://i.ytimg.com/vi/REh1CKx5694/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
