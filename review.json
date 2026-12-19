@@ -70,20 +70,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "1en3Adl0oh4",
-    "artist": "BROKEN DREAMS",
-    "title": "MC MISTER BEATS (Official Audio Music)",
-    "original_title": "BROKEN DREAMS – MC MISTER BEATS (Official Audio Music)",
-    "url": "https://www.youtube.com/watch?v=1en3Adl0oh4",
-    "published": "2026-12-12T11:10:18Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UCvJ9jQYXn-moIf_IfOgszvQ",
-    "thumbnail": "https://i.ytimg.com/vi/1en3Adl0oh4/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "vejm85SuYVw",
     "artist": "Primal Prime",
     "title": "Love Is A Losing Game (Official music video) Prod. by Benny on the track",
@@ -110,20 +96,6 @@
     "source": "UCx2Z07UqDcOk3WFFErlOIeg",
     "thumbnail": "https://i.ytimg.com/vi/tggV1CIwRT0/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "waTjmQC77bw",
-    "artist": "Central Cee",
-    "title": "In My Head (Music Video)",
-    "original_title": "Central Cee - In My Head (Music Video)",
-    "url": "https://www.youtube.com/watch?v=waTjmQC77bw",
-    "published": "2026-12-12T11:46:32Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCbVCSJSQiqTyLLo_qkCJFtA",
-    "thumbnail": "https://i.ytimg.com/vi/waTjmQC77bw/hqdefault.jpg",
-    "reason": "AI indicator; manual review required"
   },
   {
     "id": "9cQyzMIOTaE",
@@ -333,20 +305,6 @@
     ],
     "source": "UCQab8Q5fRoepBemafOhvXQA",
     "thumbnail": "https://i.ytimg.com/vi/iHAFr4Fx9dM/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "oJ0nNwqCCjc",
-    "artist": "Pop Kei feat. Troyman",
-    "title": "Mentalité Cash (Clip Officiel)",
-    "original_title": "Pop Kei feat. Troyman – Mentalité Cash (Clip Officiel)",
-    "url": "https://www.youtube.com/watch?v=oJ0nNwqCCjc",
-    "published": "2026-12-12T11:05:34Z",
-    "categories": [
-      "FR RAP"
-    ],
-    "source": "UCdo3MtovApgC6dUVioJKPBQ",
-    "thumbnail": "https://i.ytimg.com/vi/oJ0nNwqCCjc/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
@@ -2128,20 +2086,6 @@
     "reason": "AI indicator; manual review required"
   },
   {
-    "id": "mN15UGnZ59E",
-    "artist": "Central Cee & Ice Spice",
-    "title": "London to the Bronx (Official Audio) 🇬🇧🇺🇸🔥 | UK Drill x Jersey Club 2026",
-    "original_title": "Central Cee & Ice Spice – London to the Bronx (Official Audio) 🇬🇧🇺🇸🔥 | UK Drill x Jersey Club 2026",
-    "url": "https://www.youtube.com/watch?v=mN15UGnZ59E",
-    "published": "2026-12-12T12:20:21Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCsfsRfU3spqDREbawvhNcfw",
-    "thumbnail": "https://i.ytimg.com/vi/mN15UGnZ59E/hqdefault.jpg",
-    "reason": "AI indicator; manual review required"
-  },
-  {
     "id": "SAmAQxeXvgE",
     "artist": "Yzomandias",
     "title": "strach je malá smrt (official eup video)",
@@ -3693,6 +3637,34 @@
     ],
     "source": "UCqeWo8EzfrHv82QEeh1vZSw",
     "thumbnail": "https://i.ytimg.com/vi/xySoe9Afaz0/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "0gAHxO-ti6Y",
+    "artist": "Lunara Vox",
+    "title": "My Paradise — New Video, Iconic Models,  Deep House Music 2026",
+    "original_title": "Lunara Vox - My Paradise — New Video, Iconic Models,  Deep House Music 2026",
+    "url": "https://www.youtube.com/watch?v=0gAHxO-ti6Y",
+    "published": "2026-12-19T10:00:18Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCENzSLcl2-oNC75zerTCWtA",
+    "thumbnail": "https://i.ytimg.com/vi/0gAHxO-ti6Y/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "u4BMTUeO3OI",
+    "artist": "Sco77",
+    "title": "GIẢI PHÁP (ft. Yung Ni99) [Official Music Video]",
+    "original_title": "Sco77 - GIẢI PHÁP (ft. Yung Ni99) [Official Music Video]",
+    "url": "https://www.youtube.com/watch?v=u4BMTUeO3OI",
+    "published": "2026-12-19T02:08:16Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCNUKGU838S_Kl4m1u7m6ltg",
+    "thumbnail": "https://i.ytimg.com/vi/u4BMTUeO3OI/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
