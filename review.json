@@ -350,20 +350,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "T4cSsa7oT9I",
-    "artist": "Josman",
-    "title": "Memento MORI (Clip Officiel)",
-    "original_title": "Josman - Memento MORI (Clip Officiel)",
-    "url": "https://www.youtube.com/watch?v=T4cSsa7oT9I",
-    "published": "2026-12-12T10:00:15Z",
-    "categories": [
-      "FR RAP"
-    ],
-    "source": "UCZz-I0tsMCqEirxCAjAiI0A",
-    "thumbnail": "https://i.ytimg.com/vi/T4cSsa7oT9I/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "SJGgWMRHJO4",
     "artist": "Jaroslav Oláh",
     "title": "Holubí dům (COVER VERSION)",
@@ -3693,6 +3679,20 @@
     ],
     "source": "UC5e_f4jgndYxcoR96RVAvCw",
     "thumbnail": "https://i.ytimg.com/vi/gXncvZZM77c/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "xySoe9Afaz0",
+    "artist": "DCR",
+    "title": "Pokémoni (Liquid DnB) | Český drum and bass",
+    "original_title": "DCR – Pokémoni (Liquid DnB) | Český drum and bass",
+    "url": "https://www.youtube.com/watch?v=xySoe9Afaz0",
+    "published": "2026-12-12T20:55:10Z",
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "UCqeWo8EzfrHv82QEeh1vZSw",
+    "thumbnail": "https://i.ytimg.com/vi/xySoe9Afaz0/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
