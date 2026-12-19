@@ -1,19 +1,5 @@
 [
   {
-    "id": "UzRNwxXQ7Ks",
-    "artist": "EL Kawazaki Ft. Drifta Trek",
-    "title": "Ama Broke (Official Music Video)",
-    "original_title": "EL Kawazaki Ft. Drifta Trek – Ama Broke (Official Music Video)",
-    "url": "https://www.youtube.com/watch?v=UzRNwxXQ7Ks",
-    "published": "2026-12-12T07:00:08Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UCunAzwX4a4eH5aHk3PLuFew",
-    "thumbnail": "https://i.ytimg.com/vi/UzRNwxXQ7Ks/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "XkSjiVLTfMI",
     "artist": "Platinum Spite",
     "title": "VEXN (Official Audio)",
@@ -2478,20 +2464,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "3vYYDRkv2GI",
-    "artist": "SHADOW",
-    "title": "GRAVÉ (Clip Officiel)",
-    "original_title": "SHADOW - GRAVÉ (Clip Officiel)",
-    "url": "https://www.youtube.com/watch?v=3vYYDRkv2GI",
-    "published": "2026-12-17T19:46:06Z",
-    "categories": [
-      "FR RAP"
-    ],
-    "source": "UCLSO9Vq0v-NQfXQd63Csotw",
-    "thumbnail": "https://i.ytimg.com/vi/3vYYDRkv2GI/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "oLefSg8T4aU",
     "artist": "Massinissa AM3",
     "title": "Vendredi 13 (Clip Officiel 4K)",
@@ -3413,6 +3385,20 @@
     ],
     "source": "UCSN0NiOlAW0z1PPh3QDAutA",
     "thumbnail": "https://i.ytimg.com/vi/FCr6KMtIdmg/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "qTB6Yoi-SQs",
+    "artist": "Vex",
+    "title": "One More (Official Audio)",
+    "original_title": "Vex - One More (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=qTB6Yoi-SQs",
+    "published": "2026-12-18T17:00:02Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCfOAkY0BH8AQC-oTnjaAS9w",
+    "thumbnail": "https://i.ytimg.com/vi/qTB6Yoi-SQs/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
