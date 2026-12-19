@@ -28,20 +28,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "vejm85SuYVw",
-    "artist": "Primal Prime",
-    "title": "Love Is A Losing Game (Official music video) Prod. by Benny on the track",
-    "original_title": "Primal Prime - Love Is A Losing Game (Official music video) Prod. by Benny on the track",
-    "url": "https://www.youtube.com/watch?v=vejm85SuYVw",
-    "published": "2026-12-12T15:39:04Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCOI9wXZyrRoVc5brP-rw16Q",
-    "thumbnail": "https://i.ytimg.com/vi/vejm85SuYVw/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "9cQyzMIOTaE",
     "artist": "Glorilla",
     "title": "\"No Sympathy\" ft. Real Boston Richey [Music Video]",
@@ -53,20 +39,6 @@
     ],
     "source": "UCv-291WW0SuSuaIVoUKyG0Q",
     "thumbnail": "https://i.ytimg.com/vi/9cQyzMIOTaE/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "TfhlpFw6XjM",
-    "artist": "Marcotic x Who Tf Is Justin Time x Rittz",
-    "title": "Mind of a Hustler (Official Music Video)",
-    "original_title": "Marcotic x Who Tf Is Justin Time x Rittz - Mind of a Hustler (Official Music Video)",
-    "url": "https://www.youtube.com/watch?v=TfhlpFw6XjM",
-    "published": "2026-12-12T15:00:11Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UCu1FuTrLqGAjy8jevvfmhSA",
-    "thumbnail": "https://i.ytimg.com/vi/TfhlpFw6XjM/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
@@ -235,20 +207,6 @@
     ],
     "source": "UCB4zYJOq5_rnqmLW56txLXg",
     "thumbnail": "https://i.ytimg.com/vi/AXzfWAuLh0k/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "iHAFr4Fx9dM",
-    "artist": "Comme une Boucle",
-    "title": "Vortex - Clip Officiel",
-    "original_title": "Comme une Boucle - Vortex - Clip Officiel",
-    "url": "https://www.youtube.com/watch?v=iHAFr4Fx9dM",
-    "published": "2026-12-12T15:44:26Z",
-    "categories": [
-      "FR RAP"
-    ],
-    "source": "UCQab8Q5fRoepBemafOhvXQA",
-    "thumbnail": "https://i.ytimg.com/vi/iHAFr4Fx9dM/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
@@ -3850,17 +3808,31 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "DfS2n14edxE",
-    "artist": "SIGNALGHOST",
-    "title": "HAST DU KURZ STROM? (Offizielles Musikvideo) | 4K",
-    "original_title": "SIGNALGHOST – HAST DU KURZ STROM? (Offizielles Musikvideo) | 4K",
-    "url": "https://www.youtube.com/watch?v=DfS2n14edxE",
-    "published": "2026-12-12T16:28:16Z",
+    "id": "kWokBhh9nJ4",
+    "artist": "Blade Brown",
+    "title": "Signs (Official Audio)",
+    "original_title": "Blade Brown -  Signs (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=kWokBhh9nJ4",
+    "published": "2026-12-19T02:27:50Z",
     "categories": [
-      "DE RAP"
+      "UK RAP"
     ],
-    "source": "UCQGsD_4yAudroQoVti6-Q-Q",
-    "thumbnail": "https://i.ytimg.com/vi/DfS2n14edxE/hqdefault.jpg",
+    "source": "UCY8_N7jeNot7bEWRlGu-1Cg",
+    "thumbnail": "https://i.ytimg.com/vi/kWokBhh9nJ4/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "REs9BIsOSRs",
+    "artist": "Central Cee",
+    "title": "Cold Nights in West London (Official Audio) 🇬🇧❄️🔥 | Melodic UK Drill 2026",
+    "original_title": "Central Cee – Cold Nights in West London (Official Audio) 🇬🇧❄️🔥 | Melodic UK Drill 2026",
+    "url": "https://www.youtube.com/watch?v=REs9BIsOSRs",
+    "published": "2026-12-16T11:40:30Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCsfsRfU3spqDREbawvhNcfw",
+    "thumbnail": "https://i.ytimg.com/vi/REs9BIsOSRs/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
   }
 ]
