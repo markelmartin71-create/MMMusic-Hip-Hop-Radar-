@@ -70,20 +70,6 @@
     "reason": "AI indicator; manual review required"
   },
   {
-    "id": "J1b9YNS1NXE",
-    "artist": "Saweetie",
-    "title": "HELLA PRIVATE  | Official Audio | New R&B / Hip-Hop 2026",
-    "original_title": "Saweetie – HELLA PRIVATE  | Official Audio | New R&B / Hip-Hop 2026",
-    "url": "https://www.youtube.com/watch?v=J1b9YNS1NXE",
-    "published": "2026-12-13T16:10:32Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UCoDOz913QlvH4EkuLNAqcjg",
-    "thumbnail": "https://i.ytimg.com/vi/J1b9YNS1NXE/hqdefault.jpg",
-    "reason": "AI indicator; manual review required"
-  },
-  {
     "id": "L8MsvF5-R-M",
     "artist": "BETONCHOR",
     "title": "Dreimal unser Licht (Offizielles Musikvideo)",
@@ -277,20 +263,6 @@
     ],
     "source": "UCfB1f8tsQ0mRZHzwJoyW6kQ",
     "thumbnail": "https://i.ytimg.com/vi/4e8Yn6DNSlw/hqdefault.jpg",
-    "reason": "AI indicator; manual review required"
-  },
-  {
-    "id": "xNarskLEkXg",
-    "artist": "Central Cee & Ariana Grande",
-    "title": "No Pressure (ft. Dave, Lil Baby, Tems) | (Official Lyrics Video) 2026",
-    "original_title": "Central Cee & Ariana Grande - No Pressure (ft. Dave, Lil Baby, Tems) | (Official Lyrics Video) 2026",
-    "url": "https://www.youtube.com/watch?v=xNarskLEkXg",
-    "published": "2026-12-13T16:00:27Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCs9FfR_kfdocUKz_wuF_4QQ",
-    "thumbnail": "https://i.ytimg.com/vi/xNarskLEkXg/hqdefault.jpg",
     "reason": "AI indicator; manual review required"
   },
   {
@@ -3458,20 +3430,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "CHdxiDw34js",
-    "artist": "Druckerstau",
-    "title": "Du bist auf stumm (Offizielles Musikvideo)",
-    "original_title": "Druckerstau – Du bist auf stumm (Offizielles Musikvideo)",
-    "url": "https://www.youtube.com/watch?v=CHdxiDw34js",
-    "published": "2026-12-13T16:09:58Z",
-    "categories": [
-      "DE RAP"
-    ],
-    "source": "UCBfi9ttVnxMRVivKMQk3odQ",
-    "thumbnail": "https://i.ytimg.com/vi/CHdxiDw34js/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "kWokBhh9nJ4",
     "artist": "Blade Brown",
     "title": "Signs (Official Audio)",
@@ -3903,6 +3861,20 @@
     ],
     "source": "UCzP-s9Zo_fQ4TPMp6WsDPjA",
     "thumbnail": "https://i.ytimg.com/vi/gk443HNNlWs/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "NsEhPgddfTk",
+    "artist": "V1bezz",
+    "title": "She Left Me (Official Audio)",
+    "original_title": "V1bezz - She Left Me (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=NsEhPgddfTk",
+    "published": "2026-12-20T11:00:07Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCjKMR_5H6AHrZTGHE1llpAQ",
+    "thumbnail": "https://i.ytimg.com/vi/NsEhPgddfTk/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
