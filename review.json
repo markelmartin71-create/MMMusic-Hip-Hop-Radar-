@@ -84,20 +84,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "RCjNfdYSAz8",
-    "artist": "Braco Urban Prod",
-    "title": "Ça tient (Clip officiel)",
-    "original_title": "Braco Urban Prod – Ça tient (Clip officiel)",
-    "url": "https://www.youtube.com/watch?v=RCjNfdYSAz8",
-    "published": "2026-12-12T23:48:20Z",
-    "categories": [
-      "FR RAP"
-    ],
-    "source": "UCKx5xqn4Bzkhm1geJh-LDMA",
-    "thumbnail": "https://i.ytimg.com/vi/RCjNfdYSAz8/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "SJGgWMRHJO4",
     "artist": "Jaroslav Oláh",
     "title": "Holubí dům (COVER VERSION)",
@@ -3763,6 +3749,20 @@
     ],
     "source": "UCUUtTiPk48UtfDHaq7rtq0Q",
     "thumbnail": "https://i.ytimg.com/vi/32NYFstL1Xc/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "4iG7c4Yj2Fw",
+    "artist": "Central Cee ft. Ayra Starr",
+    "title": "RUSH 🔥 (Official AI Music Video) | UK Drill x Amapiano 2026",
+    "original_title": "Central Cee ft. Ayra Starr – RUSH 🔥 (Official AI Music Video) | UK Drill x Amapiano 2026",
+    "url": "https://www.youtube.com/watch?v=4iG7c4Yj2Fw",
+    "published": "2026-12-19T18:05:07Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UC4ObkJrNdMh0Zj4Wopz09gg",
+    "thumbnail": "https://i.ytimg.com/vi/4iG7c4Yj2Fw/hqdefault.jpg",
     "reason": "AI indicator; manual review required"
   }
 ]
