@@ -28,20 +28,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "qfijC1xC0UM",
-    "artist": "Styles P",
-    "title": "ORDER IN THE COURT (Official Music Video) (Dir. @tanastreetheat) #Ghosting",
-    "original_title": "Styles P - ORDER IN THE COURT (Official Music Video) (Dir. @tanastreetheat) #Ghosting",
-    "url": "https://www.youtube.com/watch?v=qfijC1xC0UM",
-    "published": "2026-12-13T02:12:52Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UCjFrc32dZTEA1gaKCw0p_aA",
-    "thumbnail": "https://i.ytimg.com/vi/qfijC1xC0UM/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "t9UlP5WFo5k",
     "artist": "Gims",
     "title": "SOLO ( Clip Officiel)",
@@ -3763,6 +3749,34 @@
     ],
     "source": "UC4ObkJrNdMh0Zj4Wopz09gg",
     "thumbnail": "https://i.ytimg.com/vi/4iG7c4Yj2Fw/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "1EiSPsYicVc",
+    "artist": "Sada Baby",
+    "title": "Blindsey Hunter (Official Music Video)",
+    "original_title": "Sada Baby - Blindsey Hunter (Official Music Video)",
+    "url": "https://www.youtube.com/watch?v=1EiSPsYicVc",
+    "published": "2026-12-19T22:00:08Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCVA3P-2b45yk9Mtf_2LvmHA",
+    "thumbnail": "https://i.ytimg.com/vi/1EiSPsYicVc/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "Eshf2MkNf4g",
+    "artist": "Heartbreak After Dark",
+    "title": "Wiz Khalifa | Official music video | Hip Hop pulse",
+    "original_title": "Heartbreak After Dark – Wiz Khalifa | Official music video | Hip Hop pulse ",
+    "url": "https://www.youtube.com/watch?v=Eshf2MkNf4g",
+    "published": "2026-12-19T18:00:08Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCLYkaODRRylXOHbN4tapfhQ",
+    "thumbnail": "https://i.ytimg.com/vi/Eshf2MkNf4g/hqdefault.jpg",
     "reason": "AI indicator; manual review required"
   }
 ]
