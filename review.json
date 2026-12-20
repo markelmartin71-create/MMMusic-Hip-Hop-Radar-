@@ -14,20 +14,6 @@
     "reason": "AI indicator; manual review required"
   },
   {
-    "id": "K603JiMEM1I",
-    "artist": "A-Wax",
-    "title": "Can’t Win (Official Music Video)",
-    "original_title": "A-Wax - Can’t Win (Official Music Video)",
-    "url": "https://www.youtube.com/watch?v=K603JiMEM1I",
-    "published": "2026-12-13T05:15:55Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UCy9GXw22rxf6U4VnENXpwog",
-    "thumbnail": "https://i.ytimg.com/vi/K603JiMEM1I/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "t9UlP5WFo5k",
     "artist": "Gims",
     "title": "SOLO ( Clip Officiel)",
@@ -53,20 +39,6 @@
     ],
     "source": "UCUh9HC754RMnFOUge5sgsGA",
     "thumbnail": "https://i.ytimg.com/vi/T2lsVBDEMNs/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "ABUgfgzViEY",
-    "artist": "Rim'K",
-    "title": "Bouzillé (Clip Officiel)",
-    "original_title": "Rim'K - Bouzillé (Clip Officiel)",
-    "url": "https://www.youtube.com/watch?v=ABUgfgzViEY",
-    "published": "2026-12-13T05:20:03Z",
-    "categories": [
-      "FR RAP"
-    ],
-    "source": "UCt4buPfpp6Sk0Bk1_cOUY-g",
-    "thumbnail": "https://i.ytimg.com/vi/ABUgfgzViEY/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
@@ -3917,6 +3889,20 @@
     ],
     "source": "UCH3FRL1gPHwa_KaGTS9ImnQ",
     "thumbnail": "https://i.ytimg.com/vi/a3jIqAKJg0s/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "nZmw11KiqDs",
+    "artist": "Rema, Dave",
+    "title": "Life Gets Harder (Official Audio)",
+    "original_title": "Rema, Dave - Life Gets Harder (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=nZmw11KiqDs",
+    "published": "2026-12-16T19:31:15Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCcosF9fECDQ0Gh_jJsdjXQA",
+    "thumbnail": "https://i.ytimg.com/vi/nZmw11KiqDs/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
