@@ -28,20 +28,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "T2lsVBDEMNs",
-    "artist": "The Jdid",
-    "title": "Du Tord (Clip officiel)",
-    "original_title": "The Jdid - Du Tord (Clip officiel)",
-    "url": "https://www.youtube.com/watch?v=T2lsVBDEMNs",
-    "published": "2026-12-13T11:00:05Z",
-    "categories": [
-      "FR RAP"
-    ],
-    "source": "UCUh9HC754RMnFOUge5sgsGA",
-    "thumbnail": "https://i.ytimg.com/vi/T2lsVBDEMNs/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "SJGgWMRHJO4",
     "artist": "Jaroslav Oláh",
     "title": "Holubí dům (COVER VERSION)",
@@ -96,34 +82,6 @@
     "source": "UCOJBK0LefnsX9j6dE8lsAFw",
     "thumbnail": "https://i.ytimg.com/vi/bljjYqeiAdY/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "MemS_d-X6lQ",
-    "artist": "$UICIDEBOY$",
-    "title": "DIFFERENT MIND SET 🖤💀 (Official Audio)",
-    "original_title": "$UICIDEBOY$ - DIFFERENT MIND SET 🖤💀 (Official Audio)",
-    "url": "https://www.youtube.com/watch?v=MemS_d-X6lQ",
-    "published": "2026-12-13T13:13:29Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UCjJvWaqYeVXMXBfgt0gywAA",
-    "thumbnail": "https://i.ytimg.com/vi/MemS_d-X6lQ/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "AZ649GxbkhM",
-    "artist": "Central Cee",
-    "title": "In My Head (Short Video)",
-    "original_title": "Central Cee - In My Head (Short Video)",
-    "url": "https://www.youtube.com/watch?v=AZ649GxbkhM",
-    "published": "2026-12-13T12:24:01Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCbVCSJSQiqTyLLo_qkCJFtA",
-    "thumbnail": "https://i.ytimg.com/vi/AZ649GxbkhM/hqdefault.jpg",
-    "reason": "AI indicator; manual review required"
   },
   {
     "id": "Evb3z-WRNnk",
@@ -3959,6 +3917,20 @@
     ],
     "source": "UC_2fXHugZjgEv67ev_uhQ3A",
     "thumbnail": "https://i.ytimg.com/vi/N-PmJYM6p8E/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "CZgz9ULwCRs",
+    "artist": "PANAS",
+    "title": "FAULT KAI | OFFICIAL MUSIC VIDEO | PROD BY - FLAMEBOI | DIR.ABBAZ",
+    "original_title": "PANAS - FAULT KAI | OFFICIAL MUSIC VIDEO | PROD BY - FLAMEBOI | DIR.ABBAZ",
+    "url": "https://www.youtube.com/watch?v=CZgz9ULwCRs",
+    "published": "2026-12-20T12:30:07Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCT7oyzgbvdHCajhgH7LH4qQ",
+    "thumbnail": "https://i.ytimg.com/vi/CZgz9ULwCRs/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
