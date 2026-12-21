@@ -98,34 +98,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "5HMdvaCrqLI",
-    "artist": "$UICIDEBOY$",
-    "title": "FLOW LIKE A LOADED WEAPON (Official Audio) 🔥🖤",
-    "original_title": "$UICIDEBOY$ - FLOW LIKE A LOADED WEAPON (Official Audio) 🔥🖤",
-    "url": "https://www.youtube.com/watch?v=5HMdvaCrqLI",
-    "published": "2026-12-14T13:01:28Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UCjJvWaqYeVXMXBfgt0gywAA",
-    "thumbnail": "https://i.ytimg.com/vi/5HMdvaCrqLI/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "8YhZcD6JbFI",
-    "artist": "ETC",
-    "title": "ไอ้ทรชน (Official Audio) | HumNoi Record",
-    "original_title": "ETC - ไอ้ทรชน (Official Audio) | HumNoi Record",
-    "url": "https://www.youtube.com/watch?v=8YhZcD6JbFI",
-    "published": "2026-12-14T12:00:38Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UCD-cm9xma3eq9rd6OuIdEJg",
-    "thumbnail": "https://i.ytimg.com/vi/8YhZcD6JbFI/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "y6YQrv4qLYE",
     "artist": "Central Cee",
     "title": "NEVER AGAIN 💔 | Emotional Love & Heartbreak Rap | Melodic UK Drill 2026",
@@ -3192,20 +3164,6 @@
     "reason": "AI indicator; manual review required"
   },
   {
-    "id": "fsHZZhvv1zw",
-    "artist": "Cirlix",
-    "title": "Lieblingsfehler (Offizielles Musikvideo) | Ihr entscheidet über den Release! ❤️",
-    "original_title": "Cirlix – Lieblingsfehler (Offizielles Musikvideo) | Ihr entscheidet über den Release! ❤️",
-    "url": "https://www.youtube.com/watch?v=fsHZZhvv1zw",
-    "published": "2026-12-14T11:25:03Z",
-    "categories": [
-      "DE RAP"
-    ],
-    "source": "UCF6N_IwbQ-VJP5bJ2OflQOw",
-    "thumbnail": "https://i.ytimg.com/vi/fsHZZhvv1zw/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "kWokBhh9nJ4",
     "artist": "Blade Brown",
     "title": "Signs (Official Audio)",
@@ -3945,6 +3903,48 @@
     ],
     "source": "UCVDH-4luwEolN3BaMduVyVg",
     "thumbnail": "https://i.ytimg.com/vi/B6PZGDDU1h0/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "f4nDZRt-OqU",
+    "artist": "Only U",
+    "title": "きもち (feat. Hezron, LEX, Siero) (Official Music Video)",
+    "original_title": "Only U - きもち (feat. Hezron, LEX, Siero) (Official Music Video)",
+    "url": "https://www.youtube.com/watch?v=f4nDZRt-OqU",
+    "published": "2026-12-21T11:00:08Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UC7Is2IS458i5MPqR2K8UlvA",
+    "thumbnail": "https://i.ytimg.com/vi/f4nDZRt-OqU/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "v0y5i2abdaY",
+    "artist": "Big Sai",
+    "title": "#FREELILWARD [Official Music Video]",
+    "original_title": "Big Sai - #FREELILWARD [Official Music Video]",
+    "url": "https://www.youtube.com/watch?v=v0y5i2abdaY",
+    "published": "2026-12-20T23:00:08Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UC67qg7eW-oN0bMEi2xGUTKg",
+    "thumbnail": "https://i.ytimg.com/vi/v0y5i2abdaY/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "xj2UO_tREa0",
+    "artist": "Vigilant",
+    "title": "CASH PLAY (Official Music Video )",
+    "original_title": "Vigilant - CASH PLAY (Official Music Video ) ",
+    "url": "https://www.youtube.com/watch?v=xj2UO_tREa0",
+    "published": "2026-12-20T21:49:58Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCjA6N6kN9TiqV3BGzVm9CUg",
+    "thumbnail": "https://i.ytimg.com/vi/xj2UO_tREa0/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
