@@ -294,20 +294,6 @@
     "thumbnail": "https://i.ytimg.com/vi/ItLaZEq4ZPU/maxresdefault.jpg"
   },
   {
-    "id": "qHQ9WdqWwfo",
-    "artist": "Velvet Alibi",
-    "title": "Living For Life | R&B Hip Hop 2027 (Official Music Video) 🎵",
-    "original_title": "Velvet Alibi - Living For Life | R&B Hip Hop 2027 (Official Music Video) 🎵",
-    "url": "https://www.youtube.com/watch?v=qHQ9WdqWwfo",
-    "published": "2026-12-14T19:45:32Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UCSB3QU_g8DjiKPdQ4nUqkIQ",
-    "thumbnail": "https://i.ytimg.com/vi/qHQ9WdqWwfo/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "FwXzRsmq7FY",
     "artist": "Kollegah x Kolja Goldstein",
     "title": "BELLA ITALIA (Remix) Prod. SebsnONE [Official 4K Music Video]",
@@ -516,20 +502,6 @@
     "source": "UCVoqaYYZIlVguSFr3d5T10g",
     "thumbnail": "https://i.ytimg.com/vi/BWR8fjDrGek/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "HB2kL9B4yvg",
-    "artist": "Central Cee",
-    "title": "London Nights | UK Drill / Dark Drill 2026",
-    "original_title": "Central Cee – London Nights | UK Drill / Dark Drill 2026",
-    "url": "https://www.youtube.com/watch?v=HB2kL9B4yvg",
-    "published": "2026-12-14T20:52:09Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCbXPUuGlXc7BtIKtS2xWmkw",
-    "thumbnail": "https://i.ytimg.com/vi/HB2kL9B4yvg/hqdefault.jpg",
-    "reason": "AI indicator; manual review required"
   },
   {
     "id": "CTNyU79Y_hw",
@@ -3904,5 +3876,33 @@
     "source": "UCX56JnFzLLcYg-oJ08j8_tw",
     "thumbnail": "https://i.ytimg.com/vi/y5N748Uh9EU/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "tMhPXc1fvik",
+    "artist": "Central Cee ft Tayla",
+    "title": "WATER 💦 (Official AI Music) | UK Drill x Amapiano x Afro R&B",
+    "original_title": "Central Cee ft Tayla – WATER 💦 (Official AI Music) | UK Drill x Amapiano x Afro R&B",
+    "url": "https://www.youtube.com/watch?v=tMhPXc1fvik",
+    "published": "2026-12-21T18:05:09Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UC4ObkJrNdMh0Zj4Wopz09gg",
+    "thumbnail": "https://i.ytimg.com/vi/tMhPXc1fvik/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "a1TG_dbmETY",
+    "artist": "Central Cee",
+    "title": "LET'S GO (Official Short)",
+    "original_title": "Central Cee - LET'S GO (Official Short)",
+    "url": "https://www.youtube.com/watch?v=a1TG_dbmETY",
+    "published": "2026-12-21T16:35:53Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCbVCSJSQiqTyLLo_qkCJFtA",
+    "thumbnail": "https://i.ytimg.com/vi/a1TG_dbmETY/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
   }
 ]
