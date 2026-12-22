@@ -14,48 +14,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "uY-o8mjFEo4",
-    "artist": "GarzSav",
-    "title": "Scam Tonight (feat. SharkDaMenace) [Official Audio]",
-    "original_title": "GarzSav - Scam Tonight (feat. SharkDaMenace) [Official Audio]",
-    "url": "https://www.youtube.com/watch?v=uY-o8mjFEo4",
-    "published": "2026-12-15T03:05:29Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCmsOPl9EsfV6HRedcmvyERg",
-    "thumbnail": "https://i.ytimg.com/vi/uY-o8mjFEo4/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "C5KffmjfN_0",
-    "artist": "GarzSav",
-    "title": "Like One Time [Official Audio]",
-    "original_title": "GarzSav - Like One Time [Official Audio]",
-    "url": "https://www.youtube.com/watch?v=C5KffmjfN_0",
-    "published": "2026-12-15T03:01:57Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCmsOPl9EsfV6HRedcmvyERg",
-    "thumbnail": "https://i.ytimg.com/vi/C5KffmjfN_0/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "fTt0XQxYa4Y",
-    "artist": "GarzSav",
-    "title": "Profits [Official Audio]",
-    "original_title": "GarzSav - Profits [Official Audio]",
-    "url": "https://www.youtube.com/watch?v=fTt0XQxYa4Y",
-    "published": "2026-12-15T03:05:51Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCmsOPl9EsfV6HRedcmvyERg",
-    "thumbnail": "https://i.ytimg.com/vi/fTt0XQxYa4Y/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "WkVMPdIG3pw",
     "artist": "FAVORITE VILLAIN",
     "title": "VEXN (Official Audio)",
@@ -194,20 +152,6 @@
     "source": "UCgTbCz2x2TrTo5mBqKKT6CQ",
     "thumbnail": "https://i.ytimg.com/vi/CTNyU79Y_hw/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "yB5xvXw42Zw",
-    "artist": "VIVI",
-    "title": "NIGHT DRIVE | Dark UK Drill / Underground Rap",
-    "original_title": "VIVI – NIGHT DRIVE | Dark UK Drill / Underground Rap",
-    "url": "https://www.youtube.com/watch?v=yB5xvXw42Zw",
-    "published": "2026-12-15T02:00:08Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCLM23CKy50rWi4cD9vuxjOw",
-    "thumbnail": "https://i.ytimg.com/vi/yB5xvXw42Zw/hqdefault.jpg",
-    "reason": "AI indicator; manual review required"
   },
   {
     "id": "AI__QiOQ3l0",
@@ -3540,5 +3484,33 @@
     "source": "UCs9FfR_kfdocUKz_wuF_4QQ",
     "thumbnail": "https://i.ytimg.com/vi/9DFtKRueQlc/hqdefault.jpg",
     "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "Yaza2vrnuso",
+    "artist": "Wendyyy",
+    "title": "Pou ou ( Official BTS Video ) . Feat Teddy Hashtag",
+    "original_title": "Wendyyy - Pou ou ( Official BTS Video ) . Feat Teddy Hashtag",
+    "url": "https://www.youtube.com/watch?v=Yaza2vrnuso",
+    "published": "2026-12-21T17:10:53Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCYdLLEHlUa55nV9PqzkrVxw",
+    "thumbnail": "https://i.ytimg.com/vi/Yaza2vrnuso/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "xY-bnSwn1fg",
+    "artist": "Moneybagg Yo ft. DaBaby",
+    "title": "INCOGNITO [Music Video]",
+    "original_title": "Moneybagg Yo ft. DaBaby - INCOGNITO [Music Video]",
+    "url": "https://www.youtube.com/watch?v=xY-bnSwn1fg",
+    "published": "2026-12-21T17:00:30Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCWAKCZX70XIv0EE6Cq38vpA",
+    "thumbnail": "https://i.ytimg.com/vi/xY-bnSwn1fg/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
