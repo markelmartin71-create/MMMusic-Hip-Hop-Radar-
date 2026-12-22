@@ -28,20 +28,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "tHA2yKeG86Q",
-    "artist": "BESO",
-    "title": "AFTER HOURS 🖤 | DARK WAVE | OFFICIAL AUDIO",
-    "original_title": "BESO – AFTER HOURS 🖤 | DARK WAVE | OFFICIAL AUDIO",
-    "url": "https://www.youtube.com/watch?v=tHA2yKeG86Q",
-    "published": "2026-12-15T15:02:25Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UCn5Djt4C42QcfE3LdhWVodg",
-    "thumbnail": "https://i.ytimg.com/vi/tHA2yKeG86Q/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "TnkUjLCTtPc",
     "artist": "Central Cee & Ariana Grande",
     "title": "Midnight Driver (ft. Dave, Lil Baby) | (Official Lyrics Video) 2026",
@@ -54,20 +40,6 @@
     "source": "UCs9FfR_kfdocUKz_wuF_4QQ",
     "thumbnail": "https://i.ytimg.com/vi/TnkUjLCTtPc/hqdefault.jpg",
     "reason": "AI indicator; manual review required"
-  },
-  {
-    "id": "CosxiiDbB28",
-    "artist": "[FLP] NGƯỜI DƯNG ( Drill Mix )",
-    "title": "@xcvbeat | Jerk Drill x UK Drill",
-    "original_title": "[FLP] NGƯỜI DƯNG ( Drill Mix ) - @xcvbeat | Jerk Drill x UK Drill",
-    "url": "https://www.youtube.com/watch?v=CosxiiDbB28",
-    "published": "2026-12-15T13:30:30Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCVoqaYYZIlVguSFr3d5T10g",
-    "thumbnail": "https://i.ytimg.com/vi/CosxiiDbB28/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
     "id": "CTNyU79Y_hw",
@@ -179,20 +151,6 @@
     ],
     "source": "UCnuvDk9zoOPPiLocpTvZJAg",
     "thumbnail": "https://i.ytimg.com/vi/uAHm2SfDeTQ/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "c3nqcPMXRQc",
-    "artist": "Gims",
-    "title": "Horizon ( Clip Officiel)",
-    "original_title": "Gims - Horizon ( Clip Officiel)",
-    "url": "https://www.youtube.com/watch?v=c3nqcPMXRQc",
-    "published": "2026-12-15T14:00:19Z",
-    "categories": [
-      "FR RAP"
-    ],
-    "source": "UCoO7ox25oA5wrAzDDkMd6kw",
-    "thumbnail": "https://i.ytimg.com/vi/c3nqcPMXRQc/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
@@ -3539,6 +3497,48 @@
     ],
     "source": "UCZxiqpNcxkOhaQePFwny6wA",
     "thumbnail": "https://i.ytimg.com/vi/SHW_UKElTkM/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "qBsy4UFqKwo",
+    "artist": "Zayao",
+    "title": "Maman dort pas (Clip Officiel)",
+    "original_title": "Zayao - Maman dort pas (Clip Officiel)",
+    "url": "https://www.youtube.com/watch?v=qBsy4UFqKwo",
+    "published": "2026-12-21T18:00:28Z",
+    "categories": [
+      "FR RAP"
+    ],
+    "source": "UC2o_H_q92XrzJvSv4j9mbAQ",
+    "thumbnail": "https://i.ytimg.com/vi/qBsy4UFqKwo/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "jCo7_v-6-aY",
+    "artist": "ZEFY LIÈGE",
+    "title": "J’AI SURVÉCU À MOI-MÊME 🪞 | Clip officiel • Rap émotionnel",
+    "original_title": "ZEFY LIÈGE – J’AI SURVÉCU À MOI-MÊME 🪞 | Clip officiel • Rap émotionnel",
+    "url": "https://www.youtube.com/watch?v=jCo7_v-6-aY",
+    "published": "2026-12-21T16:40:40Z",
+    "categories": [
+      "FR RAP"
+    ],
+    "source": "UCa9QLA-KjHmYSlXq-CFo72A",
+    "thumbnail": "https://i.ytimg.com/vi/jCo7_v-6-aY/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "Pmr7yowOsD0",
+    "artist": "Nomad XIX",
+    "title": "6h du mat (feat. Reda) Prod. Jado Styles — Clip officiel",
+    "original_title": "Nomad XIX — 6h du mat (feat. Reda) Prod. Jado Styles — Clip officiel",
+    "url": "https://www.youtube.com/watch?v=Pmr7yowOsD0",
+    "published": "2026-12-21T02:13:15Z",
+    "categories": [
+      "FR RAP"
+    ],
+    "source": "UCS4Sdk55lMnm4iE6hIj7v9w",
+    "thumbnail": "https://i.ytimg.com/vi/Pmr7yowOsD0/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   }
 ]
