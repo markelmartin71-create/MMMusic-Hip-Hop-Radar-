@@ -22,7 +22,21 @@ def main():
     tracks=[t for t in tracks if not is_blocked(t)]
     review=[t for t in review if not is_blocked(t)]
     seen={t.get('id') for t in tracks}
-    pending={t.get('id'):t for t in review}
+    now=datetime.datetime.now(datetime.timezone.utc)
+    review_cutoff=now-datetime.timedelta(hours=24)
+    def review_fresh(t):
+        try:
+            stamp=datetime.datetime.fromisoformat(t['first_seen'].replace('Z','+00:00'))
+            return stamp.tzinfo is not None and review_cutoff <= stamp <= now
+        except (KeyError, ValueError, TypeError, AttributeError):
+            return False
+    # Legacy candidates have no reliable first-seen timestamp; discard rather than extend their lifetime.
+    expired={t.get('id') for t in review if not review_fresh(t)}
+    pending={t.get('id'):t for t in review if review_fresh(t)}
+    def enqueue(vid,t):
+        if vid in expired: return
+        t['first_seen']=pending.get(vid,{}).get('first_seen',now.isoformat())
+        pending[vid]=t
     cutoff=datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(days=7)
     trusted={'UCtcmk_u_kqeibnHqxTSNitg','UCfDtYv8FeHwhhFz0rJl64qg','UC9y19X8K--txOUTlCVWHD2A','UCwxK6Ba2IzJXw8gW2ZPjHSw','UChl3h_bqcx_c15f7WOtSn-A','UCsdSVUYgClqB4zGU_yfQSAw','UCqTwKvjbTENZDGbz2si47ag','UCz7h6Eshwht37ryP7up2NmQ','UCeJIbOka3ZF8TSWT_-kHmSA'}
     trusted.update({'UCYne4N06sHVhRBXS0Lq5D8g','UC-yXuc1__OzjwpsJPlxYUCQ'})
@@ -140,7 +154,7 @@ def main():
                 t['verification']='Channel identity/metadata checks; AI origin not independently verified'
                 tracks.append(t); keys.add(key); published+=1; pending.pop(vid,None)
             elif key not in keys:
-                pending[vid]=t
+                enqueue(vid,t)
             else:
                 pending.pop(vid, None)
             seen.add(vid)
@@ -168,7 +182,7 @@ def main():
                     if track_key(artist,song) in keys: continue
                     suspect=status.get('containsSyntheticMedia') or re.search(r'\b(ai[- ]generated|ai music|suno|udio|ai cover|synthetic vocals)\b',title+' '+n.get('description',''),re.I)
                     thumbs=n.get('thumbnails',{})
-                    pending[vid]={'id':vid,'artist':artist.strip(),'title':song.strip(),'original_title':title,'url':url,'published':n['publishedAt'],'categories':[category],'source':n['channelId'],'thumbnail':next((thumbs[k]['url'] for k in ('high','medium','default') if thumbs.get(k,{}).get('url')),''),'reason':'AI indicator; manual review required' if suspect else 'Discovery search; verify release date, genre and artist identity'}
+                    enqueue(vid,{'id':vid,'artist':artist.strip(),'title':song.strip(),'original_title':title,'url':url,'published':n['publishedAt'],'categories':[category],'source':n['channelId'],'thumbnail':next((thumbs[k]['url'] for k in ('high','medium','default') if thumbs.get(k,{}).get('url')),''),'reason':'AI indicator; manual review required' if suspect else 'Discovery search; verify release date, genre and artist identity'})
             print('Discovery search:',query,'results:',len(found))
         except urllib.error.HTTPError as e:
             print('Discovery search unavailable:',e.code)
@@ -201,7 +215,7 @@ def main():
             tracks.append(t); keys.add(key); published+=1
     # Preserve unresolved candidates; published IDs are removed below.
     save('tracks.json',tracks)
-    review=[t for vid,t in pending.items() if vid not in {x.get('id') for x in tracks} and vid not in blocked and not is_blocked(t) and datetime.datetime.fromisoformat(t['published'].replace('Z','+00:00')).replace(tzinfo=datetime.timezone.utc) >= cutoff]
+    review=[t for vid,t in pending.items() if vid not in {x.get('id') for x in tracks} and vid not in blocked and not is_blocked(t) and review_fresh(t) and datetime.datetime.fromisoformat(t['published'].replace('Z','+00:00')).replace(tzinfo=datetime.timezone.utc) >= cutoff]
     save('review.json',review)
     print('Automatically published:',published)
     print('Review queue:',len(review))
