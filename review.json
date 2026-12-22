@@ -336,20 +336,6 @@
     "reason": "AI indicator; manual review required"
   },
   {
-    "id": "reBDwGiYAMA",
-    "artist": "Braco Urban Prod",
-    "title": "RIEN À DÉCLARER (Clip Officiel)",
-    "original_title": "Braco Urban Prod - RIEN À DÉCLARER (Clip Officiel)",
-    "url": "https://www.youtube.com/watch?v=reBDwGiYAMA",
-    "published": "2026-12-14T23:59:11Z",
-    "categories": [
-      "FR RAP"
-    ],
-    "source": "UCKx5xqn4Bzkhm1geJh-LDMA",
-    "thumbnail": "https://i.ytimg.com/vi/reBDwGiYAMA/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "6WNdd2fvTPQ",
     "artist": "AMD DRILL MUSIC",
     "title": "Northbound Zero (Official Visualizer)",
@@ -768,20 +754,6 @@
     "source": "UCM3oT3KN2H9MSF06mQQkupA",
     "thumbnail": "https://i.ytimg.com/vi/ctyfvMyPWhw/hqdefault.jpg",
     "reason": "AI indicator; manual review required"
-  },
-  {
-    "id": "8dWNo-CoelI",
-    "artist": "G.M",
-    "title": "Broke (Clip Officiel)",
-    "original_title": "G.M - Broke (Clip Officiel)",
-    "url": "https://www.youtube.com/watch?v=8dWNo-CoelI",
-    "published": "2026-12-16T18:02:03Z",
-    "categories": [
-      "FR RAP"
-    ],
-    "source": "UCxak-ZZDYhg1a49SYJSH6wA",
-    "thumbnail": "https://i.ytimg.com/vi/8dWNo-CoelI/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
     "id": "YMwy46eG_kk",
@@ -3553,6 +3525,20 @@
     ],
     "source": "UC4ObkJrNdMh0Zj4Wopz09gg",
     "thumbnail": "https://i.ytimg.com/vi/tMhPXc1fvik/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
+  },
+  {
+    "id": "9DFtKRueQlc",
+    "artist": "Central Cee & Ariana Grande",
+    "title": "Midnight Drip (ft. Dave, Lil Baby) | (Official Lyrics Video) 2026",
+    "original_title": "Central Cee & Ariana Grande - Midnight Drip (ft. Dave, Lil Baby) | (Official Lyrics Video) 2026",
+    "url": "https://www.youtube.com/watch?v=9DFtKRueQlc",
+    "published": "2026-12-21T16:00:03Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCs9FfR_kfdocUKz_wuF_4QQ",
+    "thumbnail": "https://i.ytimg.com/vi/9DFtKRueQlc/hqdefault.jpg",
     "reason": "AI indicator; manual review required"
   }
 ]
