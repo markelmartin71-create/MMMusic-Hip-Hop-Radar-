@@ -126,20 +126,6 @@
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
-    "id": "BWR8fjDrGek",
-    "artist": "[FLP] TRẢ CHO ANH ( Drill Mix )",
-    "title": "@xcvbeat | Jerk Drill x Uk Drill",
-    "original_title": "[FLP] TRẢ CHO ANH ( Drill Mix ) - @xcvbeat | Jerk Drill x Uk Drill",
-    "url": "https://www.youtube.com/watch?v=BWR8fjDrGek",
-    "published": "2026-12-15T09:00:09Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCVoqaYYZIlVguSFr3d5T10g",
-    "thumbnail": "https://i.ytimg.com/vi/BWR8fjDrGek/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
     "id": "CTNyU79Y_hw",
     "artist": "ekhoe, Starboyrolo, Batboy,",
     "title": "AMG Ft. benniemadethisone (Official Music Video)",
@@ -487,20 +473,6 @@
     ],
     "source": "UCciGLdHBooN8w-_8SVURZaA",
     "thumbnail": "https://i.ytimg.com/vi/psevMUOHF_4/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity"
-  },
-  {
-    "id": "YOJI9EHkASc",
-    "artist": "Rouge29",
-    "title": "Respect (Clip officiel)",
-    "original_title": "Rouge29 – Respect (Clip officiel)",
-    "url": "https://www.youtube.com/watch?v=YOJI9EHkASc",
-    "published": "2026-12-15T08:47:56Z",
-    "categories": [
-      "FR RAP"
-    ],
-    "source": "UChXXFPUIGTkRIxGdnywUkiw",
-    "thumbnail": "https://i.ytimg.com/vi/YOJI9EHkASc/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
   },
   {
@@ -3652,5 +3624,19 @@
     "source": "UCmsOPl9EsfV6HRedcmvyERg",
     "thumbnail": "https://i.ytimg.com/vi/DtdoHplIRN4/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity"
+  },
+  {
+    "id": "k9rOXqw7jLU",
+    "artist": "NovaSoulFreak",
+    "title": "Adj még, Uram, egy szebb napot! | Underground Soul-Hop (Official Audio)",
+    "original_title": "NovaSoulFreak – Adj még, Uram, egy szebb napot! | Underground Soul-Hop (Official Audio)",
+    "url": "https://www.youtube.com/watch?v=k9rOXqw7jLU",
+    "published": "2026-12-22T05:00:09Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UC-ci6kkg50SbDcyYI7WntKA",
+    "thumbnail": "https://i.ytimg.com/vi/k9rOXqw7jLU/hqdefault.jpg",
+    "reason": "AI indicator; manual review required"
   }
 ]
