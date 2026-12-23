@@ -1,5 +1,21 @@
 [
   {
+    "name": "KATANNAH",
+    "channel_id": "UCRq2dc7QJ253moM-dGe_HGA",
+    "handle": "@KATANNAH",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Verified official YouTube channel; individual release and genre review required",
+    "spotify": "https://open.spotify.com/artist/4FlpITxeMarYCggIrcOE6j",
+    "identity_evidence": [
+      "https://www.youtube.com/channel/UCRq2dc7QJ253moM-dGe_HGA",
+      "https://linktr.ee/katannah",
+      "https://umusic.cz/novinky/sever-opravdu-rodi-hvezdy-katannah-predstavuje-nove-album/"
+    ]
+  },
+  {
     "name": "Milion Plus",
     "channel_id": "UCtcmk_u_kqeibnHqxTSNitg",
     "approved": true,
