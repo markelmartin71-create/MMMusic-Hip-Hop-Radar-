@@ -883,5 +883,65 @@
     "thumbnail": "https://i.ytimg.com/vi/ukpcTwouHk0/hqdefault.jpg",
     "reason": "AI indicator; manual review required",
     "first_seen": "2026-12-23T19:20:55.979925+00:00"
+  },
+  {
+    "id": "q_4hfSHOl84",
+    "artist": "Central Cee",
+    "title": "NO SIGNAL ft Pop Smoke NO SIGNAL (music video)",
+    "original_title": "Central Cee - NO SIGNAL ft Pop Smoke NO SIGNAL (music video)",
+    "url": "https://www.youtube.com/watch?v=q_4hfSHOl84",
+    "published": "2026-12-23T19:40:24Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCDkM_fqXhLDEdSWMDkuGoHw",
+    "thumbnail": "https://i.ytimg.com/vi/q_4hfSHOl84/hqdefault.jpg",
+    "reason": "AI indicator; manual review required",
+    "first_seen": "2026-12-23T21:02:37.028066+00:00"
+  },
+  {
+    "id": "SfpCr9RZexs",
+    "artist": "TRIGGER",
+    "title": "Mister Baig (Official Music Video) #baig0786 #gujrati #punjabisong",
+    "original_title": "TRIGGER — Mister Baig (Official Music Video) #baig0786 #gujrati #punjabisong ",
+    "url": "https://www.youtube.com/watch?v=SfpCr9RZexs",
+    "published": "2026-12-23T14:32:03Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UC7seZEqdjgsxQmHFcJtmL9g",
+    "thumbnail": "https://i.ytimg.com/vi/SfpCr9RZexs/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity",
+    "first_seen": "2026-12-23T21:02:37.028066+00:00"
+  },
+  {
+    "id": "_kDd2VRAAEk",
+    "artist": "Dave ft. Tems",
+    "title": "Big Daddy (Music Video)",
+    "original_title": "Dave ft. Tems - Big Daddy (Music Video)",
+    "url": "https://www.youtube.com/watch?v=_kDd2VRAAEk",
+    "published": "2026-12-22T19:00:06Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCNc7t-VGH2GDsMzXoIPp54w",
+    "thumbnail": "https://i.ytimg.com/vi/_kDd2VRAAEk/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity",
+    "first_seen": "2026-12-23T21:02:37.028066+00:00"
+  },
+  {
+    "id": "t17pXV2xpxQ",
+    "artist": "Bugzy Malone",
+    "title": "\"Silence In The Court\" (Music Video) Mashup",
+    "original_title": "Bugzy Malone - \"Silence In The Court\" (Music Video) Mashup",
+    "url": "https://www.youtube.com/watch?v=t17pXV2xpxQ",
+    "published": "2026-12-22T14:00:19Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCkODV1qa46wN1rxcVPOKvNw",
+    "thumbnail": "https://i.ytimg.com/vi/t17pXV2xpxQ/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity",
+    "first_seen": "2026-12-23T21:02:37.028066+00:00"
   }
 ]
