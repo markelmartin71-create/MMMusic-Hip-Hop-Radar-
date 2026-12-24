@@ -139,7 +139,7 @@ def main():
             channel_match=norm(ch['snippet']['title'])==norm(s['name'])
             handle_match=bool(s.get('handle') and ch['snippet'].get('customUrl') and norm(ch['snippet']['customUrl'])==norm(s['handle']))
             narrow_labels=candidate_labels-{'defjam','worldstarhiphop'}
-            rap_artist_sources={'djwich','rest','pauliegarand','viktorsheen','yzomandias','niktendo','kontrafakt','rytmus','ektor','separ','gleb','dms','h16','pilc','samey','fobiakid','psh','pragounion','smackone','eminemmusic','nas','kendricklamar','jcole','pushat','bustarhymes','thealchemist','stormzy','skepta','jme','ghetts','kano','ajtracey','headieone','diggad','centralcee','koolsavas','sido','bushido','capitalbra','apache207','luciano','samydeluxe','sch','ninho','jul','kaaris','iam','rocmarciano'}
+            rap_artist_sources={'katannah','djwich','rest','pauliegarand','viktorsheen','yzomandias','niktendo','kontrafakt','rytmus','ektor','separ','gleb','dms','h16','pilc','samey','fobiakid','psh','pragounion','smackone','eminemmusic','nas','kendricklamar','jcole','pushat','bustarhymes','thealchemist','stormzy','skepta','jme','ghetts','kano','ajtracey','headieone','diggad','centralcee','koolsavas','sido','bushido','capitalbra','apache207','luciano','samydeluxe','sch','ninho','jul','kaaris','iam','rocmarciano'}
             artist_match=norm(t['artist']) in {norm(s['name']),norm(ch['snippet']['title'])}
             candidate_ok=(channel_match or handle_match) and ((norm(s['name']) in narrow_labels and official) or (norm(s['name']) in rap_artist_sources and artist_match and official))
             if status.get('privacyStatus') != 'public' or status.get('embeddable') is not True:
@@ -163,7 +163,13 @@ def main():
     # Scan all priority regions each run; bounded to ten search requests.
     save('tracks.json',tracks)
     save('review.json',list(pending.values()))
-    for category, query in [queries[datetime.datetime.now(datetime.timezone.utc).hour % len(queries)]]:
+    # Keep the existing one-search quota: alternate CZ/SK discovery with other regions.
+    hour_slot=int(datetime.datetime.now(datetime.timezone.utc).timestamp()//3600)
+    local_queries=[q for q in queries if q[0]=='CZ / SK RAP']
+    other_queries=[q for q in queries if q[0]!='CZ / SK RAP']
+    pool=local_queries if hour_slot%3!=2 else other_queries
+    index=(hour_slot-hour_slot//3-1 if hour_slot%3!=2 else hour_slot//3)%len(pool)
+    for category, query in [pool[index]]:
         try:
             found=api('search',part='snippet',type='video',videoCategoryId='10',q=query,publishedAfter=cutoff.isoformat().replace('+00:00','Z'),order='date',maxResults=50).get('items',[])
             ids=[x['id']['videoId'] for x in found if x['id']['videoId'] not in seen and x['id']['videoId'] not in blocked and x['id']['videoId'] not in pending]
