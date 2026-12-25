@@ -1,35 +1,5 @@
 [
   {
-    "id": "mh1bEoAQeRU",
-    "artist": "GRUBBO",
-    "title": "INVITE ONLY [FREESTYLE]",
-    "original_title": "GRUBBO - INVITE ONLY [FREESTYLE]",
-    "url": "https://www.youtube.com/watch?v=mh1bEoAQeRU",
-    "published": "2026-12-24T17:00:07Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCqTwKvjbTENZDGbz2si47ag",
-    "reason": "Release and artist verification required",
-    "thumbnail": "https://i.ytimg.com/vi/mh1bEoAQeRU/maxresdefault.jpg",
-    "first_seen": "2026-12-24T17:09:27.817234+00:00"
-  },
-  {
-    "id": "LcWmtITShto",
-    "artist": "2Pac",
-    "title": "BAD GUY | Music Video",
-    "original_title": "2Pac – BAD GUY | Music Video",
-    "url": "https://www.youtube.com/watch?v=LcWmtITShto",
-    "published": "2026-12-24T14:00:04Z",
-    "categories": [
-      "UNDERGROUND"
-    ],
-    "source": "UCBM7m9VJvdo_mTmdF3kaM6Q",
-    "thumbnail": "https://i.ytimg.com/vi/LcWmtITShto/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity",
-    "first_seen": "2026-12-24T17:09:27.817234+00:00"
-  },
-  {
     "id": "QA80ezYUaPE",
     "artist": "M Huncho ft. Gunna",
     "title": "Lifestyle (Music Video)",
@@ -43,21 +13,6 @@
     "thumbnail": "https://i.ytimg.com/vi/QA80ezYUaPE/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity",
     "first_seen": "2026-12-24T23:02:10.633742+00:00"
-  },
-  {
-    "id": "-XFxYDyNgwA",
-    "artist": "AJ Tracey",
-    "title": "Wifey Riddim",
-    "original_title": "AJ Tracey - Wifey Riddim",
-    "url": "https://www.youtube.com/watch?v=-XFxYDyNgwA",
-    "published": "2026-12-18T18:00:12Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCPOW9rO7SqJBfikRKEvbI3Q",
-    "reason": "Release and artist verification required",
-    "thumbnail": "https://i.ytimg.com/vi/-XFxYDyNgwA/maxresdefault.jpg",
-    "first_seen": "2026-12-25T05:18:56.568272+00:00"
   },
   {
     "id": "Bq1eMf_ly5E",
@@ -763,5 +718,20 @@
     "thumbnail": "https://i.ytimg.com/vi/mmkSF9KcIyQ/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity",
     "first_seen": "2026-12-25T17:02:08.824703+00:00"
+  },
+  {
+    "id": "n9pLvDKo62g",
+    "artist": "Polo G",
+    "title": "Back In Chicago (Official Video)",
+    "original_title": "Polo G - Back In Chicago (Official Video)",
+    "url": "https://www.youtube.com/watch?v=n9pLvDKo62g",
+    "published": "2026-12-25T19:00:10Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UC0ifXd2AVf1LMYbqwB5GH4g",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/n9pLvDKo62g/maxresdefault.jpg",
+    "first_seen": "2026-12-25T19:10:56.755770+00:00"
   }
 ]
