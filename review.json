@@ -1,20 +1,5 @@
 [
   {
-    "id": "n9pLvDKo62g",
-    "artist": "Polo G",
-    "title": "Back In Chicago (Official Video)",
-    "original_title": "Polo G - Back In Chicago (Official Video)",
-    "url": "https://www.youtube.com/watch?v=n9pLvDKo62g",
-    "published": "2026-12-25T19:00:10Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UC0ifXd2AVf1LMYbqwB5GH4g",
-    "reason": "Release and artist verification required",
-    "thumbnail": "https://i.ytimg.com/vi/n9pLvDKo62g/maxresdefault.jpg",
-    "first_seen": "2026-12-25T19:10:56.755770+00:00"
-  },
-  {
     "id": "mh1bEoAQeRU",
     "artist": "GRUBBO",
     "title": "INVITE ONLY [FREESTYLE]",
@@ -478,5 +463,35 @@
     "thumbnail": "https://i.ytimg.com/vi/RBpb2zQzshw/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity",
     "first_seen": "2026-12-26T16:57:38.379263+00:00"
+  },
+  {
+    "id": "jRP6vrC0rX8",
+    "artist": "HF TV",
+    "title": "Datkid (Exclusive Bars) (Prod. Illinformed x Dumb Logic)",
+    "original_title": "HF TV - Datkid (Exclusive Bars) (Prod. Illinformed x Dumb Logic)",
+    "url": "https://www.youtube.com/watch?v=jRP6vrC0rX8",
+    "published": "2026-12-23T10:06:45Z",
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "source": "UCsdSVUYgClqB4zGU_yfQSAw",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/jRP6vrC0rX8/maxresdefault.jpg",
+    "first_seen": "2026-12-26T20:56:05.425053+00:00"
+  },
+  {
+    "id": "qLtpLndNVLg",
+    "artist": "Chronic Law, Droptop",
+    "title": "Self Protection 4 (Official Music Video)",
+    "original_title": "Chronic Law, Droptop - Self Protection 4 (Official Music Video)",
+    "url": "https://www.youtube.com/watch?v=qLtpLndNVLg",
+    "published": "2026-12-26T20:00:06Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCXSHOjS30YMaGRgwuuxBfLw",
+    "thumbnail": "https://i.ytimg.com/vi/qLtpLndNVLg/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity",
+    "first_seen": "2026-12-26T20:56:05.425053+00:00"
   }
 ]
