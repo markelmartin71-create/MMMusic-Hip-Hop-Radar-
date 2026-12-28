@@ -1,35 +1,5 @@
 [
   {
-    "id": "WkDB1pNdQN0",
-    "artist": "2PAC",
-    "title": "ALL EYEZ ON ME | Music Video",
-    "original_title": "2PAC – ALL EYEZ ON ME | Music Video",
-    "url": "https://www.youtube.com/watch?v=WkDB1pNdQN0",
-    "published": "2026-12-27T14:00:34Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UCdMxe7590SrYbbU9nD7OG8w",
-    "thumbnail": "https://i.ytimg.com/vi/WkDB1pNdQN0/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity",
-    "first_seen": "2026-12-27T16:57:57.679758+00:00"
-  },
-  {
-    "id": "hD-7pyCVygk",
-    "artist": "Soy Pelao | Cartel De Santa",
-    "title": "Official Music Video AI 2026",
-    "original_title": "Soy Pelao | Cartel De Santa - Official Music Video AI 2026",
-    "url": "https://www.youtube.com/watch?v=hD-7pyCVygk",
-    "published": "2026-12-26T23:00:33Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UCZxiqpNcxkOhaQePFwny6wA",
-    "thumbnail": "https://i.ytimg.com/vi/hD-7pyCVygk/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity",
-    "first_seen": "2026-12-27T16:57:57.679758+00:00"
-  },
-  {
     "id": "XJI3lI5Mam8",
     "artist": "HOFFE",
     "title": "Deutschraps Glaubensbekenntnis / Soloboss (Official 4K Video)",
@@ -568,5 +538,20 @@
     "thumbnail": "https://i.ytimg.com/vi/_6bsOn3DBU8/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity",
     "first_seen": "2026-12-28T15:11:56.503013+00:00"
+  },
+  {
+    "id": "4QjpL5GsCEY",
+    "artist": "victores feat. justo",
+    "title": "sanfte blicke (Offizielles Musikvideo)",
+    "original_title": "victores feat. justo - sanfte blicke (Offizielles Musikvideo)",
+    "url": "https://www.youtube.com/watch?v=4QjpL5GsCEY",
+    "published": "2026-12-27T23:00:08Z",
+    "categories": [
+      "DE RAP"
+    ],
+    "source": "UCah_9w-DzL3PSD0XqishOJQ",
+    "thumbnail": "https://i.ytimg.com/vi/4QjpL5GsCEY/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity",
+    "first_seen": "2026-12-28T17:14:28.050745+00:00"
   }
 ]
