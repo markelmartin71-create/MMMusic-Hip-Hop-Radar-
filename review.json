@@ -1,50 +1,5 @@
 [
   {
-    "id": "X3yBTVZ0LFc",
-    "artist": "PoCoMusic",
-    "title": "Better The Demon (Official Video) | UK Drill Short Film",
-    "original_title": "PoCoMusic – Better The Demon (Official Video) | UK Drill Short Film",
-    "url": "https://www.youtube.com/watch?v=X3yBTVZ0LFc",
-    "published": "2026-12-26T18:30:11Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCqzJXlQZqPBspysC-PCRQTg",
-    "thumbnail": "https://i.ytimg.com/vi/X3yBTVZ0LFc/hqdefault.jpg",
-    "reason": "AI indicator; manual review required",
-    "first_seen": "2026-12-27T14:56:10.451720+00:00"
-  },
-  {
-    "id": "a70rEmL056k",
-    "artist": "Vster",
-    "title": "Kingdom of Conscience | Cinematic UK Drill",
-    "original_title": "Vster – Kingdom of Conscience | Cinematic UK Drill",
-    "url": "https://www.youtube.com/watch?v=a70rEmL056k",
-    "published": "2026-12-26T18:00:28Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCVsDewipk_qzV1dHoXz0K8w",
-    "thumbnail": "https://i.ytimg.com/vi/a70rEmL056k/hqdefault.jpg",
-    "reason": "AI indicator; manual review required",
-    "first_seen": "2026-12-27T14:56:10.451720+00:00"
-  },
-  {
-    "id": "dSzdF4TkBeA",
-    "artist": "Bam Bam x Potter Payper",
-    "title": "\"Jungleland\" (Music Video)",
-    "original_title": "Bam Bam x Potter Payper - \"Jungleland\" (Music Video)",
-    "url": "https://www.youtube.com/watch?v=dSzdF4TkBeA",
-    "published": "2026-12-25T18:35:35Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCA3D8VS9D3XkCqy9Qi-RBYw",
-    "thumbnail": "https://i.ytimg.com/vi/dSzdF4TkBeA/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity",
-    "first_seen": "2026-12-27T14:56:10.451720+00:00"
-  },
-  {
     "id": "WkDB1pNdQN0",
     "artist": "2PAC",
     "title": "ALL EYEZ ON ME | Music Video",
@@ -598,5 +553,20 @@
     "reason": "Release and artist verification required",
     "thumbnail": "https://i.ytimg.com/vi/Bq1eMf_ly5E/maxresdefault.jpg",
     "first_seen": "2026-12-28T13:34:51.137021+00:00"
+  },
+  {
+    "id": "_6bsOn3DBU8",
+    "artist": "MEKVÍNKO x MAŤO",
+    "title": "Náš Brookhaven svet (Oficiálny videoklip) 🎤🔥",
+    "original_title": "MEKVÍNKO x MAŤO - Náš Brookhaven svet (Oficiálny videoklip) 🎤🔥",
+    "url": "https://www.youtube.com/watch?v=_6bsOn3DBU8",
+    "published": "2026-12-28T10:31:23Z",
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "UCYCBpsowZpoxtVmJtNFKcvQ",
+    "thumbnail": "https://i.ytimg.com/vi/_6bsOn3DBU8/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity",
+    "first_seen": "2026-12-28T15:11:56.503013+00:00"
   }
 ]
