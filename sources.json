@@ -1,5 +1,34 @@
 [
   {
+    "name": "CA$HANOVA BULHAR",
+    "handle": "@cashanovabg",
+    "channel_id": "UCyGugL6L4rO83TSD2bntg-Q",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Verified official YouTube channel; individual release and genre review required",
+    "spotify": "https://open.spotify.com/artist/3aBiDlzy0xIlHfbHAWYton",
+    "identity_evidence": [
+      "https://www.youtube.com/channel/UCyGugL6L4rO83TSD2bntg-Q",
+      "https://www.rapreleased.com/album/cashanova-bulhar-timberlaketrapped-3"
+    ]
+  },
+  {
+    "name": "rychlí kluci",
+    "handle": "@rychlikluci",
+    "channel_id": "UCLL49Ren_KdYn21dCE7NRng",
+    "approved": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "verification": "Verified official YouTube channel; individual release and genre review required",
+    "identity_evidence": [
+      "https://www.youtube.com/channel/UCLL49Ren_KdYn21dCE7NRng",
+      "https://www.youtube.com/watch?v=vKmcJi0yOuE"
+    ]
+  },
+  {
     "name": "KATANNAH",
     "channel_id": "UCRq2dc7QJ253moM-dGe_HGA",
     "handle": "@KATANNAH",
