@@ -13,6 +13,17 @@ def api(resource, **params):
             if e.code not in (429, 500, 502, 503, 504) or attempt == 2:
                 raise
             time.sleep(max(15 * (2 ** attempt), int(e.headers.get('Retry-After','0')) if e.headers.get('Retry-After','0').isdigit() else 0))
+def verified_release_date(description, now):
+    # A video upload date alone is not proof of the track's release date.
+    m=re.search(r'(?im)^\s*(?:Released on|Release date)\s*:\s*(\d{4}-\d{2}-\d{2})\s*$', description or '')
+    if not m: return None
+    try:
+        date=datetime.date.fromisoformat(m.group(1))
+    except ValueError:
+        return None
+    if not now.date()-datetime.timedelta(days=6) <= date <= now.date(): return None
+    return date.isoformat()
+
 def main():
     sources=load('sources.json')
     if not sources: print('No approved sources configured'); return
@@ -41,7 +52,7 @@ def main():
     trusted={'UCtcmk_u_kqeibnHqxTSNitg','UCfDtYv8FeHwhhFz0rJl64qg','UC9y19X8K--txOUTlCVWHD2A','UCwxK6Ba2IzJXw8gW2ZPjHSw','UChl3h_bqcx_c15f7WOtSn-A','UCsdSVUYgClqB4zGU_yfQSAw','UCqTwKvjbTENZDGbz2si47ag','UCz7h6Eshwht37ryP7up2NmQ','UCeJIbOka3ZF8TSWT_-kHmSA'}
     trusted.update({'UCYne4N06sHVhRBXS0Lq5D8g','UC-yXuc1__OzjwpsJPlxYUCQ'})
     # Candidate labels require exact channel-name match and distributor credits.
-    candidate_labels={'rukahore','fckthem','biggboss','blakkwoodrecords','archetyp51','massappeal','rhymesayers','stonesthrow','shadyrecords','dreamville','duckdownmusic','mellomusicgroup','strangemusic','defjam','worldstarhiphop'}
+    candidate_labels={'rychlikluci','rukahore','fckthem','biggboss','blakkwoodrecords','archetyp51','massappeal','rhymesayers','stonesthrow','shadyrecords','dreamville','duckdownmusic','mellomusicgroup','strangemusic','defjam','worldstarhiphop'}
     def norm(s): return re.sub(r'[^a-z0-9]','',s.casefold())
     def track_key(artist,song):
         song=re.sub(r'\s*[\[(](?:official (?:music )?(?:video|audio)|music video|visualizer|clip officiel|offizielles musikvideo)[\])]','',song,flags=re.I)
@@ -139,8 +150,8 @@ def main():
             channel_match=norm(ch['snippet']['title'])==norm(s['name'])
             handle_match=bool(s.get('handle') and ch['snippet'].get('customUrl') and norm(ch['snippet']['customUrl'])==norm(s['handle']))
             narrow_labels=candidate_labels-{'defjam','worldstarhiphop'}
-            rap_artist_sources={'katannah','djwich','rest','pauliegarand','viktorsheen','yzomandias','niktendo','kontrafakt','rytmus','ektor','separ','gleb','dms','h16','pilc','samey','fobiakid','psh','pragounion','smackone','eminemmusic','nas','kendricklamar','jcole','pushat','bustarhymes','thealchemist','stormzy','skepta','jme','ghetts','kano','ajtracey','headieone','diggad','centralcee','koolsavas','sido','bushido','capitalbra','apache207','luciano','samydeluxe','sch','ninho','jul','kaaris','iam','rocmarciano'}
-            artist_match=norm(t['artist']) in {norm(s['name']),norm(ch['snippet']['title'])}
+            rap_artist_sources={'cahanovabulhar','cashanovabulhar','robinzoot','danzhun','dymso','katannah','djwich','rest','pauliegarand','viktorsheen','yzomandias','niktendo','kontrafakt','rytmus','ektor','separ','gleb','dms','h16','pilc','samey','fobiakid','psh','pragounion','smackone','eminemmusic','nas','kendricklamar','jcole','pushat','bustarhymes','thealchemist','stormzy','skepta','jme','ghetts','kano','ajtracey','headieone','diggad','centralcee','koolsavas','sido','bushido','capitalbra','apache207','luciano','samydeluxe','sch','ninho','jul','kaaris','iam','rocmarciano'}
+            artist_match=bool({norm(a) for a in re.split(r'\s*[,·&]\s*|\s+(?:feat\.?|ft\.?|x)\s+',t['artist'],flags=re.I)} & {norm(s['name']),norm(ch['snippet']['title'])})
             candidate_ok=(channel_match or handle_match) and ((norm(s['name']) in narrow_labels and official) or (norm(s['name']) in rap_artist_sources and artist_match and official))
             if status.get('privacyStatus') != 'public' or status.get('embeddable') is not True:
                 pending.pop(vid, None)
@@ -149,9 +160,19 @@ def main():
                 t['reason'] = 'AI indicator; manual review required'
             thumbs = video_meta[vid]['snippet'].get('thumbnails', {})
             t['thumbnail'] = next((thumbs[k]['url'] for k in ('maxres','standard','high','medium','default') if thumbs.get(k, {}).get('url')), '')
-            if (ch['id'] in trusted or (candidate_ok and artist_match and norm(s['name']) in rap_artist_sources) or (s.get('channel_id') == ch['id'] and s.get('verification') == 'Verified official YouTube channel; individual release and genre review required' and norm(s['name']) in narrow_labels and distributed and re.search(r'\b(?:hip[ -]?hop|rap|drill|boom bap)\b', desc_full, re.I))) and official and not suspect and not status.get('containsSyntheticMedia') and status.get('privacyStatus')=='public' and status.get('embeddable') is True and key not in keys:
+            explicit_date=verified_release_date(desc_full, now)
+            verified_channel=(ch['id'] in trusted or
+                (s.get('channel_id') == ch['id'] and
+                 s.get('verification') == 'Verified official YouTube channel; individual release and genre review required'))
+            genre_credit=bool(re.search(r'\b(?:hip[ -]?hop|rap|rapvocalist|rapper vocals|drill|boom bap)\b', desc_full, re.I))
+            verified_artist=norm(s['name']) in rap_artist_sources and artist_match
+            if (verified_channel and (verified_artist or genre_credit) and distributed and explicit_date
+                and official and not suspect and not status.get('containsSyntheticMedia')
+                and status.get('privacyStatus')=='public' and status.get('embeddable') is True and key not in keys):
                 t.pop('reason',None)
-                t['verification']='Channel identity/metadata checks; AI origin not independently verified'
+                t['releaseDate']=explicit_date
+                t['releaseDateVerified']=True
+                t['verification']='Verified channel and distributor release date; genre and AI metadata screening'
                 tracks.append(t); keys.add(key); published+=1; pending.pop(vid,None)
             elif key not in keys:
                 enqueue(vid,t)
@@ -192,33 +213,8 @@ def main():
             print('Discovery search:',query,'results:',len(found))
         except urllib.error.HTTPError as e:
             print('Discovery search unavailable:',e.code)
-    # Automatic publication: no mandatory independent catalog approval.
-    excluded=r'\b(ai[- ]generated|ai music|suno|udio|ai cover|synthetic vocals|ai vocals|artificial intelligence|sample pack|loop kit|beat pack|type beat|podcast|interview|reaction|shorts|trailer|teaser|preview|snippet|behind the scenes|fan made|unofficial)\b'
-    ids=list(pending)
-    for offset in range(0,len(ids),50):
-        batch=ids[offset:offset+50]
-        try:
-            batch_meta=api('videos',part='snippet,contentDetails,status',id=','.join(batch)).get('items',[])
-        except urllib.error.HTTPError as e:
-            print('Review metadata unavailable:',e.code); break
-        for v in batch_meta:
-            vid=v['id']; t=pending[vid]; n=v['snippet']; st=v.get('status',{})
-            if vid in blocked or t.get('url') in blocked or n.get('channelId') in blocked: continue
-            if st.get('privacyStatus')!='public' or st.get('embeddable') is not True or st.get('madeForKids') or st.get('containsSyntheticMedia'): continue
-            if n.get('categoryId')!='10' or re.search(excluded,n.get('title','')+' '+n.get('description',''),re.I): continue
-            if 'AI' in t.get('reason',''): continue
-            if re.search(r'\b(?:deep house|tech house|techno|edm|dj set|megamix|sample pack|type beat)\b',n.get('title',''),re.I): continue
-            if not re.search(r'\b(?:hip[ -]?hop|rap|drill|boom bap|trap)\b',n.get('title','')+' '+n.get('description',''),re.I): continue
-            if datetime.datetime.fromisoformat(n['publishedAt'].replace('Z','+00:00'))<cutoff: continue
-            m=re.fullmatch(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?',v.get('contentDetails',{}).get('duration',''))
-            if not m: continue
-            h,mi,sec=(int(x or 0) for x in m.groups())
-            if not 90<=h*3600+mi*60+sec<=720: continue
-            key=track_key(t.get('artist',''),t.get('title',''))
-            if not all(key) or key in keys or vid in {x.get('id') for x in tracks}: continue
-            t.pop('reason',None)
-            t['verification']='Automatic content screening; YouTube upload date, AI origin not guaranteed'
-            tracks.append(t); keys.add(key); published+=1
+    # Search discoveries and unresolved candidates remain in review; a genre keyword
+    # or the absence of an AI disclosure is not sufficient release/artist verification.
     # Preserve unresolved candidates; published IDs are removed below.
     save('tracks.json',tracks)
     review=[t for vid,t in pending.items() if vid not in {x.get('id') for x in tracks} and vid not in blocked and not is_blocked(t) and review_fresh(t) and datetime.datetime.fromisoformat(t['published'].replace('Z','+00:00')).replace(tzinfo=datetime.timezone.utc) >= cutoff]
