@@ -180,21 +180,6 @@
     "first_seen": "2026-12-28T23:01:33.388928+00:00"
   },
   {
-    "id": "H0KuT37zKrI",
-    "artist": "Bugzy Malone x Aitch",
-    "title": "To the stars | UK rap",
-    "original_title": "Bugzy Malone x Aitch - To the stars | UK rap",
-    "url": "https://www.youtube.com/watch?v=H0KuT37zKrI",
-    "published": "2026-12-22T21:30:27Z",
-    "categories": [
-      "UK RAP"
-    ],
-    "source": "UCCSZqsGj8oxmvkN0WQdWnLQ",
-    "thumbnail": "https://i.ytimg.com/vi/H0KuT37zKrI/hqdefault.jpg",
-    "reason": "AI indicator; manual review required",
-    "first_seen": "2026-12-28T23:01:33.388928+00:00"
-  },
-  {
     "id": "jRP6vrC0rX8",
     "artist": "HF TV",
     "title": "Datkid (Exclusive Bars) (Prod. Illinformed x Dumb Logic)",
@@ -598,5 +583,35 @@
     "thumbnail": "https://i.ytimg.com/vi/auHwVOyvNbg/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity",
     "first_seen": "2026-12-29T17:11:11.699758+00:00"
+  },
+  {
+    "id": "cunwno82Jn8",
+    "artist": "Fivio Foreign",
+    "title": "Yeshua ft. The Fire Choir",
+    "original_title": "Fivio Foreign - Yeshua ft. The Fire Choir",
+    "url": "https://www.youtube.com/watch?v=cunwno82Jn8",
+    "published": "2026-12-29T22:08:01Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCm7gu9KfQ6oAg0Z1halgEnA",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/cunwno82Jn8/sddefault.jpg",
+    "first_seen": "2026-12-29T22:56:50.626264+00:00"
+  },
+  {
+    "id": "_6bsOn3DBU8",
+    "artist": "MEKVÍNKO x MAŤO",
+    "title": "Náš Brookhaven svet (Oficiálny videoklip) 🎤🔥",
+    "original_title": "MEKVÍNKO x MAŤO - Náš Brookhaven svet (Oficiálny videoklip) 🎤🔥",
+    "url": "https://www.youtube.com/watch?v=_6bsOn3DBU8",
+    "published": "2026-12-28T10:31:23Z",
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "UCYCBpsowZpoxtVmJtNFKcvQ",
+    "thumbnail": "https://i.ytimg.com/vi/_6bsOn3DBU8/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity",
+    "first_seen": "2026-12-29T22:56:50.626264+00:00"
   }
 ]
