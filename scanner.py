@@ -24,12 +24,22 @@ def verified_release_date(description, now):
     if not now.date()-datetime.timedelta(days=6) <= date <= now.date(): return None
     return date.isoformat()
 
+def is_amazon_track(t):
+    # Amazon Music URLs may lead only to previews; allow the same artist on other platforms.
+    if re.fullmatch(r'\s*amazon(?:\s+music)?\s*', str(t.get('source') or ''), re.I):
+        return True
+    try:
+        host=(urllib.parse.urlsplit(str(t.get('url') or '')).hostname or '').lower().rstrip('.')
+    except ValueError:
+        return False
+    return bool(re.search(r'(?:^|\.)amazon\.[a-z.]+$|(?:^|\.)(?:amazonmusic\.com|amzn\.to|amzn\.eu)$', host))
+
 def main():
     sources=load('sources.json')
     if not sources: print('No approved sources configured'); return
     if not os.getenv('YOUTUBE_API_KEY'): raise SystemExit('Missing YOUTUBE_API_KEY')
     tracks=load('tracks.json'); review=load('review.json'); blocked=set(load('blacklist.json'))
-    def is_blocked(t): return any(t.get(k) in blocked for k in ('id','url','source')) or bool(re.search(r'naikwoo', ' '.join(str(t.get(k,'')) for k in ('artist','source','original_title')),re.I))
+    def is_blocked(t): return is_amazon_track(t) or any(t.get(k) in blocked for k in ('id','url','source')) or bool(re.search(r'naikwoo', ' '.join(str(t.get(k,'')) for k in ('artist','source','original_title')),re.I))
     tracks=[t for t in tracks if not is_blocked(t)]
     review=[t for t in review if not is_blocked(t)]
     seen={t.get('id') for t in tracks}
