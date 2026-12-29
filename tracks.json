@@ -1,5 +1,45 @@
 [
   {
+    "id": "B0HVP8FJKC",
+    "artist": "Fobia Kid",
+    "title": "Grinch",
+    "original_title": "Fobia Kid - Grinch",
+    "url": "https://music.amazon.ca/tracks/B0HVP8FJKC",
+    "published": "2026-12-24",
+    "releaseDate": "2026-12-24",
+    "releaseDateVerified": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "Amazon Music",
+    "verification": "Dogma Family / Universal Music distributor metadata; Dropdaily and Dennik N confirm project release; no AI indicators in available metadata",
+    "verification_sources": [
+      "https://music.amazon.ca/tracks/B0HVP8FJKC",
+      "https://dropdaily.cz/releasy",
+      "https://dennikn.sk/minuta/6467718/"
+    ]
+  },
+  {
+    "id": "B0HVP3DCC1",
+    "artist": "Fobia Kid",
+    "title": "Penguin",
+    "original_title": "Fobia Kid - Penguin",
+    "url": "https://music.amazon.ca/tracks/B0HVP3DCC1",
+    "published": "2026-12-24",
+    "releaseDate": "2026-12-24",
+    "releaseDateVerified": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "Amazon Music",
+    "verification": "Dogma Family / Universal Music distributor metadata; Dropdaily and Dennik N confirm project release; no AI indicators in available metadata",
+    "verification_sources": [
+      "https://music.amazon.ca/tracks/B0HVP3DCC1",
+      "https://dropdaily.cz/releasy",
+      "https://dennikn.sk/minuta/6467718/"
+    ]
+  },
+  {
     "id": "B0HXGNQVZK",
     "artist": "Kamaji04, RuckFiso",
     "title": "Nasty",
