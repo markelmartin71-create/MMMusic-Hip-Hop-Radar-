@@ -1,5 +1,43 @@
 [
   {
+    "id": "B0HXGNQVZK",
+    "artist": "Kamaji04, RuckFiso",
+    "title": "Nasty",
+    "original_title": "Kamaji04, RuckFiso - Nasty",
+    "url": "https://music.amazon.ca/tracks/B0HXGNQVZK",
+    "published": "2026-12-25",
+    "releaseDate": "2026-12-25",
+    "releaseDateVerified": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "Amazon Music",
+    "verification": "RapCzart scene listing and official distributor metadata on Amazon Music; no AI indicators in available metadata",
+    "verification_sources": [
+      "https://www.rapczart.cz/",
+      "https://music.amazon.ca/tracks/B0HXGNQVZK"
+    ]
+  },
+  {
+    "id": "B0HVN2683T",
+    "artist": "Sappy",
+    "title": "Battle Of Roses",
+    "original_title": "Sappy - Battle Of Roses",
+    "url": "https://music.amazon.ca/tracks/B0HVN2683T",
+    "published": "2026-12-23",
+    "releaseDate": "2026-12-23",
+    "releaseDateVerified": true,
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "Amazon Music",
+    "verification": "RapCzart scene listing and official distributor metadata on Amazon Music; no AI indicators in available metadata",
+    "verification_sources": [
+      "https://www.rapczart.cz/",
+      "https://music.amazon.ca/tracks/B0HVN2683T"
+    ]
+  },
+  {
     "id": "2k4hd0mWhlI",
     "artist": "Lacrim",
     "title": "JNG",
