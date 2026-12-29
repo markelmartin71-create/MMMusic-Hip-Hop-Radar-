@@ -1,20 +1,5 @@
 [
   {
-    "id": "Bq1eMf_ly5E",
-    "artist": "RAF CAMORA & BONEZ x MAXWELL",
-    "title": "CHAMPIONS",
-    "original_title": "RAF CAMORA & BONEZ x MAXWELL - CHAMPIONS",
-    "url": "https://www.youtube.com/watch?v=Bq1eMf_ly5E",
-    "published": "2026-12-22T18:44:49Z",
-    "categories": [
-      "DE RAP"
-    ],
-    "source": "UCGh8tmH9x9njaI2mXfh2fyg",
-    "reason": "Release and artist verification required",
-    "thumbnail": "https://i.ytimg.com/vi/Bq1eMf_ly5E/maxresdefault.jpg",
-    "first_seen": "2026-12-28T13:34:51.137021+00:00"
-  },
-  {
     "id": "_6bsOn3DBU8",
     "artist": "MEKVÍNKO x MAŤO",
     "title": "Náš Brookhaven svet (Oficiálny videoklip) 🎤🔥",
@@ -373,5 +358,20 @@
     "thumbnail": "https://i.ytimg.com/vi/djdLS_llF4s/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity",
     "first_seen": "2026-12-29T11:11:55.637155+00:00"
+  },
+  {
+    "id": "EWH4e3WQLbE",
+    "artist": "Black Josh & Lee Scott",
+    "title": "Polska Wódka ft Włodi & DJ Zeten",
+    "original_title": "Black Josh & Lee Scott - Polska Wódka ft Włodi & DJ Zeten",
+    "url": "https://www.youtube.com/watch?v=EWH4e3WQLbE",
+    "published": "2026-12-28T11:02:24Z",
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "source": "UClBsDBGwEYnt1GWWq4mMiOg",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/EWH4e3WQLbE/maxresdefault.jpg",
+    "first_seen": "2026-12-29T15:11:25.195693+00:00"
   }
 ]
