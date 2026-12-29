@@ -358,5 +358,35 @@
     "reason": "Release and artist verification required",
     "thumbnail": "https://i.ytimg.com/vi/n9pLvDKo62g/maxresdefault.jpg",
     "first_seen": "2026-12-29T04:28:40.475797+00:00"
+  },
+  {
+    "id": "mh1bEoAQeRU",
+    "artist": "GRUBBO",
+    "title": "INVITE ONLY [FREESTYLE]",
+    "original_title": "GRUBBO - INVITE ONLY [FREESTYLE]",
+    "url": "https://www.youtube.com/watch?v=mh1bEoAQeRU",
+    "published": "2026-12-24T17:00:07Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCqTwKvjbTENZDGbz2si47ag",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/mh1bEoAQeRU/maxresdefault.jpg",
+    "first_seen": "2026-12-29T07:44:38.990426+00:00"
+  },
+  {
+    "id": "4_BPeixkKwM",
+    "artist": "MindVoid",
+    "title": "SVĚT PATŘÍ NÁM (Official Music Video) | CZ Rap 2026",
+    "original_title": "MindVoid – SVĚT PATŘÍ NÁM (Official Music Video) | CZ Rap 2026",
+    "url": "https://www.youtube.com/watch?v=4_BPeixkKwM",
+    "published": "2026-12-26T18:51:30Z",
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "UC_dNnWT_eAaGmhPemVWwUWg",
+    "thumbnail": "https://i.ytimg.com/vi/4_BPeixkKwM/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity",
+    "first_seen": "2026-12-29T07:44:38.990426+00:00"
   }
 ]
