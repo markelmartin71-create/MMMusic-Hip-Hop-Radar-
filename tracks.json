@@ -1,81 +1,87 @@
 [
   {
-    "id": "B0HVP8FJKC",
+    "id": "2GDNCEh7GnzvKZmtEKsA1K",
     "artist": "Fobia Kid",
     "title": "Grinch",
     "original_title": "Fobia Kid - Grinch",
-    "url": "https://music.amazon.ca/tracks/B0HVP8FJKC",
+    "url": "https://open.spotify.com/track/2GDNCEh7GnzvKZmtEKsA1K",
     "published": "2026-12-24",
     "releaseDate": "2026-12-24",
     "releaseDateVerified": true,
     "categories": [
       "CZ / SK RAP"
     ],
-    "source": "Amazon Music",
-    "verification": "Dogma Family / Universal Music distributor metadata; Dropdaily and Dennik N confirm project release; no AI indicators in available metadata",
+    "source": "Spotify",
+    "verification": "Direct individual Spotify track verified on Spotify's public web player (matching artist, title and full recording duration 1:59); release date independently corroborated; no AI indicators in available metadata.",
     "verification_sources": [
-      "https://music.amazon.ca/tracks/B0HVP8FJKC",
-      "https://dropdaily.cz/releasy",
+      "https://open.spotify.com/track/2GDNCEh7GnzvKZmtEKsA1K",
+      "https://open.spotify.com/album/140M46JrTvgYVPixAtIjND",
+      "https://dropdaily.cz/releasy/140M46JrTvgYVPixAtIjND",
       "https://dennikn.sk/minuta/6467718/"
-    ]
+    ],
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273fce7a05830641081de69ffd8"
   },
   {
-    "id": "B0HVP3DCC1",
+    "id": "2BFetDCuD94owCfvZHGSxd",
     "artist": "Fobia Kid",
     "title": "Penguin",
     "original_title": "Fobia Kid - Penguin",
-    "url": "https://music.amazon.ca/tracks/B0HVP3DCC1",
+    "url": "https://open.spotify.com/track/2BFetDCuD94owCfvZHGSxd",
     "published": "2026-12-24",
     "releaseDate": "2026-12-24",
     "releaseDateVerified": true,
     "categories": [
       "CZ / SK RAP"
     ],
-    "source": "Amazon Music",
-    "verification": "Dogma Family / Universal Music distributor metadata; Dropdaily and Dennik N confirm project release; no AI indicators in available metadata",
+    "source": "Spotify",
+    "verification": "Direct individual Spotify track verified on Spotify's public web player (matching artist, title and full recording duration 2:34); release date independently corroborated; no AI indicators in available metadata.",
     "verification_sources": [
-      "https://music.amazon.ca/tracks/B0HVP3DCC1",
-      "https://dropdaily.cz/releasy",
-      "https://dennikn.sk/minuta/6467718/"
-    ]
+      "https://open.spotify.com/track/2BFetDCuD94owCfvZHGSxd",
+      "https://open.spotify.com/album/140M46JrTvgYVPixAtIjND",
+      "https://dropdaily.cz/releasy/140M46JrTvgYVPixAtIjND"
+    ],
+    "thumbnail": "https://i.scdn.co/image/ab67616d0000b273fce7a05830641081de69ffd8"
   },
   {
-    "id": "B0HXGNQVZK",
+    "id": "1r6Rv5BVnRIAhW8cwZTSV8",
     "artist": "Kamaji04, RuckFiso",
     "title": "Nasty",
     "original_title": "Kamaji04, RuckFiso - Nasty",
-    "url": "https://music.amazon.ca/tracks/B0HXGNQVZK",
+    "url": "https://open.spotify.com/track/1r6Rv5BVnRIAhW8cwZTSV8",
     "published": "2026-12-25",
     "releaseDate": "2026-12-25",
     "releaseDateVerified": true,
     "categories": [
       "CZ / SK RAP"
     ],
-    "source": "Amazon Music",
-    "verification": "RapCzart scene listing and official distributor metadata on Amazon Music; no AI indicators in available metadata",
+    "source": "Spotify",
+    "verification": "Direct individual Spotify track verified on Spotify's public web player (matching artist, title and full recording duration 2:25); release date independently corroborated; no AI indicators in available metadata.",
     "verification_sources": [
-      "https://www.rapczart.cz/",
-      "https://music.amazon.ca/tracks/B0HXGNQVZK"
+      "https://open.spotify.com/track/1r6Rv5BVnRIAhW8cwZTSV8",
+      "https://open.spotify.com/album/36is5tWchsXZ8lEUMTvuEH",
+      "https://www.rapczart.cz/"
     ]
   },
   {
-    "id": "B0HVN2683T",
+    "id": "78undwXNOHnokeljcdvFy5",
     "artist": "Sappy",
     "title": "Battle Of Roses",
     "original_title": "Sappy - Battle Of Roses",
-    "url": "https://music.amazon.ca/tracks/B0HVN2683T",
+    "url": "https://open.spotify.com/track/78undwXNOHnokeljcdvFy5",
     "published": "2026-12-23",
     "releaseDate": "2026-12-23",
     "releaseDateVerified": true,
     "categories": [
       "CZ / SK RAP"
     ],
-    "source": "Amazon Music",
-    "verification": "RapCzart scene listing and official distributor metadata on Amazon Music; no AI indicators in available metadata",
+    "source": "Spotify",
+    "verification": "Direct individual Spotify track verified on Spotify's public web player (matching artist, title and full recording duration 2:06); release date independently corroborated; no AI indicators in available metadata.",
     "verification_sources": [
-      "https://www.rapczart.cz/",
-      "https://music.amazon.ca/tracks/B0HVN2683T"
-    ]
+      "https://open.spotify.com/track/78undwXNOHnokeljcdvFy5",
+      "https://open.spotify.com/album/2TiaSm83dj50QeIgAirX5j",
+      "https://www.rapczart.cz/"
+    ],
+    "thumbnail": "https://i.scdn.co/image/ab67616d000048519ca92101c7c021940eb6db80"
   },
   {
     "id": "2k4hd0mWhlI",
