@@ -1,5 +1,24 @@
 [
   {
+    "id": "hszft1Y5atQ",
+    "artist": "Meek Mill",
+    "title": "AK47",
+    "original_title": "Meek Mill - AK47 (Official Video)",
+    "url": "https://www.youtube.com/watch?v=hszft1Y5atQ",
+    "published": "2026-12-24",
+    "releaseDate": "2026-12-25",
+    "releaseDateVerified": true,
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "YouTube",
+    "verification": "Official Artist Channel video published Dec 24; single release Dec 25 corroborated by Radaar. No AI indicators in available metadata; playback not tested.",
+    "verification_sources": [
+      "https://www.youtube.com/watch?v=hszft1Y5atQ",
+      "https://www.radaar.app/new-releases"
+    ]
+  },
+  {
     "id": "2GDNCEh7GnzvKZmtEKsA1K",
     "artist": "Fobia Kid",
     "title": "Grinch",
