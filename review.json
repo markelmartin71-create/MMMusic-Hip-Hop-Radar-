@@ -1,50 +1,5 @@
 [
   {
-    "id": "jRP6vrC0rX8",
-    "artist": "HF TV",
-    "title": "Datkid (Exclusive Bars) (Prod. Illinformed x Dumb Logic)",
-    "original_title": "HF TV - Datkid (Exclusive Bars) (Prod. Illinformed x Dumb Logic)",
-    "url": "https://www.youtube.com/watch?v=jRP6vrC0rX8",
-    "published": "2026-12-23T10:06:45Z",
-    "categories": [
-      "UNDERGROUND"
-    ],
-    "source": "UCsdSVUYgClqB4zGU_yfQSAw",
-    "reason": "Release and artist verification required",
-    "thumbnail": "https://i.ytimg.com/vi/jRP6vrC0rX8/maxresdefault.jpg",
-    "first_seen": "2026-12-29T02:12:21.019534+00:00"
-  },
-  {
-    "id": "q25_wMfZIUY",
-    "artist": "2PAC ft. BIGGIE SMALLS & DAS EFX",
-    "title": "STREET WAR | Music Video",
-    "original_title": "2PAC ft. BIGGIE SMALLS & DAS EFX – STREET WAR | Music Video",
-    "url": "https://www.youtube.com/watch?v=q25_wMfZIUY",
-    "published": "2026-12-28T14:00:38Z",
-    "categories": [
-      "UNDERGROUND"
-    ],
-    "source": "UC_0hdwYEaYJUuqonaU3yi7w",
-    "thumbnail": "https://i.ytimg.com/vi/q25_wMfZIUY/hqdefault.jpg",
-    "reason": "Discovery search; verify release date, genre and artist identity",
-    "first_seen": "2026-12-29T02:12:21.019534+00:00"
-  },
-  {
-    "id": "n9pLvDKo62g",
-    "artist": "Polo G",
-    "title": "Back In Chicago (Official Video)",
-    "original_title": "Polo G - Back In Chicago (Official Video)",
-    "url": "https://www.youtube.com/watch?v=n9pLvDKo62g",
-    "published": "2026-12-25T19:00:10Z",
-    "categories": [
-      "US HIP HOP"
-    ],
-    "source": "UC0ifXd2AVf1LMYbqwB5GH4g",
-    "reason": "Release and artist verification required",
-    "thumbnail": "https://i.ytimg.com/vi/n9pLvDKo62g/maxresdefault.jpg",
-    "first_seen": "2026-12-29T04:28:40.475797+00:00"
-  },
-  {
     "id": "mh1bEoAQeRU",
     "artist": "GRUBBO",
     "title": "INVITE ONLY [FREESTYLE]",
@@ -508,5 +463,35 @@
     "thumbnail": "https://i.ytimg.com/vi/U8IpCbpiWQ0/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity",
     "first_seen": "2026-12-29T23:10:39.511873+00:00"
+  },
+  {
+    "id": "ckG-a6AlG5s",
+    "artist": "CzTIGER",
+    "title": "\" BOW BOW - Dex Filmz \"",
+    "original_title": "CzTIGER - \" BOW BOW - Dex Filmz \"",
+    "url": "https://www.youtube.com/watch?v=ckG-a6AlG5s",
+    "published": "2026-12-24T07:20:08Z",
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "UC5w65L2koOkwyDvOuikFIag",
+    "thumbnail": "https://i.ytimg.com/vi/ckG-a6AlG5s/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity",
+    "first_seen": "2026-12-30T06:55:22.854368+00:00"
+  },
+  {
+    "id": "5XMjzg2kOF4",
+    "artist": "不打女人只打踢(潮州土狗)",
+    "title": "JW Powerful Club mix",
+    "original_title": "不打女人只打踢(潮州土狗) - JW Powerful Club mix",
+    "url": "https://www.youtube.com/watch?v=5XMjzg2kOF4",
+    "published": "2026-12-23T22:35:09Z",
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "UCwXnYQytx0l1MHzm1vTQ5Og",
+    "thumbnail": "https://i.ytimg.com/vi/5XMjzg2kOF4/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity",
+    "first_seen": "2026-12-30T06:55:22.854368+00:00"
   }
 ]
