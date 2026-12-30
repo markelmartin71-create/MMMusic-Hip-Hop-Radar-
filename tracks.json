@@ -1,5 +1,58 @@
 [
   {
+    "id": "1YuNgD5lHLUP45I1bWH0EQ",
+    "artist": "Musso",
+    "title": "ATEMWEG",
+    "original_title": "ATEMWEG",
+    "url": "https://open.spotify.com/track/1YuNgD5lHLUP45I1bWH0EQ",
+    "published": "2026-12-25",
+    "releaseDate": "2026-12-25",
+    "releaseDateVerified": true,
+    "categories": [
+      "DE RAP"
+    ],
+    "source": "Spotify",
+    "verification_sources": [
+      "https://open.spotify.com/track/1YuNgD5lHLUP45I1bWH0EQ"
+    ]
+  },
+  {
+    "id": "pFB3JAyar2w",
+    "artist": "Gazo & Freeze Corleone",
+    "title": "NWORD",
+    "original_title": "NWORD",
+    "url": "https://www.youtube.com/watch?v=pFB3JAyar2w",
+    "published": "2026-12-24",
+    "releaseDate": "2026-12-25",
+    "releaseDateVerified": true,
+    "categories": [
+      "FR RAP"
+    ],
+    "source": "YouTube",
+    "verification_sources": [
+      "https://www.youtube.com/watch?v=pFB3JAyar2w",
+      "https://music.apple.com/us/album/code-noir/6832519088"
+    ]
+  },
+  {
+    "id": "i0SFT_L_lDY",
+    "artist": "Gazo & Freeze Corleone",
+    "title": "FDP",
+    "original_title": "FDP",
+    "url": "https://www.youtube.com/watch?v=i0SFT_L_lDY",
+    "published": "2026-12-24",
+    "releaseDate": "2026-12-25",
+    "releaseDateVerified": true,
+    "categories": [
+      "FR RAP"
+    ],
+    "source": "YouTube",
+    "verification_sources": [
+      "https://www.youtube.com/watch?v=i0SFT_L_lDY",
+      "https://music.apple.com/us/album/code-noir/6832519088"
+    ]
+  },
+  {
     "id": "Kh4GX56cdrA",
     "artist": "Lagui x Freeze Corleone",
     "title": "MATCHA",
