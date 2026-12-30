@@ -1,5 +1,40 @@
 [
   {
+    "id": "Kh4GX56cdrA",
+    "artist": "Lagui x Freeze Corleone",
+    "title": "MATCHA",
+    "original_title": "Lagui x Freeze Corleone - MATCHA (Clip Officiel)",
+    "url": "https://www.youtube.com/watch?v=Kh4GX56cdrA",
+    "published": "2026-12-24",
+    "releaseDate": "2026-12-23",
+    "releaseDateVerified": true,
+    "categories": [
+      "FR RAP"
+    ],
+    "source": "YouTube",
+    "verification_sources": [
+      "https://www.youtube.com/watch?v=l9wF4mmEQjg",
+      "https://www.rap2france.com/news/lagui-et-freeze-corleone-lachent-enfin-le-clip-de-matcha-et-les-premieres-reactions-sont-sans-appel"
+    ]
+  },
+  {
+    "id": "3spaxp8BcxTokb2zYWmGS2",
+    "artist": "Gazo & Freeze Corleone",
+    "title": "AVALANCHE",
+    "original_title": "AVALANCHE",
+    "url": "https://open.spotify.com/track/3spaxp8BcxTokb2zYWmGS2",
+    "published": "2026-12-25",
+    "releaseDate": "2026-12-25",
+    "releaseDateVerified": true,
+    "categories": [
+      "FR RAP"
+    ],
+    "source": "Spotify",
+    "verification_sources": [
+      "https://open.spotify.com/intl-es/track/3spaxp8BcxTokb2zYWmGS2"
+    ]
+  },
+  {
     "id": "LG9tNU8XDuo",
     "artist": "Jarod",
     "title": "Termine 2026",
