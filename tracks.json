@@ -1,5 +1,39 @@
 [
   {
+    "id": "2SR95rjtZTmLlJhUXnj9KE",
+    "artist": "Meek Mill",
+    "title": "AK47",
+    "source": "Spotify",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "url": "https://open.spotify.com/track/2SR95rjtZTmLlJhUXnj9KE",
+    "published": "2026-12-25",
+    "original_title": "AK47",
+    "releaseDate": "2026-12-25",
+    "releaseDateVerified": true,
+    "verification_sources": [
+      "https://open.spotify.com/track/2SR95rjtZTmLlJhUXnj9KE"
+    ]
+  },
+  {
+    "id": "nGoBV_w51jE",
+    "artist": "Gazo & Freeze Corleone",
+    "title": "COMME UN PAUVRE",
+    "source": "YouTube",
+    "categories": [
+      "FR RAP"
+    ],
+    "url": "https://www.youtube.com/watch?v=nGoBV_w51jE",
+    "published": "2026-12-24",
+    "original_title": "COMME UN PAUVRE",
+    "releaseDate": "2026-12-25",
+    "releaseDateVerified": true,
+    "verification_sources": [
+      "https://www.youtube.com/watch?v=nGoBV_w51jE"
+    ]
+  },
+  {
     "id": "ILPR7Gh3FvI",
     "artist": "Gazo & Freeze Corleone",
     "title": "WARZONE",
