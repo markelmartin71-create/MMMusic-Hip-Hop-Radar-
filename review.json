@@ -1,20 +1,5 @@
 [
   {
-    "id": "XUjPOC3y5TY",
-    "artist": "Guno777",
-    "title": "5AM (OFFICIAL VIDEO)",
-    "original_title": "Guno777 - 5AM (OFFICIAL VIDEO)",
-    "url": "https://www.youtube.com/watch?v=XUjPOC3y5TY",
-    "published": "2026-12-31T06:00:08Z",
-    "categories": [
-      "CZ / SK RAP"
-    ],
-    "source": "UC-_4v5XbaltldSgaDbb9tjQ",
-    "reason": "Release and artist verification required",
-    "thumbnail": "https://i.ytimg.com/vi/XUjPOC3y5TY/maxresdefault.jpg",
-    "first_seen": "2026-12-31T12:33:00.742161+00:00"
-  },
-  {
     "id": "bBc48kUOuRY",
     "artist": "Young Denz",
     "title": "Nightlife",
@@ -178,5 +163,80 @@
     "thumbnail": "https://i.ytimg.com/vi/gUOeOMTxFRo/hqdefault.jpg",
     "reason": "Discovery search; verify release date, genre and artist identity",
     "first_seen": "2027-01-01T02:57:02.897907+00:00"
+  },
+  {
+    "id": "5-7lYwyTVN4",
+    "artist": "RA (Real Artillery)",
+    "title": "Wrap Up 2026",
+    "original_title": "RA (Real Artillery) - Wrap Up 2026 [Music Video] | GRM Daily",
+    "url": "https://www.youtube.com/watch?v=5-7lYwyTVN4",
+    "published": "2027-01-01T12:00:22Z",
+    "categories": [
+      "UK RAP"
+    ],
+    "source": "UCqTwKvjbTENZDGbz2si47ag",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/5-7lYwyTVN4/maxresdefault.jpg",
+    "first_seen": "2027-01-01T13:00:03.596363+00:00"
+  },
+  {
+    "id": "HDwpmNbDTmA",
+    "artist": "Lilou",
+    "title": "Redemande (Live) #PR+",
+    "original_title": "Lilou - Redemande (Live) #PR+",
+    "url": "https://www.youtube.com/watch?v=HDwpmNbDTmA",
+    "published": "2027-01-01T11:00:07Z",
+    "categories": [
+      "FRENCH RAP"
+    ],
+    "source": "UC5BYACI8gIm3wDlVnhKFG5A",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/HDwpmNbDTmA/maxresdefault.jpg",
+    "first_seen": "2027-01-01T13:00:03.596363+00:00"
+  },
+  {
+    "id": "vvVegeMscJk",
+    "artist": "Farma G",
+    "title": "Cost-of-Living Crisis (Official Video) (Prod. Circa 97)",
+    "original_title": "Farma G - Cost-of-Living Crisis (Official Video) (Prod. Circa 97)",
+    "url": "https://www.youtube.com/watch?v=vvVegeMscJk",
+    "published": "2027-01-01T11:15:42Z",
+    "categories": [
+      "UNDERGROUND"
+    ],
+    "source": "UCsdSVUYgClqB4zGU_yfQSAw",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/vvVegeMscJk/maxresdefault.jpg",
+    "first_seen": "2027-01-01T13:00:03.596363+00:00"
+  },
+  {
+    "id": "cunwno82Jn8",
+    "artist": "Fivio Foreign",
+    "title": "Yeshua ft. The Fire Choir",
+    "original_title": "Fivio Foreign - Yeshua ft. The Fire Choir",
+    "url": "https://www.youtube.com/watch?v=cunwno82Jn8",
+    "published": "2026-12-29T22:08:01Z",
+    "categories": [
+      "US HIP HOP"
+    ],
+    "source": "UCm7gu9KfQ6oAg0Z1halgEnA",
+    "reason": "Release and artist verification required",
+    "thumbnail": "https://i.ytimg.com/vi/cunwno82Jn8/sddefault.jpg",
+    "first_seen": "2027-01-01T13:00:03.596363+00:00"
+  },
+  {
+    "id": "_6bsOn3DBU8",
+    "artist": "MEKVÍNKO x MAŤO",
+    "title": "Náš Brookhaven svet (Oficiálny videoklip) 🎤🔥",
+    "original_title": "MEKVÍNKO x MAŤO - Náš Brookhaven svet (Oficiálny videoklip) 🎤🔥",
+    "url": "https://www.youtube.com/watch?v=_6bsOn3DBU8",
+    "published": "2026-12-28T10:31:23Z",
+    "categories": [
+      "CZ / SK RAP"
+    ],
+    "source": "UCYCBpsowZpoxtVmJtNFKcvQ",
+    "thumbnail": "https://i.ytimg.com/vi/_6bsOn3DBU8/hqdefault.jpg",
+    "reason": "Discovery search; verify release date, genre and artist identity",
+    "first_seen": "2027-01-01T13:00:03.596363+00:00"
   }
 ]
